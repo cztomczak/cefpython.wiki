@@ -9,33 +9,33 @@ Some use cases for CEF:
 * Use it for automated testing of existing web applications. Use it for web scraping, or as a web crawler or other kind of internet bots.
 
 ## Supported Python versions and platforms
-Supported Python versions: 2.7 (Python 3.4 will be supported soon, see Issue 121)
-Supported platforms: Windows, Linux, Mac (both 32bit and 64bit binaries are available for all platforms)
+* Supported Python versions: 2.7 (Python 3.4 will be supported soon, see Issue 121)
+* Supported platforms: Windows, Linux, Mac (both 32bit and 64bit binaries are available for all platforms)
 ## Downloads
-For Windows: see the Download_CEF3_Windows wiki page.
-For Linux: see the Download_CEF3_Linux wiki page.
-For Mac: see the Download_CEF3_Mac wiki page.
+* For Windows: see the Download_CEF3_Windows wiki page.
+* For Linux: see the Download_CEF3_Linux wiki page.
+* For Mac: see the Download_CEF3_Mac wiki page.
 ## Help
-Documentation is on the wiki pages. Start with the API page.
-Ask questions and report problems on the CEF Python Forum.
-Please do not use the Issue Tracker for asking questions.
-Instructions on how to enable Flash Player are on the Plugins wiki page.
-Having problems with playing audio or video? See the AudioVideo wiki page.
+* Documentation is on the wiki pages. Start with the API page.
+* Ask questions and report problems on the CEF Python Forum.
+* Please do not use the Issue Tracker for asking questions.
+* Instructions on how to enable Flash Player are on the Plugins wiki page.
+* Having problems with playing audio or video? See the AudioVideo wiki page.
 ## Watch the project
-To watch all issues updates subscribe to the issueupdates RSS feed
-To watch Git commits subscribe to the gitchanges RSS feed
-Starring issue gets you email notifications when issue is updated
-Join the Forum and set membership settings to send Daily summaries via email
+* To watch all issues updates subscribe to the issueupdates RSS feed
+* To watch Git commits subscribe to the gitchanges RSS feed
+* Starring issue gets you email notifications when issue is updated
+* Join the Forum and set membership settings to send Daily summaries via email
 ## Support development
 If you are interested in donating time to help with the CEF Python development please see the InternalDevelopment wiki page. If you would like to support general CEF Python development efforts by making a donation please click the Paypal "Donate" button to the right. At this time CEF Python is unable to accept donations that sponsor the development of specific features. If you are interested in sponsorship opportunities please contact Czarek directly.
 
 ## Thanks
-Thanks to the numerous individuals that made a Paypal donation: Walter Purvis, Rokas Stupuras, Alex Rattray, Greg Kacy, Paul Korzhyk.
-Thanks to those that have donated their time through code contributions: see the AUTHORS.txt file. Patches can be attached in the issue tracker.
-Many thanks to Cyan Inc. for sponsoring this project, making CEF Python 3 more mature. Lots of new features were added, including javascript bindings and Linux support.
-Thanks to Rentouch GmbH for sponsoring the development of the off-screen rendering support in CEF Python 3.
-Thanks to Thomas Wusatiuk for sponsoring the development of the web response reading features in CEF Python 3.
-Thanks to Adam Duston for donating a Macbook to aid the development of the Mac port.
+* Thanks to the numerous individuals that made a Paypal donation: Walter Purvis, Rokas Stupuras, Alex Rattray, Greg Kacy, Paul Korzhyk.
+* Thanks to those that have donated their time through code contributions: see the AUTHORS.txt file. Patches can be attached in the issue tracker.
+* Many thanks to Cyan Inc. for sponsoring this project, making CEF Python 3 more mature. Lots of new features were added, including javascript bindings and Linux support.
+* Thanks to Rentouch GmbH for sponsoring the development of the off-screen rendering support in CEF Python 3.
+* Thanks to Thomas Wusatiuk for sponsoring the development of the web response reading features in CEF Python 3.
+* Thanks to Adam Duston for donating a Macbook to aid the development of the Mac port.
 ## Built a cool app?
 Built a cool app using CEF Python and would like to share info with the community? Talk about it on the CEF Python Forum.
 
