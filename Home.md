@@ -11,6 +11,7 @@ Some use cases for CEF:
 ## Supported Python versions and platforms
 * Supported Python versions: 2.7 (Python 3.4 will be supported soon, see Issue 121)
 * Supported platforms: Windows, Linux, Mac (both 32bit and 64bit binaries are available for all platforms)
+
 ## Downloads
 * For Windows: see the Download_CEF3_Windows wiki page.
 * For Linux: see the Download_CEF3_Linux wiki page.
