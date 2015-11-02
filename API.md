@@ -1,5 +1,4 @@
-# API
-Table of contents:
+## Table of contents:
 
 API
 Introduction
