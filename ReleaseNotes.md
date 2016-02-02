@@ -1,67 +1,67 @@
 # Release notes #
 
 Version 31.3 not yet released.
-  * Added `__version__` attribute in the cefpython3.cefpython module ([Issue 167](https://code.google.com/p/cefpython/issues/detail?id=167))
-  * Added methods [Browser](Browser.md).`ExecuteFunction()` / `ExecuteJavascript()` which are wrappers for calling  [Browser](Browser.md).`GetMainFrame()`.`ExecuteFunction()` / `ExecuteJavascript()`.
-  * Added functions [cefpython](cefpython.md).`GetAppSetting()` / `GetCommandLineSwitch()`
+  * Added `__version__` attribute in the cefpython3.cefpython module ([Issue 167](https://github.com/cztomczak/cefpython/issues/167))
+  * Added methods [Browser](Browser).`ExecuteFunction()` / `ExecuteJavascript()` which are wrappers for calling  [Browser](Browser).`GetMainFrame()`.`ExecuteFunction()` / `ExecuteJavascript()`.
+  * Added functions [cefpython](cefpython).`GetAppSetting()` / `GetCommandLineSwitch()`
 
 Version 31.2 released on January 10, 2015.
-  * Initial release of Windows 64bit binaries ([Issue 82](https://code.google.com/p/cefpython/issues/detail?id=82))
-  * Initial release for Mac ([Issue 21](https://code.google.com/p/cefpython/issues/detail?id=21)). See the [Download\_CEF3\_Mac](Download_CEF3_Mac.md) and BuildOnMac wiki pages.
+  * Initial release of Windows 64bit binaries ([Issue 82](https://github.com/cztomczak/cefpython/issues/82))
+  * Initial release for Mac ([Issue 21](https://github.com/cztomczak/cefpython/issues/21)). See the [Download\_CEF3\_Mac](Download_CEF3_Mac) and BuildOnMac wiki pages.
   * Fixed BC break in cefpython.wx.chromectrl introduced in 31.1
   * Windows binaries do not ship the msvcr90.dll and Microsoft.VC90.CRT.manifest files anymore. The subprocess.exe executable does not depend on msvcr90.dll anymore.
 
 Version 31.1 released on December 4, 2014.
   * (Windows) When cefpython detects that application is DPI aware (may be enabled by user in .exe properties) then it will set ApplicationSettings."auto\_zooming" to "system\_dpi" automatically. Added the DpiAware.`IsProcessDpiAware` method. See revision c11190523824.
-  * Added new callbacks to LifespanHandler: `_OnAfterCreated`, `RunModal`, `DoClose`, `OnBeforeClose`. Thanks to Simon Hatt for the patch ([Issue 139](https://code.google.com/p/cefpython/issues/detail?id=139)).
+  * Added new callbacks to LifespanHandler: `_OnAfterCreated`, `RunModal`, `DoClose`, `OnBeforeClose`. Thanks to Simon Hatt for the patch ([Issue 139](https://github.com/cztomczak/cefpython/issues/139)).
   * Fixed issue with `GetApplicationPath()` returning wrong directory in some cases. All examples have been updated. See revision 6b141a8f54b4.
-  * Improvements to Linux installers (debian package, setup.py). See [Issue 149](https://code.google.com/p/cefpython/issues/detail?id=149), [Issue 147](https://code.google.com/p/cefpython/issues/detail?id=147), [Issue 145](https://code.google.com/p/cefpython/issues/detail?id=145), [Issue 105](https://code.google.com/p/cefpython/issues/detail?id=105), [Issue 99](https://code.google.com/p/cefpython/issues/detail?id=99).
-  * Windows users can now install cefpython3 package from PyPI. [Issue 144](https://code.google.com/p/cefpython/issues/detail?id=144).
+  * Improvements to Linux installers (debian package, setup.py). See [Issue 149](https://github.com/cztomczak/cefpython/issues/149), [Issue 147](https://github.com/cztomczak/cefpython/issues/147), [Issue 145](https://github.com/cztomczak/cefpython/issues/145), [Issue 105](https://github.com/cztomczak/cefpython/issues/105), [Issue 99](https://github.com/cztomczak/cefpython/issues/99).
+  * Windows users can now install cefpython3 package from PyPI. [Issue 144](https://github.com/cztomczak/cefpython/issues/144).
 
 Version 31.0 released on August 1, 2014.
-  * Updated Chrome to version 31.0.1650.69 ([Issue 124](https://code.google.com/p/cefpython/issues/detail?id=124))
-  * Added Qt example on Linux ([Issue 88](https://code.google.com/p/cefpython/issues/detail?id=88))
-  * Added GTK example on Linux ([Issue 95](https://code.google.com/p/cefpython/issues/detail?id=95))
-  * Added High DPI support on Windows. See the DpiAware wiki page and the ApplicationSettings.`auto_zooming` option. Example usage is in the wxpython.py example. See [Issue 112](https://code.google.com/p/cefpython/issues/detail?id=112), [Issue 128](https://code.google.com/p/cefpython/issues/detail?id=128).
-  * Added Developer Tools support. See [Browser](Browser.md).`ShowDevTools`. Can be launched from mouse context menu as well. See also ApplicationSettings.`remote_debugging_port`, a default value of 0 enables devtools, to disable set it to -1. ([Issue 81](https://code.google.com/p/cefpython/issues/detail?id=81))
-  * Mouse context menu is now configurable, see ApplicationSettings.`context_menu`. New menu items added: "Reload", "Open in external browser", "Developer Tools". ([Issue 122](https://code.google.com/p/cefpython/issues/detail?id=122))
-  * Implemented a default DownloadHandler. File downloads are handled automatically with no additional code required. Added new option ApplicationSettings.`downloads_enabled`. ([Issue 87](https://code.google.com/p/cefpython/issues/detail?id=87))
-  * Exposed API for execution of tasks on various threads. This fixes problems with keyboard in popups in the wxpython.py example on Windows, an example usage is there. See [cefpython](cefpython.md).`PostTask`. See [Issue 61](https://code.google.com/p/cefpython/issues/detail?id=61), [Issue 80](https://code.google.com/p/cefpython/issues/detail?id=80).
-  * Fixed issues with embedding multiple browsers in tabs ([Issue 97](https://code.google.com/p/cefpython/issues/detail?id=97))
-  * Fixed CEF message loop processing in wx.chromectrl, it could cause performance penalties when opening multiple browser tabs/windows ([Issue 129](https://code.google.com/p/cefpython/issues/detail?id=129))
-  * Fixed the browser cleanup code in the `OnClose` event in the wxpython examples, it could possibly cause crashes during shutdown ([Issue 107](https://code.google.com/p/cefpython/issues/detail?id=107))
-  * Fixed a crash in V8 javascript bindings when a call to [Frame](Frame.md).`LoadUrl` changed origin (scheme + domain). For example when a redirect to a different domain was being made. This problem occured only when javascript bindings were set ([Issue 130](https://code.google.com/p/cefpython/issues/detail?id=130)).
-  * Enabled caching on HTTPS even when there is certificate error, but only when ApplicationSettings.`ignore_certificate_errors` is set to True ([Issue 125](https://code.google.com/p/cefpython/issues/detail?id=125))
-  * Disabled tcmalloc hook on Linux in the CEF Python official binaries. It caused crashes when cefpython was not the very first library being imported ([Issue 73](https://code.google.com/p/cefpython/issues/detail?id=73)).
-  * Added the JavascriptDialogHandler ([Issue 118](https://code.google.com/p/cefpython/issues/detail?id=118))
+  * Updated Chrome to version 31.0.1650.69 ([Issue 124](https://github.com/cztomczak/cefpython/issues/124))
+  * Added Qt example on Linux ([Issue 88](https://github.com/cztomczak/cefpython/issues/88))
+  * Added GTK example on Linux ([Issue 95](https://github.com/cztomczak/cefpython/issues/95))
+  * Added High DPI support on Windows. See the DpiAware wiki page and the ApplicationSettings.`auto_zooming` option. Example usage is in the wxpython.py example. See [Issue 112](https://github.com/cztomczak/cefpython/issues/112), [Issue 128](https://github.com/cztomczak/cefpython/issues/128).
+  * Added Developer Tools support. See [Browser](Browser).`ShowDevTools`. Can be launched from mouse context menu as well. See also ApplicationSettings.`remote_debugging_port`, a default value of 0 enables devtools, to disable set it to -1. ([Issue 81](https://github.com/cztomczak/cefpython/issues/81))
+  * Mouse context menu is now configurable, see ApplicationSettings.`context_menu`. New menu items added: "Reload", "Open in external browser", "Developer Tools". ([Issue 122](https://github.com/cztomczak/cefpython/issues/122))
+  * Implemented a default DownloadHandler. File downloads are handled automatically with no additional code required. Added new option ApplicationSettings.`downloads_enabled`. ([Issue 87](https://github.com/cztomczak/cefpython/issues/87))
+  * Exposed API for execution of tasks on various threads. This fixes problems with keyboard in popups in the wxpython.py example on Windows, an example usage is there. See [cefpython](cefpython).`PostTask`. See [Issue 61](https://github.com/cztomczak/cefpython/issues/61), [Issue 80](https://github.com/cztomczak/cefpython/issues/80).
+  * Fixed issues with embedding multiple browsers in tabs ([Issue 97](https://github.com/cztomczak/cefpython/issues/97))
+  * Fixed CEF message loop processing in wx.chromectrl, it could cause performance penalties when opening multiple browser tabs/windows ([Issue 129](https://github.com/cztomczak/cefpython/issues/129))
+  * Fixed the browser cleanup code in the `OnClose` event in the wxpython examples, it could possibly cause crashes during shutdown ([Issue 107](https://github.com/cztomczak/cefpython/issues/107))
+  * Fixed a crash in V8 javascript bindings when a call to [Frame](Frame).`LoadUrl` changed origin (scheme + domain). For example when a redirect to a different domain was being made. This problem occured only when javascript bindings were set ([Issue 130](https://github.com/cztomczak/cefpython/issues/130)).
+  * Enabled caching on HTTPS even when there is certificate error, but only when ApplicationSettings.`ignore_certificate_errors` is set to True ([Issue 125](https://github.com/cztomczak/cefpython/issues/125))
+  * Disabled tcmalloc hook on Linux in the CEF Python official binaries. It caused crashes when cefpython was not the very first library being imported ([Issue 73](https://github.com/cztomczak/cefpython/issues/73)).
+  * Added the JavascriptDialogHandler ([Issue 118](https://github.com/cztomczak/cefpython/issues/118))
   * Added new option ApplicationSettings.unique\_request\_context\_per\_browser
-  * Fixed problems with unique cookie manager per browser session. See notes in the RequestHandler.`GetCookieManager` callback ([Issue 126](https://code.google.com/p/cefpython/issues/detail?id=126)).
-  * Fixed cookie problems during POST requests in the ResourceHandler example on Linux ([Issue 127](https://code.google.com/p/cefpython/issues/detail?id=127))
-  * Fixed loading of local file urls that contained hash ([Issue 114](https://code.google.com/p/cefpython/issues/detail?id=114))
-  * Added the [Browser](Browser.md).`GetUrl` and `LoadUrl` methods
+  * Fixed problems with unique cookie manager per browser session. See notes in the RequestHandler.`GetCookieManager` callback ([Issue 126](https://github.com/cztomczak/cefpython/issues/126)).
+  * Fixed cookie problems during POST requests in the ResourceHandler example on Linux ([Issue 127](https://github.com/cztomczak/cefpython/issues/127))
+  * Fixed loading of local file urls that contained hash ([Issue 114](https://github.com/cztomczak/cefpython/issues/114))
+  * Added the [Browser](Browser).`GetUrl` and `LoadUrl` methods
   * Redesigned the wxpython.py example. Added table of contents and source code highlighting among others.
   * Moved DisplayHandler.`OnLoadingStateChange` to LoadHandler (does not affect code)
   * Moved LoadHandler.`OnRendererProcessTerminated` and `OnPluginCrashed` to RequestHandler (does not affect code)
-  * Updated descriptions many of the settings on the [ApplicationSettings](ApplicationSettings.md) and [BrowserSettings](BrowserSettings.md) wiki pages. A certain set of options can now also be set using command line switches.
+  * Updated descriptions many of the settings on the [ApplicationSettings](ApplicationSettings) and [BrowserSettings](BrowserSettings) wiki pages. A certain set of options can now also be set using command line switches.
   * Added new option ApplicationSettings.background\_color
 
 Version 29.4 released on January 15, 2014.
-  * Added `commandLineSwitches` param to [cefpython](cefpython.md).Initialize(). See the [CommandLineSwitches](CommandLineSwitches.md) wiki page. Thanks to Finn Hughes for the patch. See [Issue 65](https://code.google.com/p/cefpython/issues/detail?id=65).
-  * Debug options set in python (debug and log\_file) are now shared with the C++ browser process code. See [Issue 98](https://code.google.com/p/cefpython/issues/detail?id=98).
-  * Added new option "debug" to ApplicationSettings. Overwriting the g\_debug global variable in the cefpython module is now deprecated. See [Issue 100](https://code.google.com/p/cefpython/issues/detail?id=100).
+  * Added `commandLineSwitches` param to [cefpython](cefpython).Initialize(). See the [CommandLineSwitches](CommandLineSwitches) wiki page. Thanks to Finn Hughes for the patch. See [Issue 65](https://github.com/cztomczak/cefpython/issues/65).
+  * Debug options set in python (debug and log\_file) are now shared with the C++ browser process code. See [Issue 98](https://github.com/cztomczak/cefpython/issues/98).
+  * Added new option "debug" to ApplicationSettings. Overwriting the g\_debug global variable in the cefpython module is now deprecated. See [Issue 100](https://github.com/cztomczak/cefpython/issues/100).
   * See revisions: [fd0ed30fb387](https://code.google.com/p/cefpython/source/detail?r=fd0ed30fb387d515986b2d20b635a8f90a715c66)
 
 Version 29.3 released on January 13, 2014.
-  * `CreateBrowserSync()`, `Shutdown()` and others are now called without GIL (global interpreter lock), to avoid deadlocks, see [Issue 102](https://code.google.com/p/cefpython/issues/detail?id=102).
-  * Added support for Distutils setup on Windows. Created MSI installer and Self-extracting zip for distribution using Distutils setup, see the BuildOnWindows wiki page for instructions ([Issue 108](https://code.google.com/p/cefpython/issues/detail?id=108)).
+  * `CreateBrowserSync()`, `Shutdown()` and others are now called without GIL (global interpreter lock), to avoid deadlocks, see [Issue 102](https://github.com/cztomczak/cefpython/issues/102).
+  * Added support for Distutils setup on Windows. Created MSI installer and Self-extracting zip for distribution using Distutils setup, see the BuildOnWindows wiki page for instructions ([Issue 108](https://github.com/cztomczak/cefpython/issues/108)).
   * See revisions: [ec1ce788373b](https://code.google.com/p/cefpython/source/detail?r=ec1ce788373bb9e0fd2cedd71e900c3877e9185a), [00f8606dbebc](https://code.google.com/p/cefpython/source/detail?r=00f8606dbebc40a061049b213271d3a4fb3b04e3), [75a19a8a9a1a](https://code.google.com/p/cefpython/source/detail?r=75a19a8a9a1a9eeb92d98464bd040892430b6eac)
 
 Version 29.2 released on December 26, 2013.
   * Debian packages support on Linux, see the ["Create a Debian package"](https://code.google.com/p/cefpython/wiki/BuildOnLinux#Create_a_Debian_package) section on the BuildOnLinux wiki page
-  * Fixes to [package installer on Windows](PackageInstallerOnWindows.md). Do not show examples in explorer window after installation has completed, when in /SILENT mode.
-  * Added LifespanHandler.`OnBeforePopup`, see [Issue 93](https://code.google.com/p/cefpython/issues/detail?id=93). Thanks to Greg Farrell for the patch.
-  * Added RequestHandler.`OnBeforeBrowse`, see [Issue 94](https://code.google.com/p/cefpython/issues/detail?id=94). Thanks to Greg Farrell for the patch.
-  * Added new methods to [Frame](Frame.md): `GetSource()` and `GetText()`. See [Issue 96](https://code.google.com/p/cefpython/issues/detail?id=96). Thanks to Greg Farrell for the patch.
+  * Fixes to [package installer on Windows](PackageInstallerOnWindows). Do not show examples in explorer window after installation has completed, when in /SILENT mode.
+  * Added LifespanHandler.`OnBeforePopup`, see [Issue 93](https://github.com/cztomczak/cefpython/issues/93). Thanks to Greg Farrell for the patch.
+  * Added RequestHandler.`OnBeforeBrowse`, see [Issue 94](https://github.com/cztomczak/cefpython/issues/94). Thanks to Greg Farrell for the patch.
+  * Added new methods to [Frame](Frame): `GetSource()` and `GetText()`. See [Issue 96](https://github.com/cztomczak/cefpython/issues/96). Thanks to Greg Farrell for the patch.
   * See revisions: [13c472369c35](https://code.google.com/p/cefpython/source/detail?r=13c472369c356e41eda4caf82bcbe494a4cf6835), [f8abf0d73a64](https://code.google.com/p/cefpython/source/detail?r=f8abf0d73a646993e67065f1138e24bf9ae3691a), [893f4659f8e5](https://code.google.com/p/cefpython/source/detail?r=893f4659f8e570c334571ac0aa5c94b7b861856a), [be7029d302f3](https://code.google.com/p/cefpython/source/detail?r=be7029d302f36065dd7aa091d82987f7c6b18eb6),  [dcbbd8edf0a0](https://code.google.com/p/cefpython/source/detail?r=dcbbd8edf0a0fec617fa7e4acb41a318755ae84e)
 
 Version 29.1 released on December 15, 2013
@@ -71,12 +71,12 @@ Version 29.1 released on December 15, 2013
 
 Version 29.0 released on November 1, 2013.
   * Updated to Chrome 29.0.1547.80  CEF rev. 1491
-  * Added [cefpython](cefpython.md).`SetOsModalLoop()`.
-  * Added [Browser](Browser.md).`Print()`, `Find()`, `StopFinding()`.
+  * Added [cefpython](cefpython).`SetOsModalLoop()`.
+  * Added [Browser](Browser).`Print()`, `Find()`, `StopFinding()`.
 
 Version 27.6 released on September 24, 2013.
-  * Implemented response reading features: [RequestHandler](RequestHandler.md).`GetResourceHandler()`, [ResourceHandler](ResourceHandler.md), [Response](Response.md),  [WebRequest](WebRequest.md), [WebRequestClient](WebRequestClient.md), [Callback](Callback.md).
-  * Added [wxpython-response.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/linux/binaries_64bit/wxpython-response.py?r=c08fc026e625) script that emulates `OnResourceResponse` callback (not yet available in CEF 3) by utilizing [ResourceHandler](ResourceHandler.md) and [WebRequest](WebRequest.md).
+  * Implemented response reading features: [RequestHandler](RequestHandler).`GetResourceHandler()`, [ResourceHandler](ResourceHandler), [Response](Response),  [WebRequest](WebRequest), [WebRequestClient](WebRequestClient), [Callback](Callback).
+  * Added [wxpython-response.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/linux/binaries_64bit/wxpython-response.py?r=c08fc026e625) script that emulates `OnResourceResponse` callback (not yet available in CEF 3) by utilizing [ResourceHandler](ResourceHandler) and [WebRequest](WebRequest).
   * This release was sponsored by Thomas Wusatiuk
 
 Version 27.5 released on September 18, 2013.
@@ -85,7 +85,7 @@ Version 27.5 released on September 18, 2013.
   * This release was sponsored by Rentouch GmbH.
 
 Version 27.4 released on September 14, 2013.
-  * Added off-screen rendering support along with an example using the Kivy framework (see [Issue 69](https://code.google.com/p/cefpython/issues/detail?id=69))
+  * Added off-screen rendering support along with an example using the Kivy framework (see [Issue 69](https://github.com/cztomczak/cefpython/issues/69))
   * Fixed the renderer process crash when js bindings bindToFrames option was set to True
   * This release was sponsored by Rentouch GmbH.
 
@@ -94,43 +94,43 @@ Version 27.3 released on August 7, 2013.
 
 Version 27.2 released on August 5, 2013.
   * Added javascript and python callbacks
-  * Added [JavascriptContextHandler](JavascriptContextHandler.md)
-  * Added [RequestHandler](RequestHandler.md), [Request](Request.md) object, [WebPluginInfo](WebPluginInfo.md) object
-  * Added [LoadHandler](LoadHandler.md)
-  * Added [Cookie](Cookie.md), [CookieManager](CookieManager.md), [CookieVisitor](CookieVisitor.md)
-  * Added new method to the [Browser](Browser.md) object: `ParentWindowWillClose()`.
-  * Fixed [Browser](Browser.md).`CloseBrowser()` behavior
+  * Added [JavascriptContextHandler](JavascriptContextHandler)
+  * Added [RequestHandler](RequestHandler), [Request](Request) object, [WebPluginInfo](WebPluginInfo) object
+  * Added [LoadHandler](LoadHandler)
+  * Added [Cookie](Cookie), [CookieManager](CookieManager), [CookieVisitor](CookieVisitor)
+  * Added new method to the [Browser](Browser) object: `ParentWindowWillClose()`.
+  * Fixed [Browser](Browser).`CloseBrowser()` behavior
   * Updated to CEF 3 rev. 1352, Chrome version 27.0.1453.116.
   * This release is sponsored by Cyan Inc.
 
 Version 27.1 released on July 25, 2013.
-  * Added new methods to the [Frame](Frame.md) object: `GetBrowser()`, `GetParent()`.
-  * Added new methods to the [Browser](Browser.md) object: `GetFrames()`, `GetFrameByIdentifier()`.
+  * Added new methods to the [Frame](Frame) object: `GetBrowser()`, `GetParent()`.
+  * Added new methods to the [Browser](Browser) object: `GetFrames()`, `GetFrameByIdentifier()`.
   * Added javascript bindings
-  * Added new callbacks to [JavascriptContextHandler](JavascriptContextHandler.md): `OnContextCreated()`, `OnContextReleased()`.
+  * Added new callbacks to [JavascriptContextHandler](JavascriptContextHandler): `OnContextCreated()`, `OnContextReleased()`.
   * This release is sponsored by Cyan Inc.
 
 Version 27.0 released on June 24, 2013.
-  * Introducing new naming convention for the binary distributions, see [Issue 68](https://code.google.com/p/cefpython/issues/detail?id=68).
+  * Introducing new naming convention for the binary distributions, see [Issue 68](https://github.com/cztomczak/cefpython/issues/68).
   * Updated to the Chrome version 27.0.1453.110, CEF 3 branch 1453 rev. 1279.
   * Added new options to ApplicationSettings: persist\_session\_cookies, ignore\_certificate\_errors.
   * Initial CEF 3 Linux release
-  * Added new methods to the [Browser](Browser.md) object: `StartDownload()`, `SetMouseCursorChangeDisabled()`, `IsMouseCursorChangeDisabled()`, `WasResized()`, `WasHidden()`, `NotifyScreenInfoChanged()`.
+  * Added new methods to the [Browser](Browser) object: `StartDownload()`, `SetMouseCursorChangeDisabled()`, `IsMouseCursorChangeDisabled()`, `WasResized()`, `WasHidden()`, `NotifyScreenInfoChanged()`.
   * This release is sponsored by Cyan Inc.
 
 Version v13 released on 2013-03-14.
   * Introducing python package installer
   * Updated to Chrome 25.0.1364.68, CEF 3 branch 1364 revision `1094`
-  * Added function [cefpython](cefpython.md).`GetModuleDirectory`()
-  * Updated [wxPython](wxPython.md) example to use EVT\_IDLE instead of timer for the message loop work, optionally you can use EVT\_TIMER by defining USE\_EVT\_IDLE as False
-  * Following options were removed from [BrowserSettings](BrowserSettings.md): auto\_detect\_proxy\_settings, encoding\_detector\_enabled, xss\_auditor\_enabled, site\_specific\_quirks\_disabled, hyperlink\_auditing\_disabled, user\_style\_sheet\_enabled, accelerated\_layers\_disabled, accelerated\_video\_disabled, accelerated\_2d\_canvas\_disabled, accelerated\_painting\_enabled, accelerated\_filters\_disabled, accelerated\_plugins\_enabled, fullscreen\_enabled.
+  * Added function [cefpython](cefpython).`GetModuleDirectory`()
+  * Updated [wxPython](wxPython) example to use EVT\_IDLE instead of timer for the message loop work, optionally you can use EVT\_TIMER by defining USE\_EVT\_IDLE as False
+  * Following options were removed from [BrowserSettings](BrowserSettings): auto\_detect\_proxy\_settings, encoding\_detector\_enabled, xss\_auditor\_enabled, site\_specific\_quirks\_disabled, hyperlink\_auditing\_disabled, user\_style\_sheet\_enabled, accelerated\_layers\_disabled, accelerated\_video\_disabled, accelerated\_2d\_canvas\_disabled, accelerated\_painting\_enabled, accelerated\_filters\_disabled, accelerated\_plugins\_enabled, fullscreen\_enabled.
 
 Version 0.12 released on 2012-12-14.
-  * Changed visual C runtime DLLs to version 9.0.21022.8, the version 9.0.30729.6161 might have caused conflicts, as manifest embedded in python binaries points to version 9.0.21022.8 ([Issue 37](https://code.google.com/p/cefpython/issues/detail?id=37)).
-  * Removed PyWin32 dependence from the PYD module ([Issue 38](https://code.google.com/p/cefpython/issues/detail?id=38)).
-  * Changes in [cefpython](cefpython.md) module: `CreateBrowser()` renamed to `CreateBrowserSync()`, the first param `windowID` changed to WindowInfo class. `GetBrowserByWindowID()` renamed to `GetBrowserByWindowHandle()`.
-  * Changes in [Frame](Frame.md) object: `GetURL()` renamed to `GetUrl()`, `LoadURL()` renamed to `LoadUrl()`.
-  * Changes in [Browser](Browser.md) object: `GetOpenerWindowID()` renamed to `GetOpenerWindowHandle()`. `GetWindowID()` renamed to `GetOuterWindowHandle()`. `GetInnerWindowID()` renamed to `GetWindowHandle()`.
+  * Changed visual C runtime DLLs to version 9.0.21022.8, the version 9.0.30729.6161 might have caused conflicts, as manifest embedded in python binaries points to version 9.0.21022.8 ([Issue 37](https://github.com/cztomczak/cefpython/issues/37)).
+  * Removed PyWin32 dependence from the PYD module ([Issue 38](https://github.com/cztomczak/cefpython/issues/38)).
+  * Changes in [cefpython](cefpython) module: `CreateBrowser()` renamed to `CreateBrowserSync()`, the first param `windowID` changed to WindowInfo class. `GetBrowserByWindowID()` renamed to `GetBrowserByWindowHandle()`.
+  * Changes in [Frame](Frame) object: `GetURL()` renamed to `GetUrl()`, `LoadURL()` renamed to `LoadUrl()`.
+  * Changes in [Browser](Browser) object: `GetOpenerWindowID()` renamed to `GetOpenerWindowHandle()`. `GetWindowID()` renamed to `GetOuterWindowHandle()`. `GetInnerWindowID()` renamed to `GetWindowHandle()`.
 
 Version 0.11 released on 2012-12-02.
   * Added missing Visual C runtime DLLs, revision eaea8692b298.

@@ -1,6 +1,6 @@
 # Build instructions for Mac #
 
-The original instructions on building Chromium/CEF can be found on the CEF project [Branches and Building](https://code.google.com/p/chromiumembedded/wiki/BranchesAndBuilding) wiki page.
+The original instructions on building Chromium/CEF can be found on the CEF project [Branches and Building](https://bitbucket.org/chromiumembedded/cef/wiki/BranchesAndBuilding) wiki page.
 
 Table of contents:
 
@@ -17,7 +17,7 @@ Table of contents:
 ## TODO ##
 
   * Fix HTTPS caching on sites with SSL certificate errors (optional)
-  * Disable the tcmalloc memory allocation global hook (optional, but recommended) - [Issue 155](https://code.google.com/p/cefpython/issues/detail?id=155)
+  * Disable the tcmalloc memory allocation global hook (optional, but recommended) - [Issue 155](https://github.com/cztomczak/cefpython/issues/155)
 
 ## Prepare environment ##
 
@@ -74,7 +74,7 @@ export CXX=g++
 
 ## Install Cython ##
 
-Download Cython 0.19.2 from PYPI. Latest versions are not supported, see [Issue 110](https://code.google.com/p/cefpython/issues/detail?id=110).
+Download Cython 0.19.2 from PYPI. Latest versions are not supported, see [Issue 110](https://github.com/cztomczak/cefpython/issues/110).
 
 https://pypi.python.org/pypi/Cython/0.19.2
 
@@ -86,7 +86,7 @@ python setup.py install
 
 ## Download CEF binaries and build cefclient ##
 
-Download CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
+Download CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
 
 Extract the archive. In our case this will create the `cef_binary_3.1650.1639_macosx32` directory to which we will later reference as the `cef_binary` directory.
 
@@ -103,7 +103,7 @@ Go to the `xcodebuild/Release/` directory and run `cefclient.app` to see if ever
 ## Download the CEF Python sources ##
 
 ```
-git clone https://code.google.com/p/cefpython/ cefpython/
+git clone https://github.com/cztomczak/cefpython
 ```
 
 ## Copy CEF binaries and libraries to the CEF Python directories ##

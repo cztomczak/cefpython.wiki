@@ -26,7 +26,7 @@ Path: C:\Windows\SysWOW64\Macromed\Flash\NPSWF32_11_5_502_110.dll
 
 ## Flash on Linux ##
 
-Flash plugin will crash on Linux in CEF 1, see [Issue 553 in CEF Issue Tracker](http://code.google.com/p/chromiumembedded/issues/detail?id=553).
+Flash plugin will crash on Linux in CEF 1, see [Issue 553 in CEF Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues/553/linux-crash-loading-flash-youtube-video).
 
 ## Custom plugins ##
 

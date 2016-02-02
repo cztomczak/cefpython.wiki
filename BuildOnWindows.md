@@ -1,15 +1,15 @@
 # Build instructions for Windows #
 
-The original instructions on building Chromium/CEF can be found on the CEF project [Branches and Building](https://code.google.com/p/chromiumembedded/wiki/BranchesAndBuilding) wiki page.
+The original instructions on building Chromium/CEF can be found on the CEF project [Branches and Building](https://bitbucket.org/chromiumembedded/cef/wiki/BranchesAndBuilding) wiki page.
 
 Table of contents:
 
 
 ## Preliminary notes ##
 
-  * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
+  * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
   * The path to the chromium directory should not contain any spaces
-  * Compiling cefpython was tested with Python 2.7 / 3.2 (32bit). See [Issue 121](https://code.google.com/p/cefpython/issues/detail?id=121) for Python 3.4 support.
+  * Compiling cefpython was tested with Python 2.7 / 3.2 (32bit). See [Issue 121](https://github.com/cztomczak/cefpython/issues/121) for Python 3.4 support.
   * To build Chromium you will need Windows 7 64-bit or later.
   * The result binaries require at least Windows XP SP3 to run.
   * To build 64-bit binaries you will need VS2008 Pro. The Express edition cannot is missing the x64 platform configuration.
@@ -56,9 +56,9 @@ It should display "Python 2.6.2".
 
 1. Go open the BUILD\_COMPATIBILITY.txt file.
 
-For CEF 1: https://code.google.com/p/cefpython/source/browse/cefpython/cef1/BUILD_COMPATIBILITY.txt
+For CEF 1: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
 
-For CEF 3: https://code.google.com/p/cefpython/source/browse/cefpython/cef3/BUILD_COMPATIBILITY.txt
+For CEF 3: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
 
 Later we will need the "Chromium release url" and and the "CEF repository url" so keep it in sight.
 
@@ -131,7 +131,7 @@ This will download the CEF sources to the "cef" directory inside the Chromium "s
 Run the "git clone" command for the CEF Python repository. This download can take hundreds of megabytes.
 
 ```
-git clone https://code.google.com/p/cefpython/
+git clone https://github.com/cztomczak/cefpython
 ```
 
 ## Fix HTTPS caching on sites with SSL certificate errors (optional) ##
@@ -233,7 +233,7 @@ Build it. Go to the cef_binary/out/Release/lib/ directory and rename "libcef_dll
 <br>
 2b. Change the properties of the "libcef_dll_wrapper" project:<br>
 <ul><li>Set the "C/C++ > Code Generation > Runtime Library" to "Multi-threaded DLL (/MD)".<br>
-</li><li>In "C/C++ > Command Line" add a flag: "-D_HAS_EXCEPTIONS=1" (or set "multi_threaded_dll" in your GYP configuration, see <a href='https://code.google.com/p/chromiumembedded/issues/detail?id=970'>CEF Issue 970</a>).</li></ul>
+</li><li>In "C/C++ > Command Line" add a flag: "-D_HAS_EXCEPTIONS=1" (or set "multi_threaded_dll" in your GYP configuration, see <a href='https://bitbucket.org/chromiumembedded/cef/issues/970/cef3-win-generate-libcef_dll_wrapper'>CEF Issue 970</a>).</li></ul>
 
 Build it. After it's built, go to the "cef_binary/out/Release/lib/" directory. Rename "libcef_dll_wrapper.lib" to "libcef_dll_wrapper_md.lib" and copy it to the "cefpython/cef3/windows/setup/lib_32bit/" directory.<br>
 <br>

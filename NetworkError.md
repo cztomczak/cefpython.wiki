@@ -1,6 +1,6 @@
 # Network error constants #
 
-These constants are for use with: [LoadHandler](LoadHandler.md).`OnLoadError()`, [WebRequestClient](WebRequestClient.md).`OnError()`, [RequestHandler](RequestHandler.md).`OnCertificateError()`.
+These constants are for use with: [LoadHandler](LoadHandler).`OnLoadError()`, [WebRequestClient](WebRequestClient).`OnError()`, [RequestHandler](RequestHandler).`OnCertificateError()`.
 
 For an up-to-date list of error codes see "net\_error\_list.h" in the Chromium trunk: http://src.chromium.org/viewvc/chrome/trunk/src/net/base/net_error_list.h?view=markup
 

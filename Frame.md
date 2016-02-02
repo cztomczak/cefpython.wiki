@@ -20,7 +20,7 @@
 
 > Call javascript function asynchronously. This can also call object's methods, just pass "object.method" as `funcName`. Any valid javascript syntax is allowed as `funcName`, you could even pass an anonymous function here.
 
-> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings.md).IsValueAllowed() (except function, method and instance).
+> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings).IsValueAllowed() (except function, method and instance).
 
 > Passing a python function here is not allowed, it is only possible through JavascriptCallback object.
 
@@ -34,11 +34,11 @@
 
 ### GetBrowser() (Browser) ###
 
-> Returns the [browser](Browser.md) that this frame belongs to.
+> Returns the [browser](Browser) that this frame belongs to.
 
 ### GetParent() (Frame) ###
 
-> Returns the parent of this [frame](Frame.md) or None if this is the main (top-level) frame.
+> Returns the parent of this [frame](Frame) or None if this is the main (top-level) frame.
 
 ### GetIdentifier() (int) ###
 
@@ -61,19 +61,19 @@
 
 > Get property of the `window` object in javascript.
 
-> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings.md).IsValueAllowed() (except function, method and instance).
+> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings).IsValueAllowed() (except function, method and instance).
 
 > If you try to get some javascript native property that its value cannot be converted to the python types above, you will get an error.
 
 ### GetSource(`StringVisitor` visitor) (void) ###
 
 > CEF 3. Retrieve this frame's HTML source as a string sent to the specified
-> visitor. See [StringVisitor](StringVisitor.md) interface.
+> visitor. See [StringVisitor](StringVisitor) interface.
 
 ### GetText(`StringVisitor` visitor) (void) ###
 
 > CEF 3. Retrieve this frame's display text as a string sent to the specified
-> visitor. See [StringVisitor](StringVisitor.md) interface.
+> visitor. See [StringVisitor](StringVisitor) interface.
 
 ### GetSource() (string) ###
 
@@ -105,7 +105,7 @@
 
 > Not yet ported.
 
-> Load the request represented by the |request| object. This is similar to `LoadUrl()`, but gives you  possibility to set custom headears, make a POST request and set the post data. See the [Request](Request.md) class.
+> Load the request represented by the |request| object. This is similar to `LoadUrl()`, but gives you  possibility to set custom headears, make a POST request and set the post data. See the [Request](Request) class.
 
 ### LoadStream(StreamReader `stream`, string `url`) (void) ###
 
@@ -131,7 +131,7 @@
 
 ### Print() (void) ###
 
-> Available only in CEF 1. In CEF 3 use [Browser](Browser.md).`Print()`.
+> Available only in CEF 1. In CEF 3 use [Browser](Browser).`Print()`.
 
 > Execute printing in the this frame.  The user will be prompted with the print dialog appropriate to the operating system.
 
@@ -145,9 +145,9 @@
 
 ### SetProperty(string name, mixed value) (void) ###
 
-> Set property of the `window` object in javascript. You can also set properties before browser is created by using [JavascriptBindings](JavascriptBindings.md).SetProperty().
+> Set property of the `window` object in javascript. You can also set properties before browser is created by using [JavascriptBindings](JavascriptBindings).SetProperty().
 
-> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings.md).IsValueAllowed() (except instance).
+> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings).IsValueAllowed() (except instance).
 
 ### Undo() (void) ###
 
@@ -159,7 +159,7 @@
 
 ### VisitDom(DomVisitor `visitor`) (void) ###
 
-> Not yet ported. CEF DOM handling is prone to memory leaks, thus this function most probably won't be ported. It is recommended to the DOM management through javascript and communicate with the native code through [javascript bindings](JavascriptBindings.md).
+> Not yet ported. CEF DOM handling is prone to memory leaks, thus this function most probably won't be ported. It is recommended to the DOM management through javascript and communicate with the native code through [javascript bindings](JavascriptBindings).
 
 > Visit the DOM document.
 

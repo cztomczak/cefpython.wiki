@@ -1,6 +1,6 @@
 # StreamReader object #
 
-See CEF 1 [RequestHandler](RequestHandler.md).`OnBeforeResourceLoad()`, CEF 1 [ContentFilter](ContentFilter.md).
+See CEF 1 [RequestHandler](RequestHandler).`OnBeforeResourceLoad()`, CEF 1 [ContentFilter](ContentFilter).
 
 void **SetFile**(string file)
 

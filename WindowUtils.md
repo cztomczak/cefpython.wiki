@@ -1,6 +1,6 @@
 # WindowUtils class #
 
-All methods of this class are static. Access this class through [cefpython](cefpython.md).`WindowUtils`.
+All methods of this class are static. Access this class through [cefpython](cefpython).`WindowUtils`.
 
 def **OnSetFocus**(int `windowHandle`, long `msg`, long `wparam`, long `lparam`)
 
@@ -16,13 +16,13 @@ def **OnEraseBackground**(int `windowHandle`, long `msg`, long `wparam`, long `l
 
 > This is a Windows-only function.
 
-def **SetTitle**([Browser](Browser.md) `browser`, str `title`)
+def **SetTitle**([Browser](Browser) `browser`, str `title`)
 
-> Set the title for the main window or popup window. The default implementation of [DisplayHandler](DisplayHandler.md).`OnTitleChange()` calls this method to set the title for a window.
+> Set the title for the main window or popup window. The default implementation of [DisplayHandler](DisplayHandler).`OnTitleChange()` calls this method to set the title for a window.
 
-def **SetIcon**([Browser](Browser.md) `browser`, string `icon`="inherit")
+def **SetIcon**([Browser](Browser) `browser`, string `icon`="inherit")
 
-> Set the icon for the popup window. The default implementation of [DisplayHandler](DisplayHandler.md).`OnTitleChange()` calls this method to set the icon for a window that wasn't created explicitily (for example a popup window), the icon is inherited from the parent window. Icon parameter accepts only "inherit", you cannot pass here a path to an icon (currently not implemented).
+> Set the icon for the popup window. The default implementation of [DisplayHandler](DisplayHandler).`OnTitleChange()` calls this method to set the icon for a window that wasn't created explicitily (for example a popup window), the icon is inherited from the parent window. Icon parameter accepts only "inherit", you cannot pass here a path to an icon (currently not implemented).
 
 def **GetParentHandle**(int `windowHandle`)
 

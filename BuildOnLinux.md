@@ -1,24 +1,24 @@
 # Build instructions for Linux #
 
-The original instructions on building Chromium/CEF can be found on the CEF project [Branches and Building](https://code.google.com/p/chromiumembedded/wiki/BranchesAndBuilding) wiki page.
+The original instructions on building Chromium/CEF can be found on the CEF project [Branches and Building](https://bitbucket.org/chromiumembedded/cef/wiki/BranchesAndBuilding) wiki page.
 
 Table of contents:
 
 
 ## Preliminary notes ##
 
-  * These instructions were tested on Ubuntu 12.04 and Python 2.7. Python 3.4 is not yet supported ([Issue 121](https://code.google.com/p/cefpython/issues/detail?id=121))
+  * These instructions were tested on Ubuntu 12.04 and Python 2.7. Python 3.4 is not yet supported ([Issue 121](https://github.com/cztomczak/cefpython/issues/121))
   * The path to chromium directory should not contain any spaces
-  * If building on Fedora see this comment: https://code.google.com/p/cefpython/issues/detail?id=72#c4
+  * If building on Fedora see this (4.) comment: [comment](https://github.com/cztomczak/cefpython/issues/72)
 
 ## Using precompiled binaries from cefbuilds.com ##
 
 You can use precompiled binaries from [cefbuilds.com](http://cefbuilds.com/), so that it is not required to compile Chromium/CEF from sources. However this comes with some limitations, as such binaries won't have applied patches provided in the instructions on this page. There are several patches applied when building Chromium/CEF from sources:
   * wxpython patch - without this patch you won't be able to run the wxpython examples. However you should be just fine running the `pygtk_.py` example. Not sure about the pyqt/pyside examples, these would need to be tested.
-  * tcmalloc patch - when this patch is not applied, the cefpython library must be imported the very first in application before any other libraries ([Issue 73](https://code.google.com/p/cefpython/issues/detail?id=73))
+  * tcmalloc patch - when this patch is not applied, the cefpython library must be imported the very first in application before any other libraries ([Issue 73](https://github.com/cztomczak/cefpython/issues/73))
   * https caching certificate errors patch - https caching on sites with certificate errors won't be enabled
 
-CEF branch and revision from cefbuilds.com must match the ones provided in the [BUILD\_COMPATIBILITY.txt](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/BUILD_COMPATIBILITY.txthttps://code.google.com/p/cefpython/source/browse/cefpython/cef3/BUILD_COMPATIBILITY.txt) file. For example in a file named "CEF3.1650.1639", the 1650 number is a branch and the 1639 number is a revision. See also the VersionNumbering wiki page for more details.
+CEF branch and revision from cefbuilds.com must match the ones provided in the [BUILD\_COMPATIBILITY.txt](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file. For example in a file named "CEF3.1650.1639", the 1650 number is a branch and the 1639 number is a revision. See also the VersionNumbering wiki page for more details.
 
 When using precompiled binaries you can ignore steps on this page that refer to building Chromium/CEF that do not apply.
 
@@ -61,9 +61,9 @@ g++ --version
 
 1. Go open the BUILD\_COMPATIBILITY.txt file.
 
-For CEF 1: https://code.google.com/p/cefpython/source/browse/cefpython/cef1/BUILD_COMPATIBILITY.txt
+For CEF 1: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
 
-For CEF 3: https://code.google.com/p/cefpython/source/browse/cefpython/cef3/BUILD_COMPATIBILITY.txt
+For CEF 3: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
 
 Later we will need the "Chromium release url" and and the "CEF repository url" so keep it in sight.
 
@@ -148,7 +148,7 @@ Run the "git clone" command for the CEF Python repository. The command below wil
 
 ```
 cd ~/
-git clone https://code.google.com/p/cefpython/
+git clone https://github.com/cztomczak/cefpython
 ```
 
 ## Fix the CEF GTK implementation ##

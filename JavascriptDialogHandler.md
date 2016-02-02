@@ -15,7 +15,7 @@ void **Continue**(bool allow, str userInput)
 
 ## Callbacks ##
 
-bool **OnJavascriptDialog**([Browser](Browser.md) browser, str origin\_url, str accept\_lang, int dialog\_type, str message\_text, str default\_prompt\_text, `JavascriptDialogCallback` callback, bool& suppress\_message`[0]`)
+bool **OnJavascriptDialog**([Browser](Browser) browser, str origin\_url, str accept\_lang, int dialog\_type, str message\_text, str default\_prompt\_text, `JavascriptDialogCallback` callback, bool& suppress\_message`[0]`)
 
 > Called to run a Javascript dialog. The |default\_prompt\_text| value will be
 > specified for prompt dialogs only. Set |suppress\_message| to true and
@@ -38,7 +38,7 @@ cefpython.JSDIALOGTYPE_PROMPT
 ```
 
 
-bool **OnBeforeUnloadJavascriptDialog**([Browser](Browser.md) browser, str message\_text, bool is\_reload, `JavascriptDialogCallback` callback)
+bool **OnBeforeUnloadJavascriptDialog**([Browser](Browser) browser, str message\_text, bool is\_reload, `JavascriptDialogCallback` callback)
 
 > Called to run a dialog asking the user if they want to leave a page. Return
 > false to use the default dialog implementation. Return true if the
@@ -48,13 +48,13 @@ bool **OnBeforeUnloadJavascriptDialog**([Browser](Browser.md) browser, str messa
 > dialog is dismissed.
 
 
-void **OnResetJavascriptDialogState**([Browser](Browser.md) browser)
+void **OnResetJavascriptDialogState**([Browser](Browser) browser)
 
 > Called to cancel any pending dialogs and reset any saved dialog state. Will
 > be called due to events like page navigation irregardless of whether any
 > dialogs are currently pending.
 
 
-void **OnJavascriptDialogClosed**([Browser](Browser.md) browser)
+void **OnJavascriptDialogClosed**([Browser](Browser) browser)
 
 > Called when the default implementation dialog is closed.

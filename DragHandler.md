@@ -3,14 +3,14 @@
 Implement this interface to handle events related to dragging. The
 methods of this class will be called on the UI thread.
 
-For an example of how to implement a handler see [cefpython](cefpython.md).`CreateBrowser()`. For a list of all handler interfaces
-see [API > Client handlers](API#Client_handlers.md).
+For an example of how to implement a handler see [cefpython](cefpython).`CreateBrowser()`. For a list of all handler interfaces
+see [API > Client handlers](API#Client_handlers).
 
 The `DragHandler` tests can be found in the wxpython.py script.
 
 ## CEF 1 ##
 
-bool **OnDragStart**([Browser](Browser.md) browser, [DragData](DragData.md) dragData, `DragOperation` mask)
+bool **OnDragStart**([Browser](Browser) browser, [DragData](DragData) dragData, `DragOperation` mask)
 
 > Called when the browser window initiates a drag event. |dragData|
 > contains the drag event data and |mask| represents the type of drag
@@ -29,7 +29,7 @@ Move<br>
 Delete<br>
 Every<br></blockquote>
 
-bool <b>OnDragEnter</b>(<a href='Browser.md'>Browser</a> browser, <a href='DragData.md'>DragData</a> dragData, <code>DragOperation</code> mask)<br>
+bool <b>OnDragEnter</b>(<a href='Browser'>Browser</a> browser, <a href='DragData'>DragData</a> dragData, <code>DragOperation</code> mask)<br>
 <br>
 <blockquote>Called when an external drag event enters the browser window. |dragData|<br>
 contains the drag event data and |mask| represents the type of drag<br>

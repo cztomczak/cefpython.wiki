@@ -7,22 +7,22 @@ The cookie tests can be found in the wxpython.py script.
 
 ## CEF 3 ##
 
-static [CookieManager](CookieManager.md) **GetGlobalManager**()
+static [CookieManager](CookieManager) **GetGlobalManager**()
 
 > Returns the global cookie manager. By default data will be stored at
-> [ApplicationSettings](ApplicationSettings.md).cache\_path if specified or in memory otherwise.
+> [ApplicationSettings](ApplicationSettings).cache\_path if specified or in memory otherwise.
 
-static [CookieManager](CookieManager.md) **CreateManager**(string path, bool `persistSessionCookies`=False)
+static [CookieManager](CookieManager) **CreateManager**(string path, bool `persistSessionCookies`=False)
 
 > Creates a new cookie manager. Otherwise, data will be stored at the
 > specified |path|. To persist session cookies (cookies without an expiry
 > date or validity interval) set |persistSessionCookies|
-> to true. If using global manager then see the [ApplicationSettings](ApplicationSettings.md).`persist_session_cookies`
+> to true. If using global manager then see the [ApplicationSettings](ApplicationSettings).`persist_session_cookies`
 > option. Session cookies are generally intended to be transient and most
 > Web browsers do not persist them. Returns None if creation fails.
 
 > You can have a separate cookie manager for each browser,
-> see [RequestHandler](RequestHandler.md).`GetCookieManager()`.
+> see [RequestHandler](RequestHandler).`GetCookieManager()`.
 
 void **SetSupportedSchemes**(list schemes)
 
@@ -30,7 +30,7 @@ void **SetSupportedSchemes**(list schemes)
 > "https" schemes are supported. Must be called before any cookies are
 > accessed.
 
-bool **VisitAllCookies**([CookieVisitor](CookieVisitor.md) object)
+bool **VisitAllCookies**([CookieVisitor](CookieVisitor) object)
 
 > Visit all cookies. The returned cookies are ordered by longest path,
 > then by earliest creation date. Returns false if cookies cannot be
@@ -41,7 +41,7 @@ bool **VisitAllCookies**([CookieVisitor](CookieVisitor.md) object)
 > visiting cookies, otherwise it gets destroyed and the `CookieVisitor` callbacks
 > won't be called.
 
-bool **VisitUrlCookies**(string url, bool includeHttpOnly, [CookieVisitor](CookieVisitor.md) object)
+bool **VisitUrlCookies**(string url, bool includeHttpOnly, [CookieVisitor](CookieVisitor) object)
 
 > Visit a subset of cookies. The results are filtered by the given url
 > scheme, host, domain and path. If |includeHttpOnly| is true HTTP-only
@@ -54,7 +54,7 @@ bool **VisitUrlCookies**(string url, bool includeHttpOnly, [CookieVisitor](Cooki
 > visiting cookies, otherwise it gets destroyed and the `CookieVisitor` callbacks
 > won't be called.
 
-void **SetCookie**(string url, [Cookie](Cookie.md) cookie)
+void **SetCookie**(string url, [Cookie](Cookie) cookie)
 
 > Sets a cookie given a valid URL and a `Cookie` object.
 > It will check for disallowed characters (e.g. the ';' character is disallowed
@@ -103,22 +103,22 @@ bool **FlushStore**(`CompletionHandler` handler)
 
 ## CEF 1 ##
 
-static [CookieManager](CookieManager.md) **GetGlobalManager**()
+static [CookieManager](CookieManager) **GetGlobalManager**()
 
 > Returns the global cookie manager. By default data will be stored at
-> [ApplicationSettings](ApplicationSettings.md).cache\_path if specified or in memory otherwise.
+> [ApplicationSettings](ApplicationSettings).cache\_path if specified or in memory otherwise.
 
-static [CookieManager](CookieManager.md) **CreateManager**(string path)
+static [CookieManager](CookieManager) **CreateManager**(string path)
 
 > Creates a new cookie manager. Otherwise, data will be stored at the
 > specified |path|. To persist session cookies (cookies without an expiry
 > date or validity interval) set |persist\_session\_cookies|
-> to true. If using global manager then see the [ApplicationSettings](ApplicationSettings.md).`persist_session_cookies`
+> to true. If using global manager then see the [ApplicationSettings](ApplicationSettings).`persist_session_cookies`
 > option. Session cookies are generally intended to be transient and most
 > Web browsers do not persist them. Returns None if creation fails.
 
 > You can have a separate cookie manager for each browser,
-> see [RequestHandler](RequestHandler.md).`GetCookieManager()`.
+> see [RequestHandler](RequestHandler).`GetCookieManager()`.
 
 void **SetSupportedSchemes**(list schemes)
 
@@ -126,7 +126,7 @@ void **SetSupportedSchemes**(list schemes)
 > "https" schemes are supported. Must be called before any cookies are
 > accessed.
 
-bool **VisitAllCookies**([CookieVisitor](CookieVisitor.md) object)
+bool **VisitAllCookies**([CookieVisitor](CookieVisitor) object)
 
 > Visit all cookies. The returned cookies are ordered by longest path,
 > then by earliest creation date. Returns false if cookies cannot be
@@ -137,7 +137,7 @@ bool **VisitAllCookies**([CookieVisitor](CookieVisitor.md) object)
 > visiting cookies, otherwise it gets destroyed and the `CookieVisitor` callbacks
 > won't be called.
 
-bool **VisitUrlCookies**(string url, bool includeHttpOnly, [CookieVisitor](CookieVisitor.md) object)
+bool **VisitUrlCookies**(string url, bool includeHttpOnly, [CookieVisitor](CookieVisitor) object)
 
 > Visit a subset of cookies. The results are filtered by the given url
 > scheme, host, domain and path. If |includeHttpOnly| is true HTTP-only
@@ -150,7 +150,7 @@ bool **VisitUrlCookies**(string url, bool includeHttpOnly, [CookieVisitor](Cooki
 > visiting cookies, otherwise it gets destroyed and the `CookieVisitor` callbacks
 > won't be called.
 
-void **SetCookie**(string url, [Cookie](Cookie.md) cookie)
+void **SetCookie**(string url, [Cookie](Cookie) cookie)
 
 > Sets a cookie given a valid URL and a `Cookie` object.
 > It will check for disallowed characters (e.g. the ';' character is disallowed

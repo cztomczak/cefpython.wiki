@@ -1,6 +1,6 @@
 # PaintBuffer object #
 
-This object is related to: [Browser](Browser.md).GetImage() and [RenderHandler](RenderHandler.md).OnPaint().
+This object is related to: [Browser](Browser).GetImage() and [RenderHandler](RenderHandler).OnPaint().
 
 long **GetIntPointer**()
 

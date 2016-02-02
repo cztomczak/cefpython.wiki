@@ -1,15 +1,12 @@
 # `JavascriptBindings` class #
 
-Table of contents:
-
-
 ## Introduction ##
 
-With this class you can expose python functions, objects and data. Binding is made to javascript "window" object. Instantiate this class and pass it to [cefpython](cefpython.md).CreateBrowserSync(). See also [javascript callbacks](JavascriptCallback.md).
+With this class you can expose python functions, objects and data. Binding is made to javascript "window" object. Instantiate this class and pass it to [cefpython](cefpython).CreateBrowserSync(). See also [javascript callbacks](JavascriptCallback).
 
-To initiate communication from python, when there is no javascript callback available yet, use [Frame](Frame.md).`ExecuteJavascript()` or [Frame](Frame.md).`ExecuteFunction()`. To get main frame for browser call [Browser](Browser.md).`GetMainFrame()`.
+To initiate communication from python, when there is no javascript callback available yet, use [Frame](Frame).`ExecuteJavascript()` or [Frame](Frame).`ExecuteFunction()`. To get main frame for browser call [Browser](Browser).`GetMainFrame()`.
 
-When integrating javascript with python, javascript exceptions may become python exceptions when using javascript or python callbacks. Read more about javascript errors handling [here](JavascriptErrors.md).
+When integrating javascript with python, javascript exceptions may become python exceptions when using javascript or python callbacks. Read more about javascript errors handling [here](JavascriptErrors).
 
 In CEF 3 communication between javascript and python can only be asynchronous. It is due multi-process architecture. Javascript runs in the renderer process, while python runs in the browser process. Communication is done using IPC messaging between processes. When you need to return value in a python or javascript function, then the solution is to use [callbacks](https://en.wikipedia.org/wiki/Callback_(computer_programming)). Both python callbacks and javascript callbacks are supported.
 
@@ -17,7 +14,7 @@ There are plans to support binding data by reference (a list, dict or object's p
 
 ## Example usage ##
 
-See the [wxpython.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/windows/binaries_32bit/wxpython.py) example for an example usage of javascript bindings, javascript callbacks and python callbacks.
+See the [wxpython.py](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/wxpython.py) example for an example usage of javascript bindings, javascript callbacks and python callbacks.
 
 ## Methods ##
 
@@ -52,7 +49,7 @@ See the [wxpython.py](https://code.google.com/p/cefpython/source/browse/cefpytho
 
 <blockquote>Call this to rebind javascript bindings. This is useful when using reload() on python's module, you can make changes to application and see it instantly without having to re-launch application. After you reload() module set all the bindings again using SetFunction/SetObject/SetProperty methods, then call Rebind() to rebind it to javascript. See <a href='https://code.google.com/p/cefpython/issues/detail?id=12'>Issue 12</a> (<a href='http://cefpython.googlecode.com/issues/attachment?aid=120013000&name=reload_example.zip&token=lq-FNXxmXyjmXwFMvwYPLIEW1PY%3A1347648551040'>reload_example.zip</a>) for an example.</blockquote>
 
-<blockquote>There is an another way of doing rebinding, you can call <a href='Frame.md'>Frame</a>.SetProperty(), but this is not best performant way as it creates a C++ class V8FunctionHandler for each function, when doing Rebind() there is only one such class created. <a href='Frame.md'>Frame</a>.SetProperty() is also more limited, you cannot bind objects using it, though it could be supported, I'm wondering whether there is a need for that, it would allow to pass objects as arguments to javascript callbacks so maybe it will be implemented in the future. Also Rebind() does bindings to frames and popups automatically according to bindToFrames and bindToPopups constructor options, while using <a href='Frame.md'>Frame</a>.SetProperty() you would need to take care of that by yourself.</blockquote>
+<blockquote>There is an another way of doing rebinding, you can call <a href='Frame'>Frame</a>.SetProperty(), but this is not best performant way as it creates a C++ class V8FunctionHandler for each function, when doing Rebind() there is only one such class created. <a href='Frame'>Frame</a>.SetProperty() is also more limited, you cannot bind objects using it, though it could be supported, I'm wondering whether there is a need for that, it would allow to pass objects as arguments to javascript callbacks so maybe it will be implemented in the future. Also Rebind() does bindings to frames and popups automatically according to bindToFrames and bindToPopups constructor options, while using <a href='Frame'>Frame</a>.SetProperty() you would need to take care of that by yourself.</blockquote>
 
 <blockquote>Rebind does not solve all scenarios, take for example: what happens if you pass a python callback to javascript and then do rebindings? You still get old function referenced in javascript.</blockquote>
 
@@ -109,6 +106,6 @@ See the [wxpython.py](https://code.google.com/p/cefpython/source/browse/cefpytho
 
 <blockquote>Mixed type is one that can be converted to javascript types, see IsValueAllowed() for a full list.</blockquote>
 
-<blockquote>To get the value during runtime (as it might been changed via javascript) call <a href='Frame.md'>Frame</a>.GetProperty().</blockquote>
+<blockquote>To get the value during runtime (as it might been changed via javascript) call <a href='Frame'>Frame</a>.GetProperty().</blockquote>
 
-<blockquote>This function copies the values and converts them to V8 Javascript values (the only exception are functions and methods), if you pass a Dictionary don't expect that if you change it later and then call <a href='Frame.md'>Frame</a>.GetProperty that you will get the modified value.
+<blockquote>This function copies the values and converts them to V8 Javascript values (the only exception are functions and methods), if you pass a Dictionary don't expect that if you change it later and then call <a href='Frame'>Frame</a>.GetProperty that you will get the modified value.

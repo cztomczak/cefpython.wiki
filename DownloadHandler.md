@@ -1,6 +1,6 @@
 # DownloadHandler callbacks #
 
-See also [Browser](Browser.md).`StartDownload()`.
+See also [Browser](Browser).`StartDownload()`.
 
 ## CEF 3 ##
 
@@ -15,7 +15,7 @@ A download handler with callbacks like `OnBeforeDownload` and
 
 ## CEF 1 ##
 
-See [RequestHandler](RequestHandler.md).`GetDownloadHandler()`.
+See [RequestHandler](RequestHandler).`GetDownloadHandler()`.
 
 You must keep a strong reference to the `DownloadHandler` object while downloading, otherwise it gets destroyed and the `DownloadHandler` callbacks won't be called.
 

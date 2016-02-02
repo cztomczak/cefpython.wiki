@@ -1,18 +1,15 @@
 # Internal development #
 
-Table of contents:
-
-
 ## Build instructions ##
 
 See build instructions on these wiki pages:
-  * [BuildOnWindows](BuildOnWindows.md)
-  * [BuildOnLinux](BuildOnLinux.md)
-  * [BuildOnMac](BuildOnMac.md)
+  * [BuildOnWindows](BuildOnWindows)
+  * [BuildOnLinux](BuildOnLinux)
+  * [BuildOnMac](BuildOnMac)
 
 ## Sending patches ##
 
-When attaching a patch in the Issue Tracker please also provide tests for the new functionality if applies. It can be a manual test added to the wxpython.py example or a unit test (see [Issue 59](https://code.google.com/p/cefpython/issues/detail?id=59)). Please ensure that all new functionality was tested.
+When attaching a patch in the Issue Tracker please also provide tests for the new functionality if applies. It can be a manual test added to the wxpython.py example or a unit test (see [Issue 59](https://github.com/cztomczak/cefpython/issues/59)). Please ensure that all new functionality was tested.
 
 See also code style guidelines below.
 

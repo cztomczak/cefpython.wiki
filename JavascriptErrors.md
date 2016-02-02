@@ -4,7 +4,7 @@ Typically when you browse a webpage your javascript errors appear in the develop
 
 ## Catching errors programmatically ##
 
-To catch errors programmatically implement [JavascriptContextHandler](JavascriptContextHandler.md).`OnUncaughtException()`.
+To catch errors programmatically implement [JavascriptContextHandler](JavascriptContextHandler).`OnUncaughtException()`.
 
 ## Javascript bindings and callbacks ##
 
@@ -12,4 +12,4 @@ When a python function is invoked from javascript and it fails, a python excepti
 
 A python exception might be thrown when in a context of a javascript callback. For example: javascript invokes a python function and passes a javascript callback to it, which is later called when python function finishes its job, if there is a javascript exception thrown during execution of the javascript callback, then a python exception will be thrown.
 
-See also [Issue 11](https://code.google.com/p/cefpython/issues/detail?id=11) - "Throw JS / Python exceptions according to execution context".
+See also [Issue 11](https://github.com/cztomczak/cefpython/issues/11) - "Throw JS / Python exceptions according to execution context".

@@ -10,22 +10,22 @@ on the same thread that created it.
 
 The `WebRequest` example can be found in the `wxpython-response.py` script on Linux.
 
-static [WebRequest](WebRequest.md) **Create**([Request](Request.md) request, [WebRequestClient](WebRequestClient.md) handler)
+static [WebRequest](WebRequest) **Create**([Request](Request) request, [WebRequestClient](WebRequestClient) handler)
 
-> You cannot instantiate [WebRequest](WebRequest.md) class directly, use this static
+> You cannot instantiate [WebRequest](WebRequest) class directly, use this static
 > method instead by calling `cefpython.WebRequest.Create()`.
 
-> The first parameter is a [Request](Request.md) object that needs to be created
+> The first parameter is a [Request](Request) object that needs to be created
 > by calling `cefpython.Request.CreateRequest()`.
 
-> The [WebRequestClient](WebRequestClient.md) handler is a python class that implements
-> the [WebRequestClient](WebRequestClient.md) callbacks.
+> The [WebRequestClient](WebRequestClient) handler is a python class that implements
+> the [WebRequestClient](WebRequestClient) callbacks.
 
-> You must keep a strong reference to the [WebRequest](WebRequest.md) object
+> You must keep a strong reference to the [WebRequest](WebRequest) object
 > during the request, otherwise it gets destroyed and
-> the [WebRequestClient](WebRequestClient.md) callbacks won't get called.
+> the [WebRequestClient](WebRequestClient) callbacks won't get called.
 
-[Request](Request.md) **GetRequest**()
+[Request](Request) **GetRequest**()
 
 > Returns the request object used to create this URL request. The returned
 > object is read-only and should not be modified.
@@ -40,12 +40,12 @@ static [WebRequest](WebRequest.md) **Create**([Request](Request.md) request, [We
 <code>cefpython.WebRequest.Status["Canceled"]</code> - Request was canceled programatically.<br>
 <code>cefpython.WebRequest.Status["Failed"]</code> - Request failed for some reason.<br></blockquote>
 
-<a href='NetworkError.md'>NetworkError</a> <b>GetRequestError</b>()<br>
+<a href='NetworkError'>NetworkError</a> <b>GetRequestError</b>()<br>
 <br>
 <blockquote>Returns the request error if status is "Canceled" or "Failed", or 0<br>
 otherwise.</blockquote>
 
-<a href='Response.md'>Response</a> <b>GetResponse</b>()<br>
+<a href='Response'>Response</a> <b>GetResponse</b>()<br>
 <br>
 <blockquote>Returns the response, or None if no response information is available.<br>
 Response information will only be available after the upload has completed.<br>
@@ -65,20 +65,20 @@ any thread.<br>
 <br>
 The <code>WebRequest</code> test can be found in the wxpython.py script.<br>
 <br>
-static <a href='WebRequest.md'>WebRequest</a> <b>CreateWebRequest</b>(<a href='Request.md'>Request</a> request, <a href='WebRequestClient.md'>WebRequestClient</a> handler)<br>
+static <a href='WebRequest'>WebRequest</a> <b>CreateWebRequest</b>(<a href='Request'>Request</a> request, <a href='WebRequestClient'>WebRequestClient</a> handler)<br>
 <br>
-<blockquote>You cannot instantiate <a href='WebRequest.md'>WebRequest</a> class directly, use this static<br>
+<blockquote>You cannot instantiate <a href='WebRequest'>WebRequest</a> class directly, use this static<br>
 method instead by calling <code>cefpython.WebRequest.CreateWebRequest()</code>.</blockquote>
 
-<blockquote>The first parameter is a <a href='Request.md'>Request</a> object that needs to be created<br>
+<blockquote>The first parameter is a <a href='Request'>Request</a> object that needs to be created<br>
 by calling <code>cefpython.Request.CreateRequest()</code>.</blockquote>
 
-<blockquote>The <a href='WebRequestClient.md'>WebRequestClient</a> handler is a python class that implements<br>
-one/all/none of the <a href='WebRequestClient.md'>WebRequestClient</a> callbacks.</blockquote>
+<blockquote>The <a href='WebRequestClient'>WebRequestClient</a> handler is a python class that implements<br>
+one/all/none of the <a href='WebRequestClient'>WebRequestClient</a> callbacks.</blockquote>
 
-<blockquote>You must keep a strong reference to the <a href='WebRequest.md'>WebRequest</a> object<br>
+<blockquote>You must keep a strong reference to the <a href='WebRequest'>WebRequest</a> object<br>
 during the request, otherwise it gets destroyed and<br>
-the <a href='WebRequestClient.md'>WebRequestClient</a> callbacks won't be called.</blockquote>
+the <a href='WebRequestClient'>WebRequestClient</a> callbacks won't be called.</blockquote>
 
 void <b>Cancel</b>()<br>
 <br>

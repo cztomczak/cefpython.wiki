@@ -1,6 +1,6 @@
 # WebPluginInfo object #
 
-See [RequestHandler](RequestHandler.md).`OnBeforePluginLoad()`.
+See [RequestHandler](RequestHandler).`OnBeforePluginLoad()`.
 
 string **GetName**()
 

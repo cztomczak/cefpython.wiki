@@ -1,6 +1,6 @@
 # Cookie class #
 
-See also [CookieManager](CookieManager.md).`SetCookie()` and [CookieVisitor](CookieVisitor.md).`Visit()`.
+See also [CookieManager](CookieManager).`SetCookie()` and [CookieVisitor](CookieVisitor).`Visit()`.
 
 ## CEF 1, CEF 3 ##
 

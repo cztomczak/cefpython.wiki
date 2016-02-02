@@ -1,7 +1,5 @@
 # Audio and Video support #
 
-Table of contents: 
-
 ## CEF 3 ##
 
 CEF 3 supports WebM & Ogg Theora video codecs. MPEG-4 & H.264
@@ -14,9 +12,8 @@ as there are licensing issues:
 > without a licensing agreement may violate the law in certain countries.
 > You should discuss with a lawyer if appropriate.
 
-The quote above is from comment #7 in the CEF [Issue 371](https://code.google.com/p/cefpython/issues/detail?id=371):<br>
+The quote above is from comment #7 in the CEF [Issue 371](https://bitbucket.org/chromiumembedded/cef/issues/371/cannot-play-proprietary-audio-or-video):<br>
 "Cannot play proprietary audio or video formats"<br>
-<a href='http://code.google.com/p/chromiumembedded/issues/detail?id=371'>http://code.google.com/p/chromiumembedded/issues/detail?id=371</a>
 
 <h4>Audio support</h4>
 

@@ -4,29 +4,29 @@ Implement this interface to handle events when window rendering is disabled (off
 
 ## CEF 3 ##
 
-bool **GetRootScreenRect**([Browser](Browser.md) browser, list out `rect`)
+bool **GetRootScreenRect**([Browser](Browser) browser, list out `rect`)
 
 > Called to retrieve the root window rectangle in screen coordinates. Return true if the rectangle was provided.
 
-bool **GetViewRect**([Browser](Browser.md) `browser`, list out `rect`)
+bool **GetViewRect**([Browser](Browser) `browser`, list out `rect`)
 
 > Called to retrieve the view rectangle which is relative to screen coordinates. Return true if the rectangle was provided.
 
 > The `rect` list should contain 4 elements: [x, y, width, height].
 
-bool **GetScreenRect**([Browser](Browser.md) `browser`, list out `rect`)
+bool **GetScreenRect**([Browser](Browser) `browser`, list out `rect`)
 
 > Called to retrieve the simulated screen rectangle. Return true if the rectangle was provided.
 
 > The `rect` list should contain 4 elements: [x, y, width, height].
 
-bool **GetScreenPoint**([Browser](Browser.md) `browser`, int `viewX`, int `viewY`, list out `screenCoordinates`)
+bool **GetScreenPoint**([Browser](Browser) `browser`, int `viewX`, int `viewY`, list out `screenCoordinates`)
 
 > Called to retrieve the translation from view coordinates to actual screen coordinates. Return true if the screen coordinates were provided.
 
 > The `screenCoordinates` list should contain 2 elements: [x, y].
 
-bool **GetScreenInfo**([Browser](Browser.md) browser, `CefScreenInfo`& screen\_info)
+bool **GetScreenInfo**([Browser](Browser) browser, `CefScreenInfo`& screen\_info)
 
 > Not yet implemented.
 
@@ -86,17 +86,17 @@ typedef struct _cef_screen_info_t {
   cef_rect_t available_rect;
 ```
 
-void **OnPopupShow**([Browser](Browser.md) `browser`, bool `show`)
+void **OnPopupShow**([Browser](Browser) `browser`, bool `show`)
 
 > Called when the browser wants to show or hide the popup widget. The popup should be shown if |show| is true and hidden if |show| is false.
 
-void **OnPopupSize**([Browser](Browser.md) `browser`, list `rect`)
+void **OnPopupSize**([Browser](Browser) `browser`, list `rect`)
 
 > Called when the browser wants to move or resize the popup widget. |rect| contains the new location and size.
 
 > The `rect` list should contain 4 elements: [x, y, width, height].
 
-void **OnPaint**([Browser](Browser.md) `browser`, int `paintElementType`, list out  `dirtyRects`, [PaintBuffer](PaintBuffer.md) `buffer`, int width, int height)
+void **OnPaint**([Browser](Browser) `browser`, int `paintElementType`, list out  `dirtyRects`, [PaintBuffer](PaintBuffer) `buffer`, int width, int height)
 
 > Called when an element should be painted. |paintElementType| indicates whether the element is the view or the popup widget. |buffer| contains the pixel data for the whole image. |dirtyRects| contains the set of rectangles that need to be repainted. On Windows |buffer| will be width\*height\*4 bytes in size and represents a BGRA image with an upper-left origin. The BrowserSettings.animation\_frame\_rate value controls the rate at which this method is called.
 
@@ -107,13 +107,13 @@ void **OnPaint**([Browser](Browser.md) `browser`, int `paintElementType`, list o
 
 <blockquote><code>dirtyRects</code> is a list of rects: [[x, y, width, height], [..]]</blockquote>
 
-void <b>OnCursorChange</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, CursorHandle <code>cursor</code>)<br>
+void <b>OnCursorChange</b>(<a href='Browser'>Browser</a> <code>browser</code>, CursorHandle <code>cursor</code>)<br>
 <br>
 <blockquote>Called when the browser window's cursor has changed.</blockquote>
 
 <blockquote><code>CursorHandle</code> is an int pointer.</blockquote>
 
-void <b>OnScrollOffsetChanged</b>(<a href='Browser.md'>Browser</a> browser)<br>
+void <b>OnScrollOffsetChanged</b>(<a href='Browser'>Browser</a> browser)<br>
 <br>
 <blockquote>Called when the scroll offset has changed.</blockquote>
 
@@ -121,35 +121,35 @@ void <b>OnScrollOffsetChanged</b>(<a href='Browser.md'>Browser</a> browser)<br>
 
 In CEF 1 off-screen rendering is not supported on Linux.<br>
 <br>
-bool <b>GetViewRect</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, list out <code>rect</code>)<br>
+bool <b>GetViewRect</b>(<a href='Browser'>Browser</a> <code>browser</code>, list out <code>rect</code>)<br>
 <br>
 <blockquote>Called to retrieve the view rectangle which is relative to screen coordinates. Return true if the rectangle was provided.</blockquote>
 
 <blockquote>The <code>rect</code> list should contain 4 elements: [x, y, width, height].</blockquote>
 
-bool <b>GetScreenRect</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, list out <code>rect</code>)<br>
+bool <b>GetScreenRect</b>(<a href='Browser'>Browser</a> <code>browser</code>, list out <code>rect</code>)<br>
 <br>
 <blockquote>Called to retrieve the simulated screen rectangle. Return true if the rectangle was provided.</blockquote>
 
 <blockquote>The <code>rect</code> list should contain 4 elements: [x, y, width, height].</blockquote>
 
-bool <b>GetScreenPoint</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, int <code>viewX</code>, int <code>viewY</code>, list out <code>screenCoordinates</code>)<br>
+bool <b>GetScreenPoint</b>(<a href='Browser'>Browser</a> <code>browser</code>, int <code>viewX</code>, int <code>viewY</code>, list out <code>screenCoordinates</code>)<br>
 <br>
 <blockquote>Called to retrieve the translation from view coordinates to actual screen coordinates. Return true if the screen coordinates were provided.</blockquote>
 
 <blockquote>The <code>screenCoordinates</code> list should contain 2 elements: [x, y].</blockquote>
 
-void <b>OnPopupShow</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, bool <code>show</code>)<br>
+void <b>OnPopupShow</b>(<a href='Browser'>Browser</a> <code>browser</code>, bool <code>show</code>)<br>
 <br>
 <blockquote>Called when the browser wants to show or hide the popup widget. The popup should be shown if |show| is true and hidden if |show| is false.</blockquote>
 
-void <b>OnPopupSize</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, list <code>rect</code>)<br>
+void <b>OnPopupSize</b>(<a href='Browser'>Browser</a> <code>browser</code>, list <code>rect</code>)<br>
 <br>
 <blockquote>Called when the browser wants to move or resize the popup widget. |rect| contains the new location and size.</blockquote>
 
 <blockquote>The <code>rect</code> list should contain 4 elements: [x, y, width, height].</blockquote>
 
-void <b>OnPaint</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, int <code>paintElementType</code>, list out  <code>dirtyRects</code>, <a href='PaintBuffer.md'>PaintBuffer</a> <code>buffer</code>)<br>
+void <b>OnPaint</b>(<a href='Browser'>Browser</a> <code>browser</code>, int <code>paintElementType</code>, list out  <code>dirtyRects</code>, <a href='PaintBuffer'>PaintBuffer</a> <code>buffer</code>)<br>
 <br>
 <blockquote>Called when an element should be painted. |paintElementType| indicates whether the element is the view or the popup widget. |buffer| contains the pixel data for the whole image. |dirtyRects| contains the set of rectangles that need to be repainted. On Windows |buffer| will be width*height*4 bytes in size and represents a BGRA image with an upper-left origin. The BrowserSettings.animation_frame_rate value controls the rate at which this method is called.</blockquote>
 
@@ -160,7 +160,7 @@ cefpython.<code>PET_POPUP</code><br></blockquote>
 
 <blockquote><code>dirtyRects</code> is a list of rects: [[x, y, width, height], [..]]</blockquote>
 
-void <b>OnCursorChange</b>(<a href='Browser.md'>Browser</a> <code>browser</code>, CursorHandle <code>cursor</code>)<br>
+void <b>OnCursorChange</b>(<a href='Browser'>Browser</a> <code>browser</code>, CursorHandle <code>cursor</code>)<br>
 <br>
 <blockquote>Called when the browser window's cursor has changed.</blockquote>
 

@@ -1,6 +1,6 @@
 # `Response` object #
 
-This object is passed as parameter to [RequestHandler](RequestHandler.md).OnBeforeResourceLoad() and [RequestHandler](RequestHandler.md).OnResourceResponse().
+This object is passed as parameter to [RequestHandler](RequestHandler).OnBeforeResourceLoad() and [RequestHandler](RequestHandler).OnResourceResponse().
 
 ## CEF 3 ##
 

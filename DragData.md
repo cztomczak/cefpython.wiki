@@ -3,7 +3,7 @@
 Object used to represent drag data. The methods of this class
 may be called on any thread.
 
-See [DragHandler](DragHandler.md).`OnDragStart()` and [DragHandler](DragHandler.md).`OnDragEnter`.
+See [DragHandler](DragHandler).`OnDragStart()` and [DragHandler](DragHandler).`OnDragEnter`.
 
 ## CEF 1 ##
 

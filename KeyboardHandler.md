@@ -2,11 +2,11 @@
 
 This handler allows you to handle events related to keyboard input and is called only for the main frame.
 
-For an example of how to implement handler see [cefpython](cefpython.md).CreateBrowser(). For a list of all handler interfaces see [API > Client handlers](API#Client_handlers.md).
+For an example of how to implement handler see [cefpython](cefpython).CreateBrowser(). For a list of all handler interfaces see [API > Client handlers](API#Client_handlers).
 
 ## CEF 3 ##
 
-bool **OnPreKeyEvent**([Browser](Browser.md) browser, `KeyEvent` event, `MSG*|GdkEvent*|NSEvent*` eventHandle, list& isKeyboardShortcutOut)
+bool **OnPreKeyEvent**([Browser](Browser) browser, `KeyEvent` event, `MSG*|GdkEvent*|NSEvent*` eventHandle, list& isKeyboardShortcutOut)
 
 > Called before a keyboard event is sent to the renderer. |event| contains
 > information about the keyboard event. |eventHandle| is the operating system
@@ -50,7 +50,7 @@ bool **OnPreKeyEvent**([Browser](Browser.md) browser, `KeyEvent` event, `MSG*|Gd
 <code>cefpython.EVENTFLAG_IS_RIGHT</code><br></blockquote>
 
 
-bool <b>OnKeyEvent</b>(<a href='Browser.md'>Browser</a> browser, <code>KeyEvent</code> event, <code>MSG*|GdkEvent*|NSEvent*</code> eventHandle)<br>
+bool <b>OnKeyEvent</b>(<a href='Browser'>Browser</a> browser, <code>KeyEvent</code> event, <code>MSG*|GdkEvent*|NSEvent*</code> eventHandle)<br>
 <br>
 <blockquote>Called after the renderer and <code>JavaScript</code> in the page has had a chance to<br>
 handle the event. |event| contains information about the keyboard event.<br>
@@ -61,7 +61,7 @@ the keyboard event was handled or false otherwise.</blockquote>
 
 <h2>CEF 1</h2>
 
-bool <b>OnKeyEvent</b>(<a href='Browser.md'>Browser</a> browser, int eventType, <a href='VirtualKey.md'>VirtualKey</a> keyCode, int modifiers, bool isSystemKey, bool isAfterJavascript)<br>
+bool <b>OnKeyEvent</b>(<a href='Browser'>Browser</a> browser, int eventType, <a href='VirtualKey'>VirtualKey</a> keyCode, int modifiers, bool isSystemKey, bool isAfterJavascript)<br>
 <br>
 <blockquote>Called when the browser component receives a keyboard event. This method<br>
 is called both before the event is passed to the renderer and after<br>
@@ -91,7 +91,7 @@ javascript in the page has had a chance to handle the event. <code>|type|</code>
 		return False<br>
 </code></pre>
 
-<blockquote>To check against <code>|modifiers|</code> you can use function <a href='cefpython.md'>cefpython</a>.IsKeyModifier(<code>KEY_*</code>, modifiers) where <code>KEY_*</code> is one of:</blockquote>
+<blockquote>To check against <code>|modifiers|</code> you can use function <a href='cefpython'>cefpython</a>.IsKeyModifier(<code>KEY_*</code>, modifiers) where <code>KEY_*</code> is one of:</blockquote>
 
 <blockquote><code>cefpython.KEY_NONE</code> # neither of alt/shift/ctrl is pressed<br>
 <code>cefpython.KEY_SHIFT</code><br>

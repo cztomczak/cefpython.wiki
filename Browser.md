@@ -1,13 +1,10 @@
 # `Browser` object #
 
-Table of contents:
-
-
 ## Notes ##
 
 **Closing browser cleanly**
 
-Remember to delete all browser references for the browser to shut down cleanly. For an example see [wxpython.py > MainFrame.OnClose()](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/windows/binaries_32bit/wxpython.py?r=27b90c808fb5#213).
+Remember to delete all browser references for the browser to shut down cleanly. For an example see [wxpython.py > MainFrame.OnClose()](cefpython/cef3/windows/binaries_32bit/wxpython.py#L209).
 
 ## Methods ##
 
@@ -48,7 +45,7 @@ Remember to delete all browser references for the browser to shut down cleanly. 
 
 > Call javascript function asynchronously. This can also call object's methods, just pass "object.method" as `funcName`. Any valid javascript syntax is allowed as `funcName`, you could even pass an anonymous function here.
 
-> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings.md).IsValueAllowed() (except function, method and instance).
+> For a list of allowed types for `mixed` see [JavascriptBindings](JavascriptBindings).IsValueAllowed() (except function, method and instance).
 
 > Passing a python function here is not allowed, it is only possible through JavascriptCallback object.
 
@@ -74,15 +71,15 @@ Remember to delete all browser references for the browser to shut down cleanly. 
 
 ### GetFocusedFrame() (Frame) ###
 
-> Returns the focused [frame](Frame.md) for the browser window. In CEF 1 this method should only be called on the UI thread.
+> Returns the focused [frame](Frame) for the browser window. In CEF 1 this method should only be called on the UI thread.
 
 ### GetFrame(string `name`) (Frame) ###
 
-> Returns the [frame](Frame.md) with the specified name, or NULL if not found. In CEF 1 this method should only be called on the UI thread.
+> Returns the [frame](Frame) with the specified name, or NULL if not found. In CEF 1 this method should only be called on the UI thread.
 
 ### GetFrameByIdentifier(long identifier) (Frame) ###
 
-> Available only in CEF 3. Returns the [frame](Frame.md) with the specified identifier, or None if not found.
+> Available only in CEF 3. Returns the [frame](Frame) with the specified identifier, or None if not found.
 
 ### GetFrames() (list) ###
 
@@ -110,15 +107,15 @@ Remember to delete all browser references for the browser to shut down cleanly. 
 
 > Get the raw image data contained in the specified element without performing validation. The specified |width| and |height| dimensions must match the current element size. On Windows |buffer| must be width\*height\*4 bytes in size and represents a BGRA image with an upper-left origin. This method should only be called on the UI thread.
 
-> Returns [PaintBuffer](PaintBuffer.md) object.
+> Returns [PaintBuffer](PaintBuffer) object.
 
 ### GetJavascriptBindings() (`JavascriptBindings`) ###
 
-> Returns the [JavascriptBindings](JavascriptBindings.md) object that was passed to [cefpython](cefpython.md).`CreateBrowserSync()`.
+> Returns the [JavascriptBindings](JavascriptBindings) object that was passed to [cefpython](cefpython).`CreateBrowserSync()`.
 
 ### GetMainFrame() (Frame) ###
 
-> Returns the main (top-level) [frame](Frame.md) for the browser window.
+> Returns the main (top-level) [frame](Frame) for the browser window.
 
 ### GetNSTextInputContext() (`TextInputContext`) ###
 
@@ -252,7 +249,7 @@ machinery.</blockquote>
 <blockquote>Available only in CEF 3.</blockquote>
 
 <blockquote>Send a notification to the browser that the screen info has changed. The<br>
-browser will then call <a href='RenderHandler.md'>RenderHandler</a>.<code>GetScreenInfo()</code> to update the<br>
+browser will then call <a href='RenderHandler'>RenderHandler</a>.<code>GetScreenInfo()</code> to update the<br>
 screen information with the new values. This simulates moving the webview<br>
 window from one display to another, or changing the properties of the<br>
 current display. This method is only used when window rendering is<br>
@@ -262,7 +259,7 @@ disabled.</blockquote>
 
 <blockquote>Call this method before destroying a contained browser window. This method<br>
 performs any internal cleanup that may be needed before the browser window<br>
-is destroyed. See <a href='LifespanHandler.md'>LifespanHandler</a>::<code>DoClose()</code> documentation for<br>
+is destroyed. See <a href='LifespanHandler'>LifespanHandler</a>::<code>DoClose()</code> documentation for<br>
 additional usage information.</blockquote>
 
 <h3>Reload() (void)</h3>
@@ -301,9 +298,9 @@ cefpython.<code>KEYTYPE_CHAR</code><br></blockquote>
 
 <blockquote><code>keyInfo</code> on Linux is a tuple(int key).</blockquote>
 
-<blockquote><code>key</code> in <code>keyInfo</code> is a <a href='VirtualKey.md'>VirtualKey</a>.</blockquote>
+<blockquote><code>key</code> in <code>keyInfo</code> is a <a href='VirtualKey'>VirtualKey</a>.</blockquote>
 
-<blockquote><code>modifiers</code> parameter is a <a href='VirtualKey.md'>VirtualKey</a>.</blockquote>
+<blockquote><code>modifiers</code> parameter is a <a href='VirtualKey'>VirtualKey</a>.</blockquote>
 
 <h3>SendKeyEvent(<code>KeyEvent</code> event) (void)</h3>
 
@@ -311,7 +308,7 @@ cefpython.<code>KEYTYPE_CHAR</code><br></blockquote>
 function has a different number of arguments, see the previous<br>
 function listed on this wiki page.</blockquote>
 
-<blockquote><code>KeyEvent</code> is a dictionary, see <a href='KeyboardHandler.md'>KeyboardHandler</a>.<code>OnPreKeyEvent()</code>
+<blockquote><code>KeyEvent</code> is a dictionary, see <a href='KeyboardHandler'>KeyboardHandler</a>.<code>OnPreKeyEvent()</code>
 for a description of the available keys.</blockquote>
 
 <h3>SendMouseClickEvent(int <code>x</code>, int <code>y</code>, int <code>mouseButtonType</code>, bool <code>mouseUp</code>, int <code>clickCount</code>) (void)</h3>
@@ -352,7 +349,7 @@ See cef_event_flags_t enum for modifiers values:</blockquote>
 
 <h3>SendMouseWheelEvent(int x, int y, int deltaX, int deltaY) (void)</h3>
 
-<blockquote>Send a mouse wheel event to the browser. The |x| and |y| coordinates are relative to the upper-left corner of the view. The |deltaX| and |deltaY| values represent the movement delta in the X and Y directions respectively. In order to scroll inside select popups with window rendering disabled <a href='RenderHandler.md'>RenderHandler</a>.<code>GetScreenPoint()</code> should be implemented properly.</blockquote>
+<blockquote>Send a mouse wheel event to the browser. The |x| and |y| coordinates are relative to the upper-left corner of the view. The |deltaX| and |deltaY| values represent the movement delta in the X and Y directions respectively. In order to scroll inside select popups with window rendering disabled <a href='RenderHandler'>RenderHandler</a>.<code>GetScreenPoint()</code> should be implemented properly.</blockquote>
 
 <h3>SendFocusEvent(bool setFocus) (void)</h3>
 
@@ -384,7 +381,7 @@ See cef_event_flags_t enum for modifiers values:</blockquote>
 
 <blockquote>Available only in cefpython 1. Not yet implemented in cefpython 3.</blockquote>
 
-<blockquote>Set the size of the specified element. This method is only used when window rendering is disabled (off-screen browser). This function is asynchronous, after a call to <code>SetSize()</code> the <a href='RenderHandler.md'>RenderHandler</a>.<code>OnPaint()</code> event might still have the old size, you would have to ignore it and wait for the next one <a href='RenderHandler.md'>RenderHandler</a>.<code>OnPaint()</code> event.</blockquote>
+<blockquote>Set the size of the specified element. This method is only used when window rendering is disabled (off-screen browser). This function is asynchronous, after a call to <code>SetSize()</code> the <a href='RenderHandler'>RenderHandler</a>.<code>OnPaint()</code> event might still have the old size, you would have to ignore it and wait for the next one <a href='RenderHandler'>RenderHandler</a>.<code>OnPaint()</code> event.</blockquote>
 
 <blockquote>See <code>GetSize()</code> for possible values of <code>paintElementType</code>.</blockquote>
 
@@ -404,7 +401,7 @@ See cef_event_flags_t enum for modifiers values:</blockquote>
 
 <blockquote>Available only in CEF 3.</blockquote>
 
-<blockquote>Download the file at |url| using <a href='DownloadHandler.md'>DownloadHandler</a>.</blockquote>
+<blockquote>Download the file at |url| using <a href='DownloadHandler'>DownloadHandler</a>.</blockquote>
 
 <h3>StopLoad() (void)</h3>
 
@@ -423,8 +420,8 @@ See cef_event_flags_t enum for modifiers values:</blockquote>
 <h3>WasResized() (void)</h3>
 
 <blockquote>Notify the browser that the widget has been resized. The browser will<br>
-first call <a href='RenderHandler.md'>RenderHandler</a>::<code>GetViewRect</code> to get the new size and then<br>
-call <a href='RenderHandler.md'>RenderHandler</a>::<code>OnPaint</code> asynchronously with the updated regions.<br>
+first call <a href='RenderHandler'>RenderHandler</a>::<code>GetViewRect</code> to get the new size and then<br>
+call <a href='RenderHandler'>RenderHandler</a>::<code>OnPaint</code> asynchronously with the updated regions.<br>
 This method is only used when window rendering is disabled.</blockquote>
 
 <h3>WasHidden(bool <code>hidden</code>) (void)</h3>
@@ -432,5 +429,5 @@ This method is only used when window rendering is disabled.</blockquote>
 <blockquote>Available only in CEF 3.</blockquote>
 
 <blockquote>Notify the browser that it has been hidden or shown. Layouting and<br>
-<a href='RenderHandler.md'>RenderHandler</a>::<code>OnPaint</code> notification will stop when the browser is<br>
+<a href='RenderHandler'>RenderHandler</a>::<code>OnPaint</code> notification will stop when the browser is<br>
 hidden. This method is only used when window rendering is disabled.

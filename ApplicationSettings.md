@@ -1,8 +1,5 @@
 # Application settings #
 
-Table of contents:
-
-
 ## Introduction ##
 
 These settings can be passed when calling [cefpython](cefpython).`Initialize()` .

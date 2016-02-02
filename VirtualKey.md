@@ -1,6 +1,6 @@
 # Virtual Key codes (Windows) #
 
-You can use these VK constants in [KeyboardHandler](KeyboardHandler.md).OnKeyEvent() to check the 3rd parameter `|code|`.
+You can use these VK constants in [KeyboardHandler](KeyboardHandler).OnKeyEvent() to check the 3rd parameter `|code|`.
 
 More description of keys on MSDN: [Virtual-Key Codes (Windows)](http://msdn.microsoft.com/en-us/library/dd375731(v=vs.85).aspx)
 

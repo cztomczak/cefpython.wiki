@@ -2,15 +2,15 @@
 
 Implement this interface to handle javascript exceptions globally.
 
-For an example of how to implement handler see [cefpython](cefpython.md).CreateBrowser(). For a list of all handler interfaces see [API > Client handlers](API#Client_handlers.md).
+For an example of how to implement handler see [cefpython](cefpython).CreateBrowser(). For a list of all handler interfaces see [API > Client handlers](API#Client_handlers).
 
-void **OnContextCreated**([Browser](Browser.md) `browser`, [Frame](Frame.md) `frame`)
+void **OnContextCreated**([Browser](Browser) `browser`, [Frame](Frame) `frame`)
 
 > In CEF 1 called immediately after the V8 context for a frame has been created.
 
 > In CEF 3 called shortly after (process message delay) the V8 context for a frame has been created.
 
-void **OnContextReleased**([Browser](Browser.md) `browser`, [Frame](Frame.md) `frame`)
+void **OnContextReleased**([Browser](Browser) `browser`, [Frame](Frame) `frame`)
 
 > In CEF 1 called immediately before the V8 context for a frame is released.
 
@@ -25,7 +25,7 @@ void **OnContextReleased**([Browser](Browser.md) `browser`, [Frame](Frame.md) `f
 > main browser, if the browser is destroyed shortly after the frames
 > were released.
 
-void **OnUncaughtException**([Browser](Browser.md) `browser`, [Frame](Frame.md) `frame`, dict `exception`, list `stackTrace`)
+void **OnUncaughtException**([Browser](Browser) `browser`, [Frame](Frame) `frame`, dict `exception`, list `stackTrace`)
 
 > Not yet implemented in CEF Python 3.
 
@@ -33,4 +33,4 @@ void **OnUncaughtException**([Browser](Browser.md) `browser`, [Frame](Frame.md) 
 
 > `exception` is a dictionary with following keys: lineNumber, message, scriptResourceName, sourceLine.
 
-> `stackTrace` is in the same format as returned by [cefpython](cefpython.md).GetJavascriptStackTrace(), see description of that function for more details. To get a string call [cefpython](cefpython.md).FormatJavascriptStackTrace().
+> `stackTrace` is in the same format as returned by [cefpython](cefpython).GetJavascriptStackTrace(), see description of that function for more details. To get a string call [cefpython](cefpython).FormatJavascriptStackTrace().

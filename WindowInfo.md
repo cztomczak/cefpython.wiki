@@ -1,8 +1,8 @@
 # WindowInfo class #
 
-This class is passed to functions: [cefpython](cefpython.md).CreateBrowserSync(), LifespanHandler.OnBeforePopup().
+This class is passed to functions: [cefpython](cefpython).CreateBrowserSync(), LifespanHandler.OnBeforePopup().
 
-To instantiate this class call: [cefpython](cefpython.md).WindowInfo().
+To instantiate this class call: [cefpython](cefpython).WindowInfo().
 
 void **SetAsChild**(int `parentWindowHandle`, list `windowRect`=None)
 
@@ -18,7 +18,7 @@ void **SetAsOffscreen**(int `parentWindowHandle`)
 
 > Available in CEF 1 only on Windows & Mac.
 
-> Call this method to disable window rendering and to use RenderHandler. See the [Panda3D](Panda3D.md) / [Kivy](Kivy.md) examples.
+> Call this method to disable window rendering and to use RenderHandler. See the [Panda3D](Panda3D) / [Kivy](Kivy) examples.
 
 > You can pass 0 to `parentWindowHandle`, but then some things like context menus and plugins may not display correctly.
 

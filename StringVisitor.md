@@ -1,6 +1,6 @@
 # StringVisitor callbacks #
 
-See [Frame](Frame.md).`GetSource()` and [Frame](Frame.md).`GetText()`.
+See [Frame](Frame).`GetSource()` and [Frame](Frame).`GetText()`.
 
 You must keep a strong reference to the `StringVisitor` object
 while visiting strings, otherwise it gets destroyed and the

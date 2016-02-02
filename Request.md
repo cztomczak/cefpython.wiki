@@ -1,6 +1,6 @@
 # Request class #
 
-Object of this class is used in [RequestHandler](RequestHandler.md).`OnBeforeBrowse()` and [RequestHandler](RequestHandler.md).`OnBeforeResourceLoad()`.
+Object of this class is used in [RequestHandler](RequestHandler).`OnBeforeBrowse()` and [RequestHandler](RequestHandler).`OnBeforeResourceLoad()`.
 
 ## CEF 3 ##
 
@@ -71,12 +71,12 @@ int **GetFlags**()
 </li><li><b>ReportUploadProgress</b> - If set upload progress events will be generated when a request has a body.<br>
 </li><li><b>ReportLoadTiming</b> - If set load timing info will be collected for the request.<br>
 </li><li><b>ReportRawHeaders</b> - If set the headers sent and received for the request will be recorded.<br>
-</li><li><b>NoDownloadData</b> - If set the <a href='WebRequestClient.md'>WebRequestClient</a>::<code>OnDownloadData</code> method will not be called.<br>
+</li><li><b>NoDownloadData</b> - If set the <a href='WebRequestClient'>WebRequestClient</a>::<code>OnDownloadData</code> method will not be called.<br>
 </li><li><b>NoRetryOn5xx</b> - If set 5xx redirect errors will be propagated to the observer instead of automatically re-tried. This currently only applies for requests originated in the browser process.</li></ul>
 
 void <b>SetFlags</b>(int flags)<br>
 <br>
-<blockquote>Set the flags used in combination with <a href='WebRequest.md'>WebRequest</a>.</blockquote>
+<blockquote>Set the flags used in combination with <a href='WebRequest'>WebRequest</a>.</blockquote>
 
 str <b>GetFirstPartyForCookies</b>()<br>
 <br>
@@ -302,7 +302,7 @@ int <b>GetFlags</b>()<br>
 
 void <b>SetFlags</b>(int flags)<br>
 <br>
-<blockquote>Set the flags used in combination with <a href='WebRequest.md'>WebRequest</a>.</blockquote>
+<blockquote>Set the flags used in combination with <a href='WebRequest'>WebRequest</a>.</blockquote>
 
 str <b>GetFirstPartyForCookies</b>()<br>
 <br>

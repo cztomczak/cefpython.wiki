@@ -4,7 +4,7 @@
 
 ## Introduction ##
 
-These settings can be passed to [cefpython](cefpython.md).`CreateBrowser()`.
+These settings can be passed to [cefpython](cefpython).`CreateBrowser()`.
 
 In some cases, the default values of settings that are suggested by its name may not always be correct. This is because in one of CEF releases naming of these settings changed, and they started to accept states (enabled or disabled), instead of the state being included in its name (some\_option\_disabled). Cefpython tries to be backwards compatible, that's why the old naming convention is still used. Read description of setting and if you see that it mentions command line switch that starts with "disable-", it means that its default state is "enabled". If the command line switch starts with "enable-" then its default state is "disabled".
 
@@ -17,7 +17,7 @@ In some cases, the default values of settings that are suggested by its name may
 > Controls whether content that depends on accelerated compositing can be
 > used. Note that accelerated compositing requires hardware support and may
 > not work on all systems even when enabled. Also configurable using the
-> "disable-accelerated-compositing" [command-line switch](CommandLineSwitches.md).
+> "disable-accelerated-compositing" [command-line switch](CommandLineSwitches).
 
 ### accelerated\_compositing\_enabled (bool) ###
 
@@ -52,29 +52,29 @@ In some cases, the default values of settings that are suggested by its name may
 ### application\_cache\_disabled (bool) ###
 
 > Controls whether the application cache can be used. Also configurable using
-> the "disable-application-cache" [command-line switch](CommandLineSwitches.md).
+> the "disable-application-cache" [command-line switch](CommandLineSwitches).
 
 ### author\_and\_user\_styles\_disabled (bool) ###
 
 > Controls whether style sheets can be used. Also configurable using the
-> "disable-author-and-user-styles" [command-line switch](CommandLineSwitches.md).
+> "disable-author-and-user-styles" [command-line switch](CommandLineSwitches).
 
 > This setting was removed in Chrome 33. Soon it will be removed from cefpython as well.
 
 ### caret\_browsing\_enabled (bool) ###
 
 > Controls whether the caret position will be drawn. Also configurable using
-> the "enable-caret-browsing" [command-line switch](CommandLineSwitches.md).
+> the "enable-caret-browsing" [command-line switch](CommandLineSwitches).
 
 ### databases\_disabled (bool) ###
 
 > Controls whether databases can be used. Also configurable using the
-> "disable-databases" [command-line switch](CommandLineSwitches.md).
+> "disable-databases" [command-line switch](CommandLineSwitches).
 
 ### default\_encoding (string) ###
 
 > Default encoding for Web content. If empty "ISO-8859-1" will be used. Also
-> configurable using the "default-encoding" [command-line switch](CommandLineSwitches.md).
+> configurable using the "default-encoding" [command-line switch](CommandLineSwitches).
 
 ### developer\_tools\_disabled (bool) ###
 
@@ -88,7 +88,7 @@ In some cases, the default values of settings that are suggested by its name may
 > Controls whether DOM pasting is supported in the editor via
 > execCommand("paste"). The |javascript\_access\_clipboard\_disallowed| setting must also
 > be set (to true or false). Also configurable using the "disable-javascript-dom-paste"
-> [command-line switch](CommandLineSwitches.md).
+> [command-line switch](CommandLineSwitches).
 
 ### drag\_drop\_disabled (bool) ###
 
@@ -101,13 +101,13 @@ In some cases, the default values of settings that are suggested by its name may
 ### file\_access\_from\_file\_urls\_allowed (bool) ###
 
 > Controls whether file URLs will have access to other file URLs. Also
-> configurable using the "allow-access-from-files" [command-line switch](CommandLineSwitches.md).
+> configurable using the "allow-access-from-files" [command-line switch](CommandLineSwitches).
 
 > This option seems to be missing in the latest Chromium. New flags are: --allow-file-access and --allow-file-access-from-files.
 
 ### fullscreen\_enabled (bool) ###
 
-> Available only in CEF 1. Set to True to enable fullscreen mode. To go fullscreen call [Browser](Browser.md).ToggleFullscreen().
+> Available only in CEF 1. Set to True to enable fullscreen mode. To go fullscreen call [Browser](Browser).ToggleFullscreen().
 
 ### history\_disabled (bool) ###
 
@@ -121,34 +121,34 @@ In some cases, the default values of settings that are suggested by its name may
 
 > Controls whether image URLs will be loaded from the network. A cached image
 > will still be rendered if requested. Also configurable using the
-> "disable-image-loading" [command-line switch](CommandLineSwitches.md).
+> "disable-image-loading" [command-line switch](CommandLineSwitches).
 
 ### javascript\_disabled (bool) ###
 
 > Controls whether Javascript can be executed. Also configurable using the
-> "disable-javascript" [command-line switch](CommandLineSwitches.md).
+> "disable-javascript" [command-line switch](CommandLineSwitches).
 
 ### javascript\_open\_windows\_disallowed (bool) ###
 
 > Controls whether Javascript can be used for opening windows. Also
-> configurable using the "disable-javascript-open-windows" [command-line switch](CommandLineSwitches.md).
+> configurable using the "disable-javascript-open-windows" [command-line switch](CommandLineSwitches).
 
 ### javascript\_close\_windows\_disallowed (bool) ###
 
 > Controls whether Javascript can be used to close windows that were not
 > opened via Javascript. Javascript can still be used to close windows that
 > were opened via Javascript. Also configurable using the
-> "disable-javascript-close-windows" [command-line switch](CommandLineSwitches.md).
+> "disable-javascript-close-windows" [command-line switch](CommandLineSwitches).
 
 ### javascript\_access\_clipboard\_disallowed (bool) ###
 
 > Controls whether Javascript can access the clipboard. Also configurable
-> using the "disable-javascript-access-clipboard" [command-line switch](CommandLineSwitches.md).
+> using the "disable-javascript-access-clipboard" [command-line switch](CommandLineSwitches).
 
 ### java\_disabled (bool) ###
 
 > Controls whether the Java plugin will be loaded. Also configurable using
-> the "disable-java" [command-line switch](CommandLineSwitches.md).
+> the "disable-java" [command-line switch](CommandLineSwitches).
 
 ### load\_drops\_disabled (bool) ###
 
@@ -157,7 +157,7 @@ In some cases, the default values of settings that are suggested by its name may
 ### local\_storage\_disabled (bool) ###
 
 > Controls whether local storage can be used. Also configurable using the
-> "disable-local-storage" [command-line switch](CommandLineSwitches.md).
+> "disable-local-storage" [command-line switch](CommandLineSwitches).
 
 ### page\_cache\_disabled (bool) ###
 
@@ -168,14 +168,14 @@ In some cases, the default values of settings that are suggested by its name may
 ### plugins\_disabled (bool) ###
 
 > Controls whether any plugins will be loaded. Also configurable using the
-> "disable-plugins" [command-line switch](CommandLineSwitches.md).
+> "disable-plugins" [command-line switch](CommandLineSwitches).
 
 ### remote\_fonts (bool) ###
 
 > Available only in CEF 3.
 
 > Controls the loading of fonts from remote sources. Also configurable using
-> the "disable-remote-fonts" [command-line switch](CommandLineSwitches.md).
+> the "disable-remote-fonts" [command-line switch](CommandLineSwitches).
 
 ### remote\_fonts\_disabled (bool) ###
 
@@ -184,7 +184,7 @@ In some cases, the default values of settings that are suggested by its name may
 ### shrink\_standalone\_images\_to\_fit (bool) ###
 
 > Controls whether standalone images will be shrunk to fit the page. Also
-> configurable using the "image-shrink-standalone-to-fit" [command-line switch](CommandLineSwitches.md).
+> configurable using the "image-shrink-standalone-to-fit" [command-line switch](CommandLineSwitches).
 
 ### site\_specific\_quirks\_disabled (bool) ###
 
@@ -193,17 +193,17 @@ In some cases, the default values of settings that are suggested by its name may
 ### tab\_to\_links\_disabled (bool) ###
 
 > Controls whether the tab key can advance focus to links. Also configurable
-> using the "disable-tab-to-links" [command-line switch](CommandLineSwitches.md).
+> using the "disable-tab-to-links" [command-line switch](CommandLineSwitches).
 
 ### text\_area\_resize\_disabled (bool) ###
 
 > Controls whether text areas can be resized. Also configurable using the
-> "disable-text-area-resize" [command-line switch](CommandLineSwitches.md).
+> "disable-text-area-resize" [command-line switch](CommandLineSwitches).
 
 ### universal\_access\_from\_file\_urls\_allowed (bool) ###
 
 > Controls whether file URLs will have access to all URLs. Also configurable
-> using the "allow-universal-access-from-files" [command-line switch](CommandLineSwitches.md).
+> using the "allow-universal-access-from-files" [command-line switch](CommandLineSwitches).
 
 > This option seems to be missing in the latest Chromium. New flags are: --allow-file-access and --allow-file-access-from-files.
 
@@ -225,13 +225,13 @@ In some cases, the default values of settings that are suggested by its name may
 > Controls whether web security restrictions (same-origin policy) will be
 > enforced. Disabling this setting is not recommend as it will allow risky
 > security behavior such as cross-site scripting (XSS). Also configurable
-> using the "disable-web-security" [command-line switch](CommandLineSwitches.md).
+> using the "disable-web-security" [command-line switch](CommandLineSwitches).
 
 ### webgl\_disabled (bool) ###
 
 > Controls whether WebGL can be used. Note that WebGL requires hardware
 > support and may not work on all systems even when enabled. Also
-> configurable using the "disable-webgl" [command-line switch](CommandLineSwitches.md).
+> configurable using the "disable-webgl" [command-line switch](CommandLineSwitches).
 
 ### xss\_auditor\_enabled (bool) ###
 

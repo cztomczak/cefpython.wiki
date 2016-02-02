@@ -1,10 +1,10 @@
 # Command line switches #
 
-There are many settings that can be customized through Chromium command line switches. These switches can only be set programmatically by passing a dictionary of switches as a second argument to [cefpython](cefpython.md).Initialize(applicationSettings, commandLineSwitches). The `commandLineSwitches param` is a dictionary with switch name as a key. The switch name should not contain the "-" or "--" prefix, otherwise it will be ignored. Switch value may be an empty string, if the switch doesn't require a value. These switches are set for the main process and all subprocesses. See the description of the [cefpython](cefpython.md).Initialize() function to see how to preview the final command line strings formed by CEF.
+There are many settings that can be customized through Chromium command line switches. These switches can only be set programmatically by passing a dictionary of switches as a second argument to [cefpython](cefpython).Initialize(applicationSettings, commandLineSwitches). The `commandLineSwitches param` is a dictionary with switch name as a key. The switch name should not contain the "-" or "--" prefix, otherwise it will be ignored. Switch value may be an empty string, if the switch doesn't require a value. These switches are set for the main process and all subprocesses. See the description of the [cefpython](cefpython).Initialize() function to see how to preview the final command line strings formed by CEF.
 
 There are two types of switches, Chromium switches and CEF switches:
   * An assembled list of all Chromium switches can be found on this webite: [peter.sh/experiments/chromium-command-line-switches](http://peter.sh/experiments/chromium-command-line-switches/)
-  * A list of all CEF switches can be found in [cef\_switches.cc](https://code.google.com/p/chromiumembedded/source/browse/trunk/cef3/libcef/common/cef_switches.cc)
+  * A list of all CEF switches can be found in [cef\_switches.cc](https://bitbucket.org/chromiumembedded/cef/src/master/libcef/common/cef_switches.cc)
 
 Some of the switches in Chromium are experimental, and may crash application if used inappropriately.
 
@@ -16,15 +16,15 @@ To enable media (WebRTC audio/video) streaming set the "enable-media-stream" CEF
 
 ### proxy-server ###
 
-To set custom proxy set the "proxy-server" Chromium switch to "socks5://127.0.0.1:8888" for example. See also [Proxy Resolution](https://code.google.com/p/chromiumembedded/wiki/GeneralUsage#Proxy_Resolution) page.
+To set custom proxy set the "proxy-server" Chromium switch to "socks5://127.0.0.1:8888" for example. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) page.
 
 ### no-proxy-server ###
 
-By default Chromium uses the IE proxy settings (set in Internet Explorer options), to disable that set the "no-proxy-server" Chromium switch. See also [Proxy Resolution](https://code.google.com/p/chromiumembedded/wiki/GeneralUsage#Proxy_Resolution) page.
+By default Chromium uses the IE proxy settings (set in Internet Explorer options), to disable that set the "no-proxy-server" Chromium switch. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) page.
 
 ### disable-gpu ###
 
-Disable GPU rendering and switch to CPU software rendering. This flag can fix the [black/white browser screen](https://code.google.com/p/cefpython/wiki/KnowledgeBase#Black/White_browser_screen) issue.
+Disable GPU rendering and switch to CPU software rendering. This flag can fix the [black/white browser screen](KnowledgeBase) issue.
 
 ## Chromium switches by category ##
 

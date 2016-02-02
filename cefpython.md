@@ -1,8 +1,5 @@
 # cefpython module #
 
-Table of contents:
-
-
 ## Functions ##
 
 ### CreateBrowser() (bool) ###
@@ -11,7 +8,7 @@ Table of contents:
 
 > Create browser asynchronously. The actual window will be created on the UI thread. This method call will not block.
 
-### CreateBrowserSync(WindowInfo `windowInfo`, dict [browserSettings](BrowserSettings.md), string `navigateUrl`, void `requestContext`) ([Browser](Browser.md)) ###
+### CreateBrowserSync(WindowInfo `windowInfo`, dict [browserSettings](BrowserSettings), string `navigateUrl`, void `requestContext`) ([Browser](Browser)) ###
 
 > This function should only be called on the UI thread.
 
@@ -20,7 +17,7 @@ Table of contents:
 > You must first create a window and initialize `windowInfo` by calling
 > WindowInfo.`SetAsChild`.
 
-> After the call to CreateBrowserSync() the page is not yet loaded, if you want your next lines of code to do some stuff on the webpage you will have to implement [LoadHandler](LoadHandler.md).OnLoadEnd() callback, see example below:
+> After the call to CreateBrowserSync() the page is not yet loaded, if you want your next lines of code to do some stuff on the webpage you will have to implement [LoadHandler](LoadHandler).OnLoadEnd() callback, see example below:
 
 ```
 	def OnLoadEnd(browser, frame, httpCode):
@@ -68,13 +65,13 @@ Table of contents:
 
 <blockquote>Get the cefpython module directory. This method is useful to get full path to CEF binaries. This is required when setting options like ApplicationSettings.browser_subprocess_path / resources_dir_path / locales_dir_path.</blockquote>
 
-<h3>Initialize(dict <a href='ApplicationSettings.md'>applicationSettings</a>=None, dict <a href='CommandLineSwitches.md'>commandLineSwitches</a>=None) (bool)</h3>
+<h3>Initialize(dict <a href='ApplicationSettings'>applicationSettings</a>=None, dict <a href='CommandLineSwitches'>commandLineSwitches</a>=None) (bool)</h3>
 
 <blockquote>This function should be called on the main application thread (UI thread) to initialize CEF when the application is started.</blockquote>
 
 <blockquote>A call to <code>Initialize()</code> must have a corresponding call to <code>Shutdown()</code>, otherwise when application closes, the process might freeze (experienced on Windows XP).</blockquote>
 
-<blockquote>The commandLineSwitches param is a dictionary with switch name as key. The switch name should not containt the "-" or "--" prefix. Switch value may be an empty string, if switch doesn't require a value. These switches are set for the main process and all subprocesses. With switches you can set various options in Chromium. For example a proxy can be set with the "proxy-server" switch. The default of using IE proxy settings can be disabld with the "no-proxy-server" switch. To enable Enable media (webrtc/audio) streaming set the "enable-media-stream" switch. See the <a href='CommandLineSwitches.md'>CommandLineSwitches</a> wiki page for a list of all available switches that can be set.</blockquote>
+<blockquote>The commandLineSwitches param is a dictionary with switch name as key. The switch name should not containt the "-" or "--" prefix. Switch value may be an empty string, if switch doesn't require a value. These switches are set for the main process and all subprocesses. With switches you can set various options in Chromium. For example a proxy can be set with the "proxy-server" switch. The default of using IE proxy settings can be disabld with the "no-proxy-server" switch. To enable Enable media (webrtc/audio) streaming set the "enable-media-stream" switch. See the <a href='CommandLineSwitches'>CommandLineSwitches</a> wiki page for a list of all available switches that can be set.</blockquote>
 
 <blockquote>When debbugging is On, the whole command line string will be displayed in console, with both CEF switches set internally, and the ones appended by cefpython. On Linux you will also see in console the command line string for subprocesses. On Windows, command line strings for subprocesses won't be seen in console, you can view them by opening the debug.log file. Example command line strings from debug logs, for the main process and the renderer process:</blockquote>
 
@@ -94,7 +91,7 @@ python --browser-subprocess-path="C:\cefpython\cefpython\cef3\windows\binaries/s
 
 <blockquote>Returns true if called on the specified thread.</blockquote>
 
-<blockquote>CEF maintains multiple internal threads that are used for handling different types of tasks. The UI thread creates the browser window and is used for all interaction with the webkit rendering engine and V8 Javascript engine (The UI thread will be the same as the main application thread if CefInitialize() is called with a <a href='ApplicationSettings.md'>ApplicationSettings</a>.multi_threaded_message_loop value of false.) The IO thread is used for handling schema and network requests. The FILE thread is used for the application cache and other miscellaneous activities.</blockquote>
+<blockquote>CEF maintains multiple internal threads that are used for handling different types of tasks. The UI thread creates the browser window and is used for all interaction with the webkit rendering engine and V8 Javascript engine (The UI thread will be the same as the main application thread if CefInitialize() is called with a <a href='ApplicationSettings'>ApplicationSettings</a>.multi_threaded_message_loop value of false.) The IO thread is used for handling schema and network requests. The FILE thread is used for the application cache and other miscellaneous activities.</blockquote>
 
 List of threads in the Browser process. These are constants defined in the cefpython module:<br>
 <br>
@@ -111,17 +108,17 @@ List of threads in the Renderer process:<br>
 
 <h3>IsKeyModifier(int key, int modifiers) (bool)</h3>
 
-<blockquote>For use with <a href='KeyboardHandler.md'>KeyboardHandler</a> to check whether ALT, SHIFT or CTRL are pressed.</blockquote>
+<blockquote>For use with <a href='KeyboardHandler'>KeyboardHandler</a> to check whether ALT, SHIFT or CTRL are pressed.</blockquote>
 
 <h3>MessageLoop() (void)</h3>
 
 <blockquote>Run the CEF message loop. Use this function instead of an application-<br>
 provided message loop to get the best balance between performance and CPU usage. This function should only be called on the main application thread (UI thread) and only if cefpython.Initialize() is called with a<br>
-<a href='ApplicationSettings.md'>ApplicationSettings</a>.multi_threaded_message_loop value of false. This function will block until a quit message is received by the system.</blockquote>
+<a href='ApplicationSettings'>ApplicationSettings</a>.multi_threaded_message_loop value of false. This function will block until a quit message is received by the system.</blockquote>
 
 <h3>MessageLoopWork() (void)</h3>
 
-<blockquote>Perform a single iteration of CEF message loop processing. This function is used to integrate the CEF message loop into an existing application message loop. Care must be taken to balance performance against excessive CPU usage. This function should only be called on the main application thread (UI thread) and only if cefpython.Initialize() is called with a <a href='ApplicationSettings.md'>ApplicationSettings</a>.multi_threaded_message_loop value of false. This function will not block.</blockquote>
+<blockquote>Perform a single iteration of CEF message loop processing. This function is used to integrate the CEF message loop into an existing application message loop. Care must be taken to balance performance against excessive CPU usage. This function should only be called on the main application thread (UI thread) and only if cefpython.Initialize() is called with a <a href='ApplicationSettings'>ApplicationSettings</a>.multi_threaded_message_loop value of false. This function will not block.</blockquote>
 
 <blockquote>Alternatively you could create a periodic timer (with 10 ms interval) that calls cefpython.MessageLoopWork().</blockquote>
 
@@ -142,7 +139,7 @@ provided message loop to get the best balance between performance and CPU usage.
 <blockquote>Current CEF Python implementation is limited in handling callbacks that occur during browser creation, in such cases a callback set with Browser.<code>SetClientCallback()</code> or Browser.<code>SetClientHandler()</code> won't work, as this methods can be called only after browser was created. An example of such callback is LifespanHandler.<code>OnAfterCreated</code>.</blockquote>
 
 <blockquote>Some client callbacks are not associated with any browser. In such case use this function<br>
-instead of the <a href='Browser.md'>Browser</a>.<code>SetClientCallback()</code> / <code>SetClientHandler()</code> methods. An example of such callback is <a href='RequestHandler.md'>RequestHandler</a>.<code>OnCertificateError</code>.</blockquote>
+instead of the <a href='Browser'>Browser</a>.<code>SetClientCallback()</code> / <code>SetClientHandler()</code> methods. An example of such callback is <a href='RequestHandler'>RequestHandler</a>.<code>OnCertificateError</code>.</blockquote>
 
 <blockquote>Example of using SetGlobalClientCallback is provided in the wxpython.py example.</blockquote>
 

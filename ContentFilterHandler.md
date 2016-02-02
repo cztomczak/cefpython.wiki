@@ -1,8 +1,8 @@
 # ContentFilterHandler callbacks #
 
-See the [ContentFilter](ContentFilter.md) object.
+See the [ContentFilter](ContentFilter) object.
 
-You must keep a strong reference to the [ContentFilterHandler](ContentFilterHandler.md)
+You must keep a strong reference to the [ContentFilterHandler](ContentFilterHandler)
 object, otherwise it gets destroyed and callbacks are not called,
 CEF Python keeps only a weak reference to this object.
 
@@ -10,12 +10,12 @@ CEF Python keeps only a weak reference to this object.
 
 The methods of this handler will always be called on the UI thread.
 
-void **OnData**(str data, [StreamReader](StreamReader.md) substitute\_data)
+void **OnData**(str data, [StreamReader](StreamReader) substitute\_data)
 
 > Set |substitute\_data| to the replacement for the data in |data| if data
 > should be modified.
 
-void **OnDrain**([StreamReader](StreamReader.md) remainder)
+void **OnDrain**([StreamReader](StreamReader) remainder)
 
 > Called when there is no more data to be processed. It is expected
 > that whatever data was retained in the last `OnData()` call,

@@ -2,26 +2,26 @@
 
 Class used to implement a custom request handler interface. The methods of this class will always be called on the IO thread.
 
-See [RequestHandler](RequestHandler.md).`GetResourceHandler()`.
+See [RequestHandler](RequestHandler).`GetResourceHandler()`.
 
 You must keep a strong reference to the `ResourceHandler` object while resource is being loaded, otherwise it gets destroyed and the `ResourceHandler` callbacks won't be called.
 
-Make requests using [WebRequest](WebRequest.md) and [WebRequestClient](WebRequestClient.md).
+Make requests using [WebRequest](WebRequest) and [WebRequestClient](WebRequestClient).
 
-The `ResourceHandler` example can be found in the [wxpython-response.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/linux/binaries_64bit/wxpython-response.py) script.
+The `ResourceHandler` example can be found in the [wxpython-response.py](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/wxpython-response.py) script.
 
 ## CEF 3 ##
 
-bool **ProcessRequest**([Request](Request.md) request, [Callback](Callback.md) callback)
+bool **ProcessRequest**([Request](Request) request, [Callback](Callback) callback)
 
 > Begin processing the request. To handle the request return True and call
-> [Callback](Callback.md).`Continue()` once the response header information is available
+> [Callback](Callback).`Continue()` once the response header information is available
 > (`Callback::Continue()` can also be called from inside this method if
 > header information is available immediately). To cancel the request return
 > False.
 
 
-void **GetResponseHeaders**([Response](Response.md) response, list& responseLengthOut, list& redirectUrlOut)
+void **GetResponseHeaders**([Response](Response) response, list& responseLengthOut, list& redirectUrlOut)
 
 > Retrieve response header information. If the response length is not known
 > set `responseLengthOut[0]` to -1 and `ReadResponse()` will be called until it
@@ -32,7 +32,7 @@ void **GetResponseHeaders**([Response](Response.md) response, list& responseLeng
 > values. To redirect the request to a new URL set `redirectUrlOut[0]` to the new url.
 
 
-bool **ReadResponse**(list& dataOut, int bytesToRead, list& bytesReadOut, [Callback](Callback.md) callback)
+bool **ReadResponse**(list& dataOut, int bytesToRead, list& bytesReadOut, [Callback](Callback) callback)
 
 > Read response data. If data is available immediately copy up to
 > `bytesToRead` bytes into `dataOut[0]`, set `bytesReadOut[0]` to the number of
@@ -41,13 +41,13 @@ bool **ReadResponse**(list& dataOut, int bytesToRead, list& bytesReadOut, [Callb
 > data is available. To indicate response completion return false.
 
 
-bool **CanGetCookie**([Cookie](Cookie.md) cookie)
+bool **CanGetCookie**([Cookie](Cookie) cookie)
 
 > Return true if the specified cookie can be sent with the request or false
 > otherwise. If false is returned for any cookie then no cookies will be sent
 > with the request.
 
-bool **CanSetCookie**([Cookie](Cookie.md) cookie)
+bool **CanSetCookie**([Cookie](Cookie) cookie)
 
 > Return true if the specified cookie returned with the response can be set
 > or false otherwise.
