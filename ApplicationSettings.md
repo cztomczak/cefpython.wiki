@@ -5,11 +5,11 @@ Table of contents:
 
 ## Introduction ##
 
-These settings can be passed when calling [cefpython](cefpython.md).`Initialize()` .
+These settings can be passed when calling [cefpython](cefpython).`Initialize()` .
 
 The default values of options that are suggested in descriptions may not always be correct, it may be best to set them explicitily.
 
-There are hundreds of options that can be set through CEF/Chromium command line switches. These switches can be set programmatically by passing a dictionary with switches as second argument to [cefpython](cefpython.md).Initialize(). See the [CommandLineSwitches](CommandLineSwitches.md) wiki page for more information.
+There are hundreds of options that can be set through CEF/Chromium command line switches. These switches can be set programmatically by passing a dictionary with switches as second argument to [cefpython](cefpython).Initialize(). See the [CommandLineSwitches](CommandLineSwitches) wiki page for more information.
 
 ## Settings ##
 
@@ -52,7 +52,7 @@ There are hundreds of options that can be set through CEF/Chromium command line 
 > The path to a separate executable that will be launched for sub-processes.
 > By default the browser process executable is used. See the comments on
 > `CefExecuteProcess()` for details. Also configurable using the
-> "browser-subprocess-path" [command-line switch](CommandLineSwitches.md).
+> "browser-subprocess-path" [command-line switch](CommandLineSwitches).
 
 ### cache\_path (string) ###
 
@@ -61,14 +61,14 @@ There are hundreds of options that can be set through CEF/Chromium command line 
 > HTML5 databases such as localStorage will only persist across sessions if a
 > cache path is specified.
 
-> CEF flushes cookies or other cache data to disk every 30 seconds, or immediately when [cefpython](cefpython.md).`Shutdown()` is called.
+> CEF flushes cookies or other cache data to disk every 30 seconds, or immediately when [cefpython](cefpython).`Shutdown()` is called.
 
 > When this option is not set (empty string), a unique cache directory will be created in the user's temp directory for each run of the application.
 
 ### command\_line\_args\_disabled (bool) ###
 
 > Set to true (1) to disable configuration of browser process features using
-> standard CEF and Chromium [command-line arguments](CommandLineSwitches.md). Configuration can still
+> standard CEF and Chromium [command-line arguments](CommandLineSwitches). Configuration can still
 > be specified using CEF data structures or via the
 > `CefApp::OnBeforeCommandLineProcessing()` method.
 
@@ -77,7 +77,7 @@ There are hundreds of options that can be set through CEF/Chromium command line 
 > Configure mouse context menu. All dict values are of type bool and are True by default.
 
   * `enabled` - whether to enable mouse context menu
-  * `navigation` - show the "Back", "Forward" and "Reload" items. The "Reload" option calls [Browser](Browser.md).`ReloadIgnoreCache`.
+  * `navigation` - show the "Back", "Forward" and "Reload" items. The "Reload" option calls [Browser](Browser).`ReloadIgnoreCache`.
   * `print` - show the "Print..." item
   * `view_source` - show the "View source" item
   * `external_browser` - show the "Open in external browser" and "Open frame in external browser" options. On Linux the external browser is not focused when opening url.
@@ -114,7 +114,7 @@ There are hundreds of options that can be set through CEF/Chromium command line 
 Enabling this setting can lead to potential security vulnerabilities like<br>
 "man in the middle" attacks. Applications that load content from the<br>
 internet should not enable this setting. Also configurable using the<br>
-"ignore-certificate-errors" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+"ignore-certificate-errors" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <blockquote>Important: the official CEF Python binary releases incorporate a patch that changes the caching behavior on sites with SSL certificate errors when used with this setting. Chromium by default disallows caching of content when there is certificate error. CEF Python applies a patch to Chromium sources to allow for caching even when there is certificate error, but only when the "ignore_certificate_errors" option is set to True. When it's set to False then the Chromium's caching behavior does not change. Enabling caching with certificate errors is useful on local private networks that use self-signed SSL certificates. See the referenced CEF topic in <a href='https://code.google.com/p/cefpython/issues/detail?id=125'>Issue 125</a> for more details.</blockquote>
 
@@ -122,7 +122,7 @@ internet should not enable this setting. Also configurable using the<br>
 
 <blockquote>Custom flags that will be used when initializing the V8 Javascript engine.<br>
 The consequences of using custom flags may not be well tested. Also<br>
-configurable using the "js-flags" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+configurable using the "js-flags" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>local_storage_quota (int)</h3>
 
@@ -136,7 +136,7 @@ configurable using the "js-flags" <a href='CommandLineSwitches.md'>command-line 
 locale of "en-US" will be used. This value is ignored on Linux where locale<br>
 is determined using environment variable parsing with the precedence order:<br>
 LANGUAGE, LC_ALL, LC_MESSAGES and LANG. Also configurable using the "lang"<br>
-<a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+<a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>locales_dir_path (string)</h3>
 
@@ -144,7 +144,7 @@ LANGUAGE, LC_ALL, LC_MESSAGES and LANG. Also configurable using the "lang"<br>
 the locales directory must be located in the module directory. This value<br>
 is ignored on Mac OS X where pack files are always loaded from the app<br>
 bundle Resources directory. Also configurable using the "locales-dir-path"<br>
-<a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+<a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>debug (bool)</h3>
 
@@ -157,12 +157,12 @@ bundle Resources directory. Also configurable using the "locales-dir-path"<br>
 <blockquote>The directory and file name to use for the debug log. If not set, the<br>
 default name of "debug.log" will be used and the file will be written<br>
 to the application directory. Set it to empty string to not use this file.<br>
-Also configurable using the "log-file" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+Also configurable using the "log-file" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>log_severity (int)</h3>
 
 <blockquote>The log severity. Only messages of this severity level or higher will be<br>
-logged. Also configurable using the "log-severity" <a href='CommandLineSwitches.md'>command-line switch</a> with<br>
+logged. Also configurable using the "log-severity" <a href='CommandLineSwitches'>command-line switch</a> with<br>
 a value of "verbose", "info", "warning", "error", "error-report" or<br>
 "disable".</blockquote>
 
@@ -180,7 +180,7 @@ cefpython.<code>LOGSEVERITY_DISABLE</code><br></blockquote>
 <h3>multi_threaded_message_loop (bool)</h3>
 
 <blockquote>Set to true (1) to have the browser process message loop run in a separate<br>
-thread. If false (0) than the <a href='cefpython.md'>cefpython</a>.<code>MessageLoopWork()</code> function must be<br>
+thread. If false (0) than the <a href='cefpython'>cefpython</a>.<code>MessageLoopWork()</code> function must be<br>
 called from your application message loop.</blockquote>
 
 <blockquote>This option is not and cannot be supported on OS-X for architectural reasons. This option only works on Windows.</blockquote>
@@ -190,7 +190,7 @@ called from your application message loop.</blockquote>
 <blockquote>Set to true (1) to disable loading of pack files for resources and locales.<br>
 A resource bundle handler must be provided for the browser and render<br>
 processes via <code>CefApp::GetResourceBundleHandler()</code> if loading of pack files<br>
-is disabled. Also configurable using the "disable-pack-loading" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+is disabled. Also configurable using the "disable-pack-loading" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>persist_session_cookies (bool)</h3>
 
@@ -201,19 +201,19 @@ interval) by default when using the global cookie manager set this value to<br>
 true. Session cookies are generally intended to be transient and most Web<br>
 browsers do not persist them. A |cache_path| value must also be specified to<br>
 enable this feature. Also configurable using the "persist-session-cookies"<br>
-<a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+<a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>product_version (string)</h3>
 
 <blockquote>Value that will be inserted as the product portion of the default<br>
 User-Agent string. If empty the Chromium product version will be used. If<br>
 |userAgent| is specified this value will be ignored. Also configurable<br>
-using the "product-version" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+using the "product-version" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>release_dcheck_enabled (bool)</h3>
 
 <blockquote>Enable DCHECK in release mode to ease debugging. Also configurable using the<br>
-"enable-release-dcheck" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+"enable-release-dcheck" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <blockquote>Cefpython binaries are available only using release builds.<br>
 Failed DCHECKs will be displayed to the console or logged to a file,<br>
@@ -226,7 +226,7 @@ in production as it might hurt performance.</blockquote>
 specified port. For example, if 8080 is specified the remote debugging URL<br>
 will be <a href='http://127.0.0.1:8080'>http://127.0.0.1:8080</a>. CEF can be remotely debugged from CEF or<br>
 Chrome browser window. Also configurable using the "remote-debugging-port"<br>
-<a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+<a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <blockquote>A default value of 0 will generate a random port between 49152–65535. A value of -1 will disable remote debugging.</blockquote>
 
@@ -237,7 +237,7 @@ Chrome browser window. Also configurable using the "remote-debugging-port"<br>
 <blockquote>The fully qualified path for the resources directory. If this value is<br>
 empty the cef.pak and/or devtools_resources.pak files must be located in<br>
 the module directory on Windows/Linux or the app bundle Resources directory<br>
-on Mac OS X. Also configurable using the "resources-dir-path" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+on Mac OS X. Also configurable using the "resources-dir-path" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>session_storage_quota (int)</h3>
 
@@ -252,13 +252,13 @@ on Mac OS X. Also configurable using the "resources-dir-path" <a href='CommandLi
 <blockquote>Set to true (1) to use a single process for the browser and renderer. This<br>
 run mode is not officially supported by Chromium and is less stable than<br>
 the multi-process default. Also configurable using the "single-process"<br>
-<a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+<a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>string_encoding (string)</h3>
 
 <blockquote>What kind of encoding should we use when converting unicode string to bytes string? This conversion is done when you pass a unicode string to javascript.</blockquote>
 
-<blockquote>This encoding is also used when converting bytes to unicode, this includes the post data in the <a href='Request.md'>Request</a> object.</blockquote>
+<blockquote>This encoding is also used when converting bytes to unicode, this includes the post data in the <a href='Request'>Request</a> object.</blockquote>
 
 <blockquote>The default is "utf-8".</blockquote>
 
@@ -267,10 +267,10 @@ the multi-process default. Also configurable using the "single-process"<br>
 <h3>uncaught_exception_stack_size (int)</h3>
 
 <blockquote>The number of stack trace frames to capture for uncaught exceptions.<br>
-Specify a positive value to enable the <a href='JavascriptContextHandler.md'>JavascriptContextHandler</a>.<code>OnUncaughtException()</code>
+Specify a positive value to enable the <a href='JavascriptContextHandler'>JavascriptContextHandler</a>.<code>OnUncaughtException()</code>
 callback. Specify 0 (default value) and<br>
 <code>OnUncaughtException()</code> will not be called. Also configurable using the<br>
-"uncaught-exception-stack-size" <a href='CommandLineSwitches.md'>command-line switch</a>.</blockquote>
+"uncaught-exception-stack-size" <a href='CommandLineSwitches'>command-line switch</a>.</blockquote>
 
 <h3>unique_request_context_per_browser (bool)</h3>
 
@@ -291,4 +291,4 @@ set <code>unique_request_context_per_browser</code> to True.</blockquote>
 
 <blockquote>Value that will be returned as the User-Agent HTTP header. If empty the<br>
 default User-Agent string will be used. Also configurable using the<br>
-"user-agent" <a href='CommandLineSwitches.md'>command-line switch</a>.
+"user-agent" <a href='CommandLineSwitches'>command-line switch</a>.

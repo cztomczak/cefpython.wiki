@@ -20,81 +20,81 @@ Offscreen:
 
 Windowed:
 
-* [wxPython](../wxPython)
-* [pyGTK](../PyGTK)
-* [pyQt](../PyQt)
-* [pySide](../PySide)
+* [wxPython](wxPython)
+* [pyGTK](PyGTK)
+* [pyQt](PyQt)
+* [pySide](PySide)
 
 ## Modules ##
 
-> [cefpython](../cefpython) module
+> [cefpython](cefpython) module
 
 ## Settings ##
 
-> [ApplicationSettings](../ApplicationSettings) dictionary
+> [ApplicationSettings](ApplicationSettings) dictionary
 
-> [BrowserSettings](../BrowserSettings) dictionary
+> [BrowserSettings](BrowserSettings) dictionary
 
-> [CommandLineSwitches](../CommandLineSwitches) dictionary
+> [CommandLineSwitches](CommandLineSwitches) dictionary
 
 ## Classes & Objects ##
 
-> [Browser](../Browser) object
+> [Browser](Browser) object
 
-> [Callback](../Callback) object
+> [Callback](Callback) object
 
-> [ContentFilter](../ContentFilter) object
+> [ContentFilter](ContentFilter) object
 
-> [Cookie](../Cookie) class
+> [Cookie](Cookie) class
 
-> [CookieManager](../CookieManager) class
+> [CookieManager](CookieManager) class
 
-> [DpiAware](../DpiAware) class (Win)
+> [DpiAware](DpiAware) class (Win)
 
-> [DragData](../DragData) object
+> [DragData](DragData) object
 
-> [Frame](../Frame) object
+> [Frame](Frame) object
 
-> [JavascriptBindings](../JavascriptBindings) class
+> [JavascriptBindings](JavascriptBindings) class
 
-> [JavascriptCallback](../JavascriptCallback) object
+> [JavascriptCallback](JavascriptCallback) object
 
-> [PaintBuffer](../PaintBuffer) object
+> [PaintBuffer](PaintBuffer) object
 
-> [Request](../Request) class
+> [Request](Request) class
 
-> [Response](../Response) object
+> [Response](Response) object
 
-> [StreamReader](../StreamReader) object
+> [StreamReader](StreamReader) object
 
-> [WebPluginInfo](../WebPluginInfo) object
+> [WebPluginInfo](WebPluginInfo) object
 
-> [WebRequest](../WebRequest) class
+> [WebRequest](WebRequest) class
 
-> [WindowInfo](../WindowInfo) class
+> [WindowInfo](WindowInfo) class
 
-> [WindowUtils](../WindowUtils) class
+> [WindowUtils](WindowUtils) class
 
 ## Client handlers ##
 
-> [DisplayHandler](../DisplayHandler)
+> [DisplayHandler](DisplayHandler)
 
-> [DownloadHandler](../DownloadHandler)
+> [DownloadHandler](DownloadHandler)
 
-> [DragHandler](../DragHandler)
+> [DragHandler](DragHandler)
 
-> [JavascriptContextHandler](../JavascriptContextHandler) (partially implemented)
+> [JavascriptContextHandler](JavascriptContextHandler) (partially implemented)
 
-> [JavascriptDialogHandler](../JavascriptDialogHandler)
+> [JavascriptDialogHandler](JavascriptDialogHandler)
 
-> [KeyboardHandler](../KeyboardHandler)
+> [KeyboardHandler](KeyboardHandler)
 
-> [LifespanHandler](../LifespanHandler)
+> [LifespanHandler](LifespanHandler)
 
-> [LoadHandler](../LoadHandler)
+> [LoadHandler](LoadHandler)
 
-> [RenderHandler](../RenderHandler)
+> [RenderHandler](RenderHandler)
 
-> [RequestHandler](../RequestHandler)
+> [RequestHandler](RequestHandler)
 
-> [ResourceHandler](../ResourceHandler)
+> [ResourceHandler](ResourceHandler)
