@@ -5,90 +5,96 @@ Table of contents:
 
 ## Introduction ##
 
-This page puts wiki pages into categories. But not all of them, so see also [all wiki pages](http://code.google.com/p/cefpython/w/list).
+This page puts wiki pages into categories. Look to the right of this wiki to see all pages (pages sidebar).
 
 ## API search ##
 
-The best results are when searching wiki pages with google, see [API search](http://www.google.com/search?hl=en&q=site:http://code.google.com/p/cefpython/wiki/). The search form here on Google Code under the top menu gives poor results, it will only find exact words.
+The best results are when searching wiki pages with Github-wiki-search for chrome, see [Github wiki search plugin](https://github.com/linyows/github-wiki-search). The search form here on Github gives poor results, it will only find pages.
 
 ## Examples ##
 
-See the [Example label](https://code.google.com/p/cefpython/w/list?q=label:Example) for wiki pages. There are also [wxpython-response.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/linux/binaries_64bit/wxpython-response.py) and [pywin32.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/windows/binaries_32bit/pywin32.py) which are not listed there.
+Offscreen:
+
+* [Kivy](../Kivy)
+* [Panda3D](../Panda3D)
+
+Windowed:
+
+* [wxPython](../wxPython)
+* [pyGTK](../PyGTK)
+* [pyQt](../PyQt)
+* [pySide](../PySide)
 
 ## Modules ##
 
-> [cefpython](cefpython.md) module
+> [cefpython](../cefpython) module
 
 ## Settings ##
 
-> [ApplicationSettings](ApplicationSettings.md) dictionary
+> [ApplicationSettings](../ApplicationSettings) dictionary
 
-> [BrowserSettings](BrowserSettings.md) dictionary
+> [BrowserSettings](../BrowserSettings) dictionary
 
-> [CommandLineSwitches](CommandLineSwitches.md) dictionary
+> [CommandLineSwitches](../CommandLineSwitches) dictionary
 
 ## Classes & Objects ##
 
-> [Browser](Browser.md) object
+> [Browser](../Browser) object
 
-> [Callback](Callback.md) object
+> [Callback](../Callback) object
 
-> [ContentFilter](ContentFilter.md) object
+> [ContentFilter](../ContentFilter) object
 
-> [Cookie](Cookie.md) class
+> [Cookie](../Cookie) class
 
-> [CookieManager](CookieManager.md) class
+> [CookieManager](../CookieManager) class
 
-> [DpiAware](DpiAware.md) class (Win)
+> [DpiAware](../DpiAware) class (Win)
 
-> [DragData](DragData.md) object
+> [DragData](../DragData) object
 
-> [Frame](Frame.md) object
+> [Frame](../Frame) object
 
-> [JavascriptBindings](JavascriptBindings.md) class
+> [JavascriptBindings](../JavascriptBindings) class
 
-> [JavascriptCallback](JavascriptCallback.md) object
+> [JavascriptCallback](../JavascriptCallback) object
 
-> [PaintBuffer](PaintBuffer.md) object
+> [PaintBuffer](../PaintBuffer) object
 
-> [Request](Request.md) class
+> [Request](../Request) class
 
-> [Response](Response.md) object
+> [Response](../Response) object
 
-> [StreamReader](StreamReader.md) object
+> [StreamReader](../StreamReader) object
 
-> [WebPluginInfo](WebPluginInfo.md) object
+> [WebPluginInfo](../WebPluginInfo) object
 
-> [WebRequest](WebRequest.md) class
+> [WebRequest](../WebRequest) class
 
-> [WindowInfo](WindowInfo.md) class
+> [WindowInfo](../WindowInfo) class
 
-> [WindowUtils](WindowUtils.md) class
+> [WindowUtils](../WindowUtils) class
 
 ## Client handlers ##
 
-> [DisplayHandler](DisplayHandler.md)
+> [DisplayHandler](../DisplayHandler)
 
-> [DownloadHandler](DownloadHandler.md)
+> [DownloadHandler](../DownloadHandler)
 
-> [DragHandler](DragHandler.md)
+> [DragHandler](../DragHandler)
 
-> [JavascriptContextHandler](JavascriptContextHandler.md) (partially implemented)
+> [JavascriptContextHandler](../JavascriptContextHandler) (partially implemented)
 
-> [JavascriptDialogHandler](JavascriptDialogHandler.md)
+> [JavascriptDialogHandler](../JavascriptDialogHandler)
 
-> [KeyboardHandler](KeyboardHandler.md)
+> [KeyboardHandler](../KeyboardHandler)
 
-> [LifespanHandler](LifespanHandler.md)
+> [LifespanHandler](../LifespanHandler)
 
-> [LoadHandler](LoadHandler.md)
+> [LoadHandler](../LoadHandler)
 
-> [RenderHandler](RenderHandler.md)
+> [RenderHandler](../RenderHandler)
 
-> [RequestHandler](RequestHandler.md)
+> [RequestHandler](../RequestHandler)
 
-> [ResourceHandler](ResourceHandler.md)
-
-## Off-screen rendering ##
-
-See the [OSR label](https://code.google.com/p/cefpython/w/list?q=label:OSR) for wiki pages.
+> [ResourceHandler](../ResourceHandler)
