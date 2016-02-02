@@ -15,8 +15,8 @@ The best results are when searching wiki pages with Github-wiki-search for chrom
 
 Offscreen:
 
-* [Kivy](../Kivy)
-* [Panda3D](../Panda3D)
+* [Kivy](Kivy)
+* [Panda3D](Panda3D)
 
 Windowed:
 
