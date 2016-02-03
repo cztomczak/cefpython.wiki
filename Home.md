@@ -9,7 +9,7 @@ Ask questions and report problems on the
 in the Issue tracker. It is best to discuss problem first on the Forum
 before creating an Issue in the tracker.
 
-## API search on wiki pages ##
+## Search API on wiki pages ##
 
 The best results are when searching wiki pages with Github-wiki-search for chrome, see [Github wiki search plugin](https://github.com/linyows/github-wiki-search).
 
