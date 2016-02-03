@@ -8,7 +8,7 @@ Example usage of High DPI support is in the wxpython.py example.
 
 > By default if DPI awareness is not enabled in application, then OS performs display scaling. That causes text to look fuzzy on high DPI displays. The solution is to enable DPI awareness and use the ApplicationSettings.`auto_zooming` option. High DPI support is available only on Windows.
 
-> Enabling High DPI support in app can be done by embedding a DPI awareness xml manifest in executable (see [Issue 112](https://github.com/cztomczak/cefpython/issues/112) comment #2), or by calling the `DpiAware.SetProcessDpiAware` method. Embedding xml manifest is the most reliable method. There is also an another way by writing registry key, but we won't discuss this method here.
+> Enabling High DPI support in app can be done by embedding a DPI awareness xml manifest in executable (see [Issue 112](../issues/112) comment #2), or by calling the `DpiAware.SetProcessDpiAware` method. Embedding xml manifest is the most reliable method. There is also an another way by writing registry key, but we won't discuss this method here.
 
 > The downside of calling `SetProcessDpiAware` is that scrollbar in CEF browser is very small. This is because DPI awareness was set too late, after executable and the CEF dll was loaded. To fix that embed DPI awareness xml manifest in the .exe file.
 

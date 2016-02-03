@@ -9,7 +9,7 @@ Table of contents:
 
   * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
   * The path to the chromium directory should not contain any spaces
-  * Compiling cefpython was tested with Python 2.7 / 3.2 (32bit). See [Issue 121](https://github.com/cztomczak/cefpython/issues/121) for Python 3.4 support.
+  * Compiling cefpython was tested with Python 2.7 / 3.2 (32bit). See [Issue 121](../issues/121) for Python 3.4 support.
   * To build Chromium you will need Windows 7 64-bit or later.
   * The result binaries require at least Windows XP SP3 to run.
   * To build 64-bit binaries you will need VS2008 Pro. The Express edition cannot is missing the x64 platform configuration.

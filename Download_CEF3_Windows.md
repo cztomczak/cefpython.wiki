@@ -26,7 +26,7 @@ If there are problems installing the cefpython3 package, then it might be caused
 <br>
 <h2>Downloads</h2>
 
-Python 2.7 32-bit and 64-bit downloads are available. Python 3.4 is not yet supported, see <a href='https://github.com/cztomczak/cefpython/issues/121'>Issue 121</a>.<br>
+Python 2.7 32-bit and 64-bit downloads are available. Python 3.4 is not yet supported, see <a href='../issues/121'>Issue 121</a>.<br>
 <br>
 <a href='https://drive.google.com/folderview?id=0B1di2XiBBfacOFpJb1dERGZSRnc&usp=drive_web#list'>Download from Google Drive</a>.<br>
 <br>

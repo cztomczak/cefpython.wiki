@@ -17,7 +17,7 @@ Table of contents:
 ## TODO ##
 
   * Fix HTTPS caching on sites with SSL certificate errors (optional)
-  * Disable the tcmalloc memory allocation global hook (optional, but recommended) - [Issue 155](https://github.com/cztomczak/cefpython/issues/155)
+  * Disable the tcmalloc memory allocation global hook (optional, but recommended) - [Issue 155](../issues/155)
 
 ## Prepare environment ##
 
@@ -74,7 +74,7 @@ export CXX=g++
 
 ## Install Cython ##
 
-Download Cython 0.19.2 from PYPI. Latest versions are not supported, see [Issue 110](https://github.com/cztomczak/cefpython/issues/110).
+Download Cython 0.19.2 from PYPI. Latest versions are not supported, see [Issue 110](../issues/110).
 
 https://pypi.python.org/pypi/Cython/0.19.2
 

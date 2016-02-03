@@ -25,7 +25,7 @@ void **OnLoadStart**([Browser](Browser) browser, [Frame](Frame) frame)
 
 void **OnDomReady**()
 
-> Not yet implemented. See [Issue 32](https://github.com/cztomczak/cefpython/issues/32).
+> Not yet implemented. See [Issue 32](../issues/32).
 
 void **OnLoadEnd**([Browser](Browser) browser, [Frame](Frame) frame, int httpStatusCode)
 
@@ -36,7 +36,7 @@ void **OnLoadEnd**([Browser](Browser) browser, [Frame](Frame) frame, int httpSta
 > will always be called for all frames irrespective of whether the request
 > completes successfully.
 
-> This event behaves like window.onload, it waits for all the content to load (e.g. images), there is currently no callback for a DOMContentLoaded event, see [Issue 32](https://github.com/cztomczak/cefpython/issues/32).
+> This event behaves like window.onload, it waits for all the content to load (e.g. images), there is currently no callback for a DOMContentLoaded event, see [Issue 32](../issues/32).
 
 > There are some cases when this callback won't get called, see this topic: http://www.magpcss.org/ceforum/viewtopic.php?f=6&t=10906
 
@@ -53,13 +53,13 @@ void **OnLoadError**([Browser](Browser) browser, [Frame](Frame) frame, [NetworkE
 
 void **OnDomReady**()
 
-> Not yet implemented. See [Issue 32](https://github.com/cztomczak/cefpython/issues/32).
+> Not yet implemented. See [Issue 32](../issues/32).
 
 void **OnLoadEnd**([Browser](Browser) `browser`, [Frame](Frame) `frame`, int `httpStatusCode`)
 
 > Called when the browser is done loading a frame (top frame, iframe, frameset, popup). The |Frame| value will never be empty -- call the IsMain() method to check if this frame is the main frame. Multiple frames may be loading at the same time. Sub-frames may start or continue loading after the main frame load has ended. This method will always be called for all frames irrespective of whether the request completes successfully.
 
-> This event behaves like window.onload, it waits for all the content to load (e.g. images), there is currently no callback for a DOMContentLoaded event, see [Issue 32](https://github.com/cztomczak/cefpython/issues/32).
+> This event behaves like window.onload, it waits for all the content to load (e.g. images), there is currently no callback for a DOMContentLoaded event, see [Issue 32](../issues/32).
 
 > There are some cases when this callback won't get called, see this topic: http://www.magpcss.org/ceforum/viewtopic.php?f=6&t=10906
 

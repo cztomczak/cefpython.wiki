@@ -6,7 +6,7 @@ If you call the javascript callback and it fails, instead of js exception what y
 
 See also [JavascriptBindings](JavascriptBindings).
 
-See also [Issue 11](https://github.com/cztomczak/cefpython/issues/11) (Throw JS / Python exceptions according to execution context).
+See also [Issue 11](../issues/11) (Throw JS / Python exceptions according to execution context).
 
 
 ---
