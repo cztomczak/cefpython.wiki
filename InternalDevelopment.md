@@ -23,7 +23,7 @@ See also code style guidelines below.
 
 ## Track project updates ##
 
-To track Git commits subscribe to [this RSS feed](https://github.com/cztomczak/cefpython/commits/master.atom).
+To track Git commits subscribe to [this RSS feed](../commits/master.atom).
 
 ## Debug CEF stack trace ##
 
