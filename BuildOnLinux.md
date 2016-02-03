@@ -7,7 +7,7 @@ Table of contents:
 
 ## Preliminary notes ##
 
-  * These instructions were tested on Ubuntu 12.04 and Python 2.7. Python 3.4 is not yet supported ([Issue 121](https://github.com/cztomczak/cefpython/issues/121))
+  * These instructions were tested on Ubuntu 12.04 and Python 2.7. Python 3.4 is not yet supported ([Issue 121](../issues/121))
   * The path to chromium directory should not contain any spaces
   * If building on Fedora see this (4.) comment: [comment](https://github.com/cztomczak/cefpython/issues/72)
 
