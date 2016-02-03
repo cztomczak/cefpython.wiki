@@ -4,6 +4,7 @@ This page puts wiki pages into categories. Look also on the sidebar to the right
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Help](#help)
 - [API search](#api-search)
 - [Downloads](#downloads)
 - [Development](#development)
@@ -14,6 +15,13 @@ This page puts wiki pages into categories. Look also on the sidebar to the right
 - [Client handlers](#client-handlers)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Help ##
+
+Ask questions and report problems on the 
+[Forum](https://groups.google.com/group/cefpython). Do not ask questions
+in the Issue tracker. It is best to discuss problem first on the Forum
+before creating an Issue in the tracker.
 
 ## API search ##
 
