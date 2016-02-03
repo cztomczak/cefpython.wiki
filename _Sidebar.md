@@ -3,7 +3,8 @@
 **Help and search**
 
  * [Help](../wiki#help)
- * [API search](../wiki#api-search)
+ * [API search on wiki pages](../wiki#api-search-on-wiki-pages)
+ * [Forum search](https://groups.google.com/group/cefpython)
 
 **Wiki pages in categories**
 
