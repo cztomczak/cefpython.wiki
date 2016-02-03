@@ -1,65 +1,80 @@
-<table cellpadding='0' cellspacing='0' align='left' border='0' width='100%'><tr>
-<td width='180'>
-<h1>CEF Python</h1>
-</td>
-<td valign='top'>
-<br>
-<a href='https://twitter.com/intent/tweet?text=Python+bindings+for+embedding+Chromium+browser+in+desktop+applications&url=https://code.google.com/p/cefpython/' title='Tweet'><img src='https://phpdesktop.googlecode.com/git/var/share-buttons/tweet.jpg' width='71' height='24' /></a>
-<a href='https://delicious.com/save?v=5&provider=cefpython&noui&jump=close&url=https://code.google.com/p/cefpython/&title=Python+bindings+for+embedding+Chromium+browser+in+desktop+applications' title='Delicious'><img src='https://phpdesktop.googlecode.com/git/var/share-buttons/delicious.png' width='102' height='24' /></a>
-<a href='http://www.reddit.com/submit?url=https://code.google.com/p/cefpython/' title='Reddit this!'><img src='https://phpdesktop.googlecode.com/git/var/share-buttons/reddit.gif?x=1' width='94' height='24' /></a>
-</td>
-</tr></table>
+This page puts wiki pages into categories. Look also on the sidebar to the right to see all pages - click "Pages" to expand.
 
-## Introduction ##
+## API search ##
 
-CEF Python is an open source project founded by [Czarek Tomczak](http://www.linkedin.com/in/czarektomczak) in 2012 to provide python bindings for the [Chromium Embedded Framework](http://code.google.com/p/chromiumembedded/). See the growing list of [applications using CEF](http://en.wikipedia.org/wiki/Chromium_Embedded_Framework#Applications_using_CEF) on wikipedia. Examples of embedding CEF browser are available for many popular GUI toolkits including: [wxPython](wxPython), [PyGTK](PyGTK), [PyQt](PyQt), [PySide](PySide), [Kivy](Kivy), [Panda3D](Panda3D) and [PyWin32](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/windows/binaries_32bit/pywin32.py).
+The best results are when searching wiki pages with Github-wiki-search for chrome, see [Github wiki search plugin](https://github.com/linyows/github-wiki-search).
 
-Some use cases for CEF:
-  * Embed a web browser control with great HTML5 support (based on Chromium)
-  * Use it to create a HTML5 based GUI in an application. This can act as a replacement for GUI toolkits like wxWidgets/Qt/Gtk. For native communication between javascript and python use [javascript bindings](JavascriptBindings). Another option is to run an internal python web server and use websockets/XMLHttpRequest for js<>python communication. This way you can write a desktop app in the same way you write web apps.
-  * Render web content off-screen in applications that use custom drawing frameworks. See the [Kivy](Kivy) and [Panda3D](Panda3D) examples.
-  * Use it for automated testing of existing web applications. Use it for web scraping, or as a web crawler or other kind of internet bots.
-
-## Supported Python versions and platforms ##
-
-  * Supported Python versions: 2.7 (Python 3.4 will be supported soon, see [Issue 121](../issues/121))
-  * Supported platforms: Windows, Linux, Mac (both 32bit and 64bit binaries are available for all platforms)
+Currently this repository is not being fully indexed by Google (see also [Issue #197](../issues/197)), but when fixed you should be able to search wikis using this Google link: [site:https://github.com/cztomczak/cefpython/wiki/](https://www.google.com/search?q=site%3Ahttps%3A%2F%2Fgithub.com%2Fcztomczak%2Fcefpython%2Fwiki%2F&hl=en&gfe_rd=cr&gws_rd=cr).
 
 ## Downloads ##
 
-  * For Windows: see the [Download\_CEF3\_Windows](Download_CEF3_Windows) wiki page.
-  * For Linux: see the [Download\_CEF3\_Linux](Download_CEF3_Linux) wiki page.
-  * For Mac: see the [Download\_CEF3\_Mac](Download_CEF3_Mac) wiki page.
+ * [Windows downloads](Download_CEF3_Windows)
+ * [Linux downloads](Download_CEF3_Linux)
+ * [Mac downloads](Download_CEF3_Mac)
 
-## Help ##
+## Development ##
 
-  * Documentation is on the [wiki pages](http://code.google.com/p/cefpython/w/list). Start with the [API](API) page.
-  * Ask questions and report problems on the [CEF Python Forum](https://groups.google.com/group/cefpython).
-  * Please do not use the [Issue Tracker](http://code.google.com/p/cefpython/issues/list) for asking questions.
-  * Instructions on how to enable Flash Player are on the [Plugins](Plugins) wiki page.
-  * Having problems with playing audio or video? See the [AudioVideo](AudioVideo) wiki page.
+ * [Build on Windows](BuildOnWindows)
+ * [Build on Linux](BuildOnLinux)
+ * [Build on Mac](BuildOnMac)
+ * [Internal development](InternalDevelopment)
+ * [Donations](Donations)
 
-## Watch the project ##
+## Examples ##
 
-  * Join the [Forum](http://groups.google.com/group/cefpython) and set membership settings to send Daily summaries via email
+Offscreen:
 
-## Support development ##
+* [Kivy](Kivy)
+* [Panda3D](Panda3D)
 
-<a href='https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=95W9VHNSFWRUN'><img src='https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif' align='right' /></a> If you are interested in donating time to help with the CEF Python development please see the [InternalDevelopment](InternalDevelopment) wiki page. If you would like to support general CEF Python development efforts by making a donation please click the Paypal "Donate" button to the right. At this time CEF Python is unable to accept donations that sponsor the development of specific features. If you are interested in sponsorship opportunities please contact Czarek directly.
+Windowed:
 
-### Thanks ###
+* [wxPython](wxPython)
+* [pyGTK](PyGTK)
+* [pyQt](PyQt)
+* [pySide](PySide)
 
-  * Thanks to the numerous individuals that made a Paypal donation: Walter Purvis, Rokas Stupuras, Alex Rattray, Greg Kacy, Paul Korzhyk.
-  * Thanks to those that have donated their time through code contributions: see the  [AUTHORS.txt](../blob/master/cefpython/AUTHORS.txt) file. Patches can be attached in the issue tracker.
-  * <a href='http://www.cyaninc.com/'><img width='200' align='right' height='42' src='https://github.com/cztomczak/cefpython/blob/master/cefpython/var/cyan_new_logo.png?raw=true' /></a>Many thanks to [Cyan Inc.](http://www.cyaninc.com/) for sponsoring this project, making CEF Python 3 more mature. Lots of new features were added, including javascript bindings and Linux support.
-  * Thanks to [Rentouch GmbH](http://www.rentouch.ch/) for sponsoring the development of the off-screen rendering support in CEF Python 3.
-  * Thanks to Thomas Wusatiuk for sponsoring the development of the web response reading features in CEF Python 3.
-  * Thanks to Adam Duston for donating a Macbook to aid the development of the Mac port.
+## Modules ##
 
-## Built a cool app? ##
+ * [cefpython](cefpython) module
 
-Built a cool app using CEF Python and would like to share info with the community? Talk about it on the [CEF Python Forum](https://groups.google.com/group/cefpython?hl=en).
+## Settings ##
 
-## Familiar with PHP or Go? ##
+ * [ApplicationSettings](ApplicationSettings) dictionary
+ * [BrowserSettings](BrowserSettings) dictionary
+ * [CommandLineSwitches](CommandLineSwitches) dictionary
 
-The author of CEF Python is also working on CEF bindings for other languages such as PHP and Go. For PHP take a look at the [PHP Desktop](https://github.com/cztomczak/phpdesktop) project. For Go see the [CEF2go](https://github.com/CzarekTomczak/cef2go) project on GitHub.
+## Classes & Objects ##
+
+ * [Browser](Browser) object
+ * [Callback](Callback) object
+ * [ContentFilter](ContentFilter) object
+ * [Cookie](Cookie) class
+ * [CookieManager](CookieManager) class
+ * [DpiAware](DpiAware) class (Win)
+ * [DragData](DragData) object
+ * [Frame](Frame) object
+ * [JavascriptBindings](JavascriptBindings) class
+ * [JavascriptCallback](JavascriptCallback) object
+ * [PaintBuffer](PaintBuffer) object
+ * [Request](Request) class
+ * [Response](Response) object
+ * [StreamReader](StreamReader) object
+ * [WebPluginInfo](WebPluginInfo) object
+ * [WebRequest](WebRequest) class
+ * [WindowInfo](WindowInfo) class
+ * [WindowUtils](WindowUtils) class
+
+## Client handlers ##
+
+ * [DisplayHandler](DisplayHandler)
+ * [DownloadHandler](DownloadHandler)
+ * [DragHandler](DragHandler)
+ * [JavascriptContextHandler](JavascriptContextHandler) (partially implemented)
+ * [JavascriptDialogHandler](JavascriptDialogHandler)
+ * [KeyboardHandler](KeyboardHandler)
+ * [LifespanHandler](LifespanHandler)
+ * [LoadHandler](LoadHandler)
+ * [RenderHandler](RenderHandler)
+ * [RequestHandler](RequestHandler)
+ * [ResourceHandler](ResourceHandler)
