@@ -11,7 +11,7 @@ This page puts wiki pages into categories. Look also on the sidebar to the right
 - [Examples](#examples)
 - [Modules](#modules)
 - [Settings](#settings)
-- [Classes & Objects](#classes-&-objects)
+- [Classes and Objects](#classes-and-objects)
 - [Client handlers](#client-handlers)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -67,7 +67,7 @@ Windowed:
  * [BrowserSettings](BrowserSettings) dictionary
  * [CommandLineSwitches](CommandLineSwitches) dictionary
 
-## Classes & Objects ##
+## Classes and Objects ##
 
  * [Browser](Browser) object
  * [Callback](Callback) object
