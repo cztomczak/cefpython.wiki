@@ -5,11 +5,11 @@ This page puts wiki pages into categories. Look also on the sidebar to the right
 ## Help ##
 
 Ask questions and report problems on the 
-[Forum](https://groups.google.com/group/cefpython). Do not ask questions
+[CEF Python Forum](https://groups.google.com/group/cefpython). Do not ask questions
 in the Issue tracker. It is best to discuss problem first on the Forum
 before creating an Issue in the tracker.
 
-## Search API on wiki pages ##
+## API search on wiki pages ##
 
 The best results are when searching wiki pages with Github-wiki-search for chrome, see [Github wiki search plugin](https://github.com/linyows/github-wiki-search).
 
