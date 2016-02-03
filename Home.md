@@ -1,5 +1,20 @@
 This page puts wiki pages into categories. Look also on the sidebar to the right to see all pages - click "Pages" to expand.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [API search](#api-search)
+- [Downloads](#downloads)
+- [Development](#development)
+- [Examples](#examples)
+- [Modules](#modules)
+- [Settings](#settings)
+- [Classes & Objects](#classes-&-objects)
+- [Client handlers](#client-handlers)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## API search ##
 
 The best results are when searching wiki pages with Github-wiki-search for chrome, see [Github wiki search plugin](https://github.com/linyows/github-wiki-search).
