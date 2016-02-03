@@ -1,5 +1,7 @@
 This page puts wiki pages into categories. Look also on the sidebar to the right to see all pages - click "Pages" to expand.
 
+<!-- DOCTOC SKIP -->
+
 ## Help ##
 
 Ask questions and report problems on the 
