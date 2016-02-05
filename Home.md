@@ -1,6 +1,6 @@
 <!-- DOCTOC SKIP -->
 
-You can also see a list of all wiki pages by expanding the Pages sidebar to the right.
+A complete list of all wiki pages can be seen by expanding the Pages sidebar to the right.
 
 ### [API](API)
 
