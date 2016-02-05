@@ -1,17 +1,14 @@
 ### Home TOC
 
-**Help and search**
-
- * [Help](../wiki#help)
- * [API search on wiki pages](../wiki#api-search-on-wiki-pages)
- * [Forum search](https://groups.google.com/group/cefpython)
-
-**Wiki pages in categories**
-
- * [Downloads](../wiki#downloads)
- * [Development](../wiki#development)
- * [Examples](../wiki#examples)
- * [Modules](../wiki#modules)
- * [Settings](../wiki#settings)
- * [Classes and objects](../wiki#classes-and-objects)
- * [Client handlers](../wiki#client-handlers)
+* **[API](API)**
+  * [Settings](API#settings)
+  * [Classes and objects](API#classes-and-objects)
+  * [Client handlers](API#client-handlers)
+  * [Modules](API#modules)
+* [Examples](../wiki#examples)
+* [Downloads](../wiki#downloads)
+* [Build instructions](../wiki#build-instructions)
+* **[Help and search](Help-and-search)**
+  * [Questions and problems](Help-and-search)
+  * [Search: API](Help-and-search#search-api)
+  * [Search: Forum](Help-and-search#search-forum)
