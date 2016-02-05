@@ -11,16 +11,13 @@ You can also see a list of all wiki pages by expanding the Pages sidebar to the 
 
 ### Examples
 
-Windowed:
-* [wxPython](wxPython)
+* [Kivy](Kivy) (off-screen)
+* [Panda3D](Panda3D) (off-screen)
 * [PyGTK](PyGTK)
 * [PyQt](PyQt)
 * [PySide](PySide)
 * [PyWin32](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pywin32.py)
-
-Offscreen:
-* [Kivy](Kivy)
-* [Panda3D](Panda3D)
+* [wxPython](wxPython)
 
 ### Downloads
 
