@@ -1,4 +1,4 @@
-### Home TOC
+### [Home](../wiki) TOC
 
 * **[API](API)**
   * [Settings](API#settings)
