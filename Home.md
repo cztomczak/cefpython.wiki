@@ -36,4 +36,4 @@
 * [Search: API](Help-and-search#search-api)
 * [Search: Forum](Help-and-search#search-forum)
 
-A complete list of all wiki pages can be seen by expanding the Pages sidebar to the right.
+A complete list of all wiki pages can be seen by expanding the Pages sidebar on the top to the right.
