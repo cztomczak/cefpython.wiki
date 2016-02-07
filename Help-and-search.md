@@ -13,7 +13,7 @@ Next step is to search in <img alt="CEF Python issues" src="https://github.com/f
 
 Search through wiki pages with the ![Github](https://www.google.com/images/icons/product/chrome_web_store-24.png) [Github Wiki Search](https://github.com/linyows/github-wiki-search) plugin.
 
-Another option for wiki search is to use <img src="https://www.google.com/images/icons/product/search-32.png" width="24" height="24"> Google operator: [**site**:https://github.com/cztomczak/cefpython/wiki/](https://www.google.com/search?q=site%3Ahttps%3A%2F%2Fgithub.com%2Fcztomczak%2Fcefpython%2Fwiki%2F&hl=en&gfe_rd=cr&gws_rd=cr).
+Another option for wiki search is to use <img src="https://www.google.com/images/icons/product/search-32.png" width="24" height="24"> Google operator: [**site**:github.com/cztomczak/cefpython/wiki/](https://www.google.com/search?q=site%3Agithub.com%2Fcztomczak%2Fcefpython%2Fwiki%2F&hl=en&gfe_rd=cr&gws_rd=cr).
 
 Try also searching upstream ![CEF Forum](https://www.google.com/images/icons/product/chrome-24.png) [CEF Forum](http://magpcss.org/ceforum/).
 
