@@ -1,7 +1,7 @@
 ### [Home](../wiki) TOC
 
-* Help and search
-  * [Questions and problems](Help-and-search)
+* [Help and search](Help-and-search)
+  * [Questions and problems](Help-and-search#questions-and-problems)
   * [Search](Help-and-search#search)
 * [API](API)
   * [Settings](API#settings)
