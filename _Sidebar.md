@@ -1,6 +1,6 @@
 ### [Home](../wiki) TOC
 
-* **[API](API)**
+* [API](API)
   * [Settings](API#settings)
   * [Classes and objects](API#classes-and-objects)
   * [Client handlers](API#client-handlers)
@@ -8,6 +8,6 @@
 * [Examples](../wiki#examples)
 * [Downloads](../wiki#downloads)
 * [Build instructions](../wiki#build-instructions)
-* **[Help and search](Help-and-search)**
+* [Help and search](Help-and-search)
   * [Questions and problems](Help-and-search#questions-and-problems)
   * [Search](Help-and-search#search)
