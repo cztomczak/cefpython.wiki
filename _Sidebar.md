@@ -10,4 +10,5 @@
   * [Modules](API#modules)
 * [Examples](../wiki#examples)
 * [Downloads](../wiki#downloads)
+* [Other pages](../wiki#other-pages)
 * [Build instructions](../wiki#build-instructions)
