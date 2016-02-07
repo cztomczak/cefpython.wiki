@@ -36,4 +36,17 @@
 * [Search: API](Help-and-search#search-api)
 * [Search: Forum](Help-and-search#search-forum)
 
+### Other pages
+
+* [Architecture and features](ArchitectureFeatures)
+* [Plugins](Plugins)
+* [Audio and Video](AudioVideo)
+* [High DPI support](DpiAware)
+* [Knowledge Base](KnowledgeBase)
+* [Javascript errors](JavascriptErrors)
+* [Security](Security)
+* [Version numbering](VersionNumbering)
+* [Release notes](ReleaseNotes)
+* [Donations](Donations)
+
 A complete list of all wiki pages can be seen by expanding the Pages sidebar on the top to the right.
