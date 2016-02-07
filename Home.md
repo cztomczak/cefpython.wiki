@@ -1,8 +1,8 @@
 <!-- DOCTOC SKIP -->
 
-### [Help and search](Help-and-search)
+### Help and search
 
-* [Questions and problems](Help-and-search#questions-and-problems)
+* [Questions and problems](Help-and-search)
 * [Search](Help-and-search#search)
 
 ### [API](API)
