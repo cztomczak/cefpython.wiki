@@ -1,3 +1,5 @@
+Documentation and API is available on [Wiki Pages](../wiki).
+
 ### Questions and problems
 
 Ask questions and report problems on the ![CEF Python Forum](https://www.google.com/images/icons/material/product/1x/groups_24dp.png)
