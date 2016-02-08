@@ -9,8 +9,8 @@ Markdownd editor:
 
 Git clients:
 * GitHub Desktop - https://windows.github.com/ - easy "Sync" button, love it!
-* Tortoise Git - https://code.google.com/p/tortoisegit/
-* SourceTreeApp - http://www.sourcetreeapp.com/
+* Tortoise Git for Windows - https://code.google.com/p/tortoisegit/ - nice explorer context menu tools
+* SourceTreeApp - http://www.sourcetreeapp.com/ - integrates good with bitbucket (upstream CEF)
 * GIT GUI, Git Bash - included in explorer context menu with with Git for Windows
 
 Python and Cython IDE:
