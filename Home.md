@@ -1,8 +1,8 @@
 <!-- DOCTOC SKIP -->
 
-### Help and search
+### [Help and search](Help-and-search)
 
-* [Questions and problems](Help-and-search)
+* [Questions and problems](Help-and-search#questions-and-problems)
 * [Search](Help-and-search#search)
 * [Knowledge Base](KnowledgeBase)
 * [Contributing](Help-and-search#contributing)
