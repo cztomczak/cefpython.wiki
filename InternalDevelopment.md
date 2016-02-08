@@ -86,8 +86,4 @@ http://docs.cython.org/src/userguide/debugging.html#using-the-debugger
 
 ## Updating to a newer CEF version ##
 
-To see changes in the CEF API compare "cefpython/ce3/include/" directory with the new CEF "include/" directory. When doing so compare the CEF header files downloaded directly from the CEF SVN repository, as the CEF "include/" directory obtained from binary build will not include platform specific header files. For example to fetch CEF 3 branch 1650 revision `1639` use this command:
-
-```
-svn checkout http://chromiumembedded.googlecode.com/svn/branches/1650@1639 cef3-b1650-r1639
-```
+To see changes in the CEF API compare "cefpython/cef3/include/" directory with the new CEF "include/" directory. When doing so compare the CEF header files downloaded directly from the CEF git repository, as the CEF "include/" directory obtained from binary build will not include platform specific header files.
