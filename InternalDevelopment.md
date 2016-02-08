@@ -10,7 +10,7 @@ Markdownd editor:
 * You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
 
 Git clients:
-* GitHub Desktop - https://windows.github.com/
+* GitHub Desktop - https://windows.github.com/ - easy "Sync" button, love it!
 * Tortoise Git - https://code.google.com/p/tortoisegit/
 * SourceTreeApp - http://www.sourcetreeapp.com/
 * GIT GUI, Git Bash - included in explorer context menu with with Git for Windows
