@@ -5,7 +5,7 @@
 * [Questions and problems](Help-and-search)
 * [Search](Help-and-search#search)
 * [Knowledge Base](KnowledgeBase)
-* Not looking for help, but instead want to help? See the [How to contribute](KnowledgeBase#how-to-contribute) section on KB.
+* [Contributing](Help-and-search#contributing)
 
 ### [API](API)
 
