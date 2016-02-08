@@ -13,6 +13,10 @@ When attaching a patch in the Issue Tracker please also provide tests for the ne
 
 See also code style guidelines below.
 
+## Editing wiki pages
+
+You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
+
 ## Python/Cython style guidelines ##
 
   * try to comply with the [PEP 8 style guide](http://www.python.org/dev/peps/pep-0008/)
