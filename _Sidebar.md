@@ -3,6 +3,7 @@
 * [Help and search](Help-and-search)
   * [Questions and problems](Help-and-search#questions-and-problems)
   * [Search](Help-and-search#search)
+  * [Knowledge Base](KnowledgeBase)
 * [API](API)
   * [Settings](API#settings)
   * [Classes and objects](API#classes-and-objects)
