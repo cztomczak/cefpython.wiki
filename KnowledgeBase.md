@@ -1,5 +1,15 @@
 # Knowledge Base #
 
+## Flash works in Google Chrome, but doesn't work in CEF Python
+
+Google Chrome bundles a proprietary version of Flash called Pepper Flash. CEF Python does not include Flash out of the box. You need to install Flash Plugin (PPAPI version) in your OS:
+
+1. Go to http://get.adobe.com/flashplayer/otherversions/
+2. Select an operating system
+3. Select PPAPI version of plugin (for Opera and Chromium)
+
+NOTE: in old CEF you had to download NPAPI plugin, in newer CEF (Chrome 47 release) you need to download PPAPI plugin.
+
 ## Black/White browser screen ##
 
 If you get a black or white screen then this may be caused by incompatible GPU (video card) drivers. There are following solutions to this:
