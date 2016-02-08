@@ -14,5 +14,5 @@ Note that when web page uses WebGL then the black screen may still appear even a
 
 ## Windows XP support
 
-On XP you should disable GPU acceleration by using the "disable-gpu" and "disable-gpu-compositing" switches. See the [Command line arguments](CommandLineArguments) wiki page.
+On XP you should disable GPU acceleration by using the "disable-gpu" and "disable-gpu-compositing" switches. See the [Command line switches](CommandLineSwitches) wiki page.
 
