@@ -48,4 +48,6 @@
 * [Release notes](ReleaseNotes)
 * [Donations](Donations)
 
+TODO: move other pages to the [Knowledge Base](KnowledgeBase) wiki page, or in case of longer pages provide links to these pages on KB.
+
 A complete list of all wiki pages can be seen by expanding the Pages sidebar on the top to the right.
