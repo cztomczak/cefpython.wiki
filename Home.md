@@ -4,6 +4,7 @@
 
 * [Questions and problems](Help-and-search)
 * [Search](Help-and-search#search)
+* [Knowledge Base](KnowledgeBase)
 
 ### [API](API)
 
@@ -41,7 +42,6 @@
 * [Plugins](Plugins)
 * [Audio and Video](AudioVideo)
 * [High DPI support](DpiAware)
-* [Knowledge Base](KnowledgeBase)
 * [Javascript errors](JavascriptErrors)
 * [Security](Security)
 * [Version numbering](VersionNumbering)
