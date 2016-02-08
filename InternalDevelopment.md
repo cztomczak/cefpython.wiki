@@ -4,9 +4,19 @@
 
 To track Git commits subscribe to [this RSS feed](../commits/master.atom) or just watch the project and be notified via email or GitHub site.
 
-## Editing wiki pages
+## Recommended software
 
-You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
+Markdownd editor:
+* You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
+
+Git clients:
+* GitHub Desktop - https://windows.github.com/
+* Tortoise Git - https://code.google.com/p/tortoisegit/
+* SourceTreeApp - http://www.sourcetreeapp.com/
+* GIT GUI, Git Bash - included in explorer context menu with with Git for Windows
+
+Python and Cython IDE:
+* LiClipse - http://www.liclipse.com/ - it's awesome!
 
 ## Build instructions ##
 
