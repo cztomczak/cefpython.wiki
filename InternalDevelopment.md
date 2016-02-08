@@ -5,7 +5,7 @@ To track Git commits subscribe to [this RSS feed](../commits/master.atom) or jus
 ## Recommended software
 
 Markdownd editor:
-* You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin. You can clone wiki locall using [this url](https://github.com/cztomczak/cefpython.wiki.git).
+* You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin. You can clone wiki locally using [this url](https://github.com/cztomczak/cefpython.wiki.git).
 
 Git clients:
 * GitHub Desktop - https://windows.github.com/ - easy "Sync" button, love it!
