@@ -29,7 +29,7 @@ See the [Knowledge Base](KnowledgeBase) wiki page.
 
 Not looking for help, but instead want to help? Great, read further.
 
-Subscribe to [Forum](http://groups.google.com/group/cefpython) updates and set membership settings to send Daily summaries via email - help other users solve problems.
+Subscribe to [Forum](http://groups.google.com/group/cefpython) updates by setting membership settings to send Daily summaries via email - help other users solve problems.
 
 Subscribe to be notified of new [cefpython](http://stackoverflow.com/questions/tagged/cefpython) tagged questions on StackOverflow through [RSS feed](http://stackoverflow.com/feeds/tag/cefpython) or by enabling email subscritpion through [Tag Sets](http://blog.stackoverflow.com/2010/11/tag-sets-on-stack-exchange/).
 
