@@ -35,7 +35,7 @@ To see if some feature is working or a bug is fixed in newer CEF release perform
 1. Go to http://www.cefbuilds.com/
 2. Choose a branch
 3. Download TestApp binaries
-4. Run cefclient.exe
+4. Run the cefclient executable
 
 ## How to capture Audio and Video in HTML5?
 
