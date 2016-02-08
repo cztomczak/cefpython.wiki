@@ -16,3 +16,13 @@ Note that when web page uses WebGL then the black screen may still appear even a
 
 On XP you should disable GPU acceleration by using the "disable-gpu" and "disable-gpu-compositing" switches. See the [Command line switches](CommandLineSwitches) wiki page.
 
+## Feature X works in Google Chrome, but doesn't work in CEF Python
+
+CEF Python embeds Chromium Embedded Framework which is based on Chromium browser. Functionality may differ a bit from Google Chrome. The browser from Google is a proprietary software that for example includes MPEG-4/H.264 codecs that aren't included in the open source Chromium.
+
+To see if some feature is working or a bug is fixed in newer CEF release perform the following steps:
+
+1. Go to http://www.cefbuilds.com/
+2. Choose a branch
+3. Download TestApp binaries
+4. Run cefclient.exe
