@@ -7,12 +7,6 @@ See build instructions on these wiki pages:
   * [BuildOnLinux](BuildOnLinux)
   * [BuildOnMac](BuildOnMac)
 
-## Sending patches ##
-
-When attaching a patch in the Issue Tracker please also provide tests for the new functionality if applies. It can be a manual test added to the wxpython.py example or a unit test (see [Issue 59](../issues/59)). Please ensure that all new functionality was tested.
-
-See also code style guidelines below.
-
 ## Editing wiki pages
 
 You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
@@ -27,7 +21,7 @@ You can easily edit markdown pages with [Atom editor](https://atom.io/) and the 
 
 ## Track project updates ##
 
-To track Git commits subscribe to [this RSS feed](../commits/master.atom).
+To track Git commits subscribe to [this RSS feed](../commits/master.atom) or just watch the project and be notified via email or GitHub site.
 
 ## Debug CEF stack trace ##
 
