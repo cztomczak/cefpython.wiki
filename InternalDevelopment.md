@@ -1,5 +1,3 @@
-# Internal development #
-
 ## Track project updates ##
 
 To track Git commits subscribe to [this RSS feed](../commits/master.atom) or just watch the project and be notified via email or GitHub site.
