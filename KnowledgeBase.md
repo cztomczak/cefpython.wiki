@@ -40,3 +40,9 @@ To see if some feature is working or a bug is fixed in newer CEF release perform
 ## How to capture Audio and Video in HTML5?
 
 To be able to use the getUserMedia() function you need to set the "enable-media-stream" switch. See the [Command line switches](CommandLineSwitches) wiki page.
+
+## Mac 32-bit support
+
+Since version 39, Chromium and Google Chrome are not available in 32-bit version for MAC OS X.
+
+Download cefpython 31.2 for Mac 32-bit from [Google Drive archive](https://drive.google.com/folderview?id=0B1di2XiBBfacOEM0aUFJZFU0R3c&usp=drive_web&tid=0B1di2XiBBfacOFpJb1dERGZSRnc#list). This release includes both 32-bit and 64-bit binaries.
