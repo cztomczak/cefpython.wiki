@@ -17,6 +17,6 @@ Try searching in <img alt="CEF Python issues" src="https://github.com/favicon.ic
 
 Another option for wiki search is to use <img src="https://www.google.com/images/icons/product/search-32.png" width="24" height="24"> Google: [**site**:github.com/cztomczak/cefpython/wiki/](https://www.google.com/search?q=site%3Agithub.com%2Fcztomczak%2Fcefpython%2Fwiki%2F&hl=en&gfe_rd=cr&gws_rd=cr).
 
-Try also searching upstream ![CEF Forum](https://www.google.com/images/icons/product/chrome-24.png) [CEF Forum](http://magpcss.org/ceforum/).
+Try also searching upstream ![CEF Forum](https://www.google.com/images/icons/product/chrome-24.png) [CEF Forum](http://magpcss.org/ceforum/) - a valuable resource of information.
 
 You can search upstream <img alt="CEF Issues" src="https://bitbucket.org/favicon.ico" width="24" height="24"> [CEF Issues](https://bitbucket.org/chromiumembedded/cef/issues) as well.
