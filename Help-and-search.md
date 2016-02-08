@@ -33,6 +33,8 @@ Subscribe to [Forum](http://groups.google.com/group/cefpython) updates by settin
 
 Subscribe to be notified of new [cefpython](http://stackoverflow.com/questions/tagged/cefpython) tagged questions on StackOverflow through [RSS feed](http://stackoverflow.com/feeds/tag/cefpython) or by enabling email subscritpion through [Tag Sets](http://blog.stackoverflow.com/2010/11/tag-sets-on-stack-exchange/).
 
+Anyone can edit Wiki Pages - help us improve documentation. Besides the built-in online editor you can also [clone wiki locally](https://github.com/cztomczak/cefpython.wiki.git) and easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
+
 Want to do some more? Read On!
 
 See the [help wanted](https://github.com/cztomczak/cefpython/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) labeled issues. These are Good First Issues for anyone who knows any of: Python, Git, Unit testing, CI builds or just plain English (documentation help). No need to know obfuscated languages like Cython/C/C++ and you still can help.
