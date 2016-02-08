@@ -1,15 +1,19 @@
 # Internal development #
 
+## Track project updates ##
+
+To track Git commits subscribe to [this RSS feed](../commits/master.atom) or just watch the project and be notified via email or GitHub site.
+
+## Editing wiki pages
+
+You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
+
 ## Build instructions ##
 
 See build instructions on these wiki pages:
   * [BuildOnWindows](BuildOnWindows)
   * [BuildOnLinux](BuildOnLinux)
   * [BuildOnMac](BuildOnMac)
-
-## Editing wiki pages
-
-You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin.
 
 ## Python/Cython style guidelines ##
 
@@ -19,9 +23,7 @@ You can easily edit markdown pages with [Atom editor](https://atom.io/) and the 
   * limit all lines to a maximum of 79 characters (comments should be shorter, max 60-65 chars)
   * do your best for the new code to be consistent with existing code base
 
-## Track project updates ##
 
-To track Git commits subscribe to [this RSS feed](../commits/master.atom) or just watch the project and be notified via email or GitHub site.
 
 ## Debug CEF stack trace ##
 
