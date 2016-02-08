@@ -26,3 +26,7 @@ To see if some feature is working or a bug is fixed in newer CEF release perform
 2. Choose a branch
 3. Download TestApp binaries
 4. Run cefclient.exe
+
+## How to capture Audio and Video in HTML5?
+
+To be able to use the getUserMedia() function you need to set the "enable-media-stream" switch. See the [Command line switches](CommandLineSwitches) wiki page.
