@@ -7,6 +7,8 @@ Ask questions and report problems on the ![CEF Python Forum](https://www.google.
 
 See also the <img src="https://cdn.sstatic.net/stackoverflow/img/favicon.ico" width="24" height="24"> [cefpython](http://stackoverflow.com/questions/tagged/cefpython) tag on StackOverflow.
 
+Before creating an issue in the tracker it is best to discuss it first on the Forum. When creating issue include information like: OS, Python version, library version (wxPython etc), cefpython version and say which example you're running (try to reproduce your issue with one of official cefpython examples).
+
 ### Search
 
 Search through wiki pages with the ![Github](https://www.google.com/images/icons/product/chrome_web_store-24.png) [Github Wiki Search](https://github.com/linyows/github-wiki-search) plugin.
