@@ -14,7 +14,7 @@ Git clients:
 * GIT GUI, Git Bash - included in explorer context menu with with Git for Windows
 
 Python and Cython IDE:
-* LiClipse - http://www.liclipse.com/ - it's awesome!
+* LiClipse (PyDev) - http://www.liclipse.com/ - it's awesome!
 * For [Submlime Text 3](https://www.sublimetext.com/3) editor use the [Cython syntax highlighting](https://github.com/NotSqrt/sublime-cython) and [CTags](https://github.com/SublimeText/CTags) plugins.
 
 ## Build instructions ##
