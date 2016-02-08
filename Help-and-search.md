@@ -20,3 +20,8 @@ Another option for wiki search is to use <img src="https://www.google.com/images
 Try also searching upstream ![CEF Forum](https://www.google.com/images/icons/product/chrome-24.png) [CEF Forum](http://magpcss.org/ceforum/) - a valuable resource of information.
 
 You can search upstream <img alt="CEF Issues" src="https://bitbucket.org/favicon.ico" width="24" height="24"> [CEF Issues](https://bitbucket.org/chromiumembedded/cef/issues) as well.
+
+## Knowledge Base
+
+See the [Knowledge Base](KnowledgeBase) wiki page.
+
