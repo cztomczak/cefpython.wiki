@@ -3,7 +3,7 @@ Documentation and API is available on [Wiki Pages](../wiki).
 ### Questions and problems
 
 Ask questions and report problems on the ![CEF Python Forum](https://www.google.com/images/icons/material/product/1x/groups_24dp.png)
-[CEF Python Forum](https://groups.google.com/group/cefpython).
+[CEF Python Forum](https://groups.google.com/d/forum/cefpython).
 
 See also the <img src="https://cdn.sstatic.net/stackoverflow/img/favicon.ico" width="24" height="24"> [cefpython](http://stackoverflow.com/questions/tagged/cefpython) tag on StackOverflow.
 
@@ -13,7 +13,7 @@ Before creating an issue in the tracker it is best to discuss it first on the Fo
 
 Search through wiki pages with the ![Github](https://www.google.com/images/icons/product/chrome_web_store-24.png) [Github Wiki Search](https://github.com/linyows/github-wiki-search) plugin.
 
-You can find many useful information on the ![CEF Python Forum](https://www.google.com/images/icons/material/product/1x/groups_24dp.png) [CEF Python Forum](https://groups.google.com/group/cefpython).
+You can find many useful information on the ![CEF Python Forum](https://www.google.com/images/icons/material/product/1x/groups_24dp.png) [CEF Python Forum](https://groups.google.com/d/forum/cefpython).
 
 Try searching in <img alt="CEF Python issues" src="https://github.com/favicon.ico" width="24" height="24"> [All Issues](https://github.com/cztomczak/cefpython/issues?utf8=%E2%9C%93&q=is%3Aissue).
 
@@ -31,7 +31,7 @@ See the [Knowledge Base](KnowledgeBase) wiki page.
 
 Not looking for help, but instead want to help? Great, read further.
 
-1. Subscribe to [Forum](http://groups.google.com/group/cefpython) updates by setting membership settings to send Daily summaries via email - help other users solve problems.
+1. Subscribe to [Forum](https://groups.google.com/d/forum/cefpython) updates by setting membership settings to send Daily summaries via email - help other users solve problems.
 
 2. Subscribe to be notified of new [cefpython](http://stackoverflow.com/questions/tagged/cefpython) tagged questions on StackOverflow through [RSS feed](http://stackoverflow.com/feeds/tag/cefpython) or by enabling email subscritpion through [Tag Sets](http://blog.stackoverflow.com/2010/11/tag-sets-on-stack-exchange/).
 
