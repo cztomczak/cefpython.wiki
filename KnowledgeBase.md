@@ -1,5 +1,9 @@
 # Knowledge Base #
 
+## Windows XP support
+
+CEF Python 49.0 will be the last version to support Windows XP. This is due to Chromium/CEF dropping XP support.
+
 ## Flash works in Google Chrome, but doesn't work in CEF Python
 
 Google Chrome bundles a proprietary version of Flash called Pepper Flash. CEF Python does not include Flash out of the box. You need to install Flash Plugin (PPAPI version) in your OS:
