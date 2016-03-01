@@ -3,6 +3,7 @@
 
 Table of contents:
 * [CEF architecture](#cef-architecture)
+* [Differences between Python 2 and Python 3](#differences-between-python-2-and-python-3)
 * [Windows XP support](#windows-xp-support)
 * [Mac 32-bit support](#mac-32-bit-support)
 * [Flash works in Google Chrome, but doesn't work in CEF Python](#flash-works-in-google-chrome-but-doesnt-work-in-cef-python)
@@ -12,12 +13,18 @@ Table of contents:
 * [Touch and Multi-touch support](#touch-and-multi-touch-support)
 * [Security](#security)
 * [Inno Setup installer on Windows](#inno-setup-installer-on-windows)
-* [Differences between Python 2 and Python 3](#differences-between-python-2-and-python-3)
 
 
 ## CEF architecture
 
 See the [Architecture](https://bitbucket.org/chromiumembedded/cef/wiki/Architecture.md#markdown-header-cef3) CEF wiki page (upstream).
+
+
+## Differences between Python 2 and Python 3
+
+In Python 2 all cefpython strings are byte strings, but in Python 3
+all cefpython strings are unicode. Be aware of this when porting
+cefpython-based app to Python 3, as it may cause issues.
 
 
 ## Windows XP support
@@ -123,10 +130,3 @@ from the CEF Forum.
 ## Inno Setup installer on Windows
 
 [Inno setup](http://www.jrsoftware.org/isinfo.php) executable can be installed from command line without user interaction by passing the /SILENT flag. See also other [flags](http://www.jrsoftware.org/ishelp/topic_setupcmdline.htm).
-
-
-## Differences between Python 2 and Python 3
-
-In Python 2 all cefpython strings are byte strings, but in Python 3
-all cefpython strings are unicode. Be aware of this when porting
-cefpython-based app to Python 3, as it may cause issues.
