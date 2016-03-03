@@ -48,7 +48,6 @@ navigate to the api/ directory to find an appropriate page.
 * [Architecture and features](ArchitectureFeatures)
 * [Plugins](Plugins)
 * [Audio and Video](AudioVideo)
-* [High DPI support](DpiAware)
 * [Javascript errors](JavascriptErrors)
 * [Version numbering](VersionNumbering)
 * [Release notes](ReleaseNotes)
