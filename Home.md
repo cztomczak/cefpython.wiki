@@ -50,7 +50,6 @@ navigate to the api/ directory to find an appropriate page.
 * [Audio and Video](AudioVideo)
 * [High DPI support](DpiAware)
 * [Javascript errors](JavascriptErrors)
-* [Security](Security)
 * [Version numbering](VersionNumbering)
 * [Release notes](ReleaseNotes)
 * [Donations](Donations)
