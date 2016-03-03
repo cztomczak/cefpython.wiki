@@ -1,4 +1,5 @@
-<!-- DOCTOC SKIP -->
+__Note:__ API docs were enhanced and moved to the [api/](../tree/master/api) directory. Some links on wikis may be broken, in that case just
+navigate to the api/ directory to find an appropriate page.
 
 ### [Help and search](Help-and-search)
 
@@ -7,12 +8,14 @@
 * [Knowledge Base](KnowledgeBase)
 * [Contributing](Help-and-search#contributing)
 
-### [API](API)
 
-* [Settings](API#settings)
-* [Classes and objects](API#classes-and-objects)
-* [Client handlers](API#client-handlers)
-* [Modules](API#modules)
+### [API](../blob/master/api/API-categories.md)
+
+* [Settings](../blob/master/api/API-categories.md#settings)
+* [Objects](../blob/master/api/API-categories.md#objects)
+* [Handlers](../blob/master/api/API-categories.md#handlers)
+* [Modules](../blob/master/api/API-categories.md#modules)
+
 
 ### Examples
 
@@ -24,11 +27,13 @@
 * [PyWin32](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pywin32.py)
 * [wxPython](wxPython)
 
+
 ### Downloads
 
 * [Windows downloads](Download_CEF3_Windows)
 * [Linux downloads](Download_CEF3_Linux)
 * [Mac downloads](Download_CEF3_Mac)
+
 
 ### Build instructions
 
@@ -36,6 +41,7 @@
 * [Build on Linux](BuildOnLinux)
 * [Build on Mac](BuildOnMac)
 * [Internal development](InternalDevelopment)
+
 
 ### Other pages
 
@@ -49,6 +55,5 @@
 * [Release notes](ReleaseNotes)
 * [Donations](Donations)
 
-TODO: move other pages to the [Knowledge Base](KnowledgeBase) wiki page, or in case of longer pages provide links to these pages on KB.
 
 A complete list of all wiki pages can be seen by expanding the Pages sidebar on the top to the right.
