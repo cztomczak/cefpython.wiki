@@ -1,5 +1,5 @@
-__Note:__ API docs were enhanced and moved to the [api/](../tree/master/api) directory. Some links on wikis may be broken, in that case just
-navigate to the api/ directory to find an appropriate page.
+__Note:__ API docs were enhanced and moved to the [api/](../tree/master/api) directory. In case of a broken link navigate to the api/ directory
+to find the corresponding doc.
 
 ### [Help and search](Help-and-search)
 
