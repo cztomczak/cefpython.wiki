@@ -1,6 +1,6 @@
 # DEPRECATED
 
-Instructions on this page may be out of date. If you come into issues then ask for help on the Forum. There is an ongoing effort to fully automate the process of building cef and cefpython with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool.
+Instructions on this page may be out of date. If you come into issues then ask for help on the Forum. There is an ongoing effort to fully automate the process of building cef and cefpython with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See also [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) which may be of help when building Chrome 47 or later.
 
 # Build instructions for Windows #
 
