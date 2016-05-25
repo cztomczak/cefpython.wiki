@@ -42,4 +42,4 @@ WebM support - <font color='green'>Yes</font> ✔ <br>
 
 <h2>CEF 1</h2>
 
-Support for audio & video was removed from CEF 1, see <a href='https://code.google.com/p/cefpython/issues/detail?id=18'>Issue 18</a>.
+Support for audio & video was removed from CEF 1, see <a href='https://github.com/cztomczak/cefpython/issues/18'>Issue 18</a>.

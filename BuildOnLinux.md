@@ -228,7 +228,7 @@ In wxPython apps, this patch will remove the `GtkPizza` element, and it may caus
 
 ## Fix HTTPS caching on sites with SSL certificate errors (optional) ##
 
-This is an optional fix. By default Chromium disables caching when there is certificate error. This patch will fix the HTTPS caching only when [ApplicationSettings](ApplicationSettings.md).ignore\_certificate\_errors is set to True. Official cefpython binaries have this fix applied, starting with the 31.0 release. See also [Issue 125](https://code.google.com/p/cefpython/issues/detail?id=125).
+This is an optional fix. By default Chromium disables caching when there is certificate error. This patch will fix the HTTPS caching only when [ApplicationSettings](ApplicationSettings.md).ignore\_certificate\_errors is set to True. Official cefpython binaries have this fix applied, starting with the 31.0 release. See also [Issue 125](https://github.com/cztomczak/cefpython/issues/125).
 
 Apply the patch in the "`~/chromium/src/`" directory. Modifications are made in the `HttpCache::Transaction::WriteResponseInfoToEntry` function.
 
@@ -251,7 +251,7 @@ Index: net/http/http_cache_transaction.cc
 
 ## Disable the tcmalloc memory allocation global hook (optional, but recommended) ##
 
-If tcmalloc hook is enabled it will cause troubles when CEF is not the very first library being imported in python scripts. In result of which you could be getting random unrelated segmentation faults all over app. See [Issue 73](https://code.google.com/p/cefpython/issues/detail?id=73) for more details.
+If tcmalloc hook is enabled it will cause troubles when CEF is not the very first library being imported in python scripts. In result of which you could be getting random unrelated segmentation faults all over app. See [Issue 73](https://github.com/cztomczak/cefpython/issues/73) for more details.
 
 Official cefpython binaries have this fix applied, starting with the 31.0 release.
 

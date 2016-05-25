@@ -44,4 +44,4 @@ To run some examples go to the examples/ directory that is inside the cefpython3
 
 <h2>Notes</h2>
 
-<ul><li>64bit binaries do not have applied the patch that fixes HTTPS caching on sites with SSL certificate errors (<a href='https://code.google.com/p/cefpython/issues/detail?id=125'>Issue 125</a>).
+<ul><li>64bit binaries do not have applied the patch that fixes HTTPS caching on sites with SSL certificate errors (<a href='https://github.com/cztomczak/cefpython/issues/125'>Issue 125</a>).

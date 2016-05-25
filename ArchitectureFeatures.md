@@ -60,7 +60,7 @@ http://code.google.com/p/chromiumembedded/wiki/Architecture
 ## CEF 1 summary ##
   * single process architecture
   * more feature complete API than in CEF 3 (as of the moment)
-  * html5 audio and video support was removed (see [Issue 18](https://code.google.com/p/cefpython/issues/detail?id=18))
+  * html5 audio and video support was removed (see [Issue 18](https://github.com/cztomczak/cefpython/issues/18))
   * uses Webkit API
   * reduced memory usage and closer integration with the client application
   * [reduced performance](http://code.google.com/p/chromiumembedded/issues/detail?id=304) with certain types of accelerated content and [crashes](http://code.google.com/p/chromiumembedded/issues/detail?id=242) due to plugins like Flash running in the same process.
