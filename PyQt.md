@@ -4,7 +4,7 @@ An example of embedding CEF Python in a PyQt application.
 
 ## Source ##
 
-[pyqt.py](../blob/master/cefpython/windows/binaries_32bit/pyqt.py)
+[pyqt.py](../blob/master/src/windows/binaries_32bit/pyqt.py)
 
 ## Screenshot ##
 

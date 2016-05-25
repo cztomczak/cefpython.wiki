@@ -1,6 +1,6 @@
 # DEPRECATED
 
-Instructions on this page may be out of date. If you come into issues then ask for help on the Forum. There is an ongoing effort to fully automate the process of building cef and cefpython with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See also [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) which may be of help when building Chrome 47 or later.
+Instructions on this page are out of date. If you come into issues then ask for help on the Forum. The process of building CEF is now automated with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) for CEF build instructions for Chrome 47 or later releases.
 
 # Build instructions for Mac #
 
@@ -90,7 +90,7 @@ python setup.py install
 
 ## Download CEF binaries and build cefclient ##
 
-Download CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
+Download CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/src/BUILD_COMPATIBILITY.txt) file.
 
 Extract the archive. In our case this will create the `cef_binary_3.1650.1639_macosx32` directory to which we will later reference as the `cef_binary` directory.
 
@@ -112,21 +112,21 @@ git clone https://github.com/cztomczak/cefpython
 
 ## Copy CEF binaries and libraries to the CEF Python directories ##
 
-  * Copy "cef\_binary/xcodebuild/Release/libcef\_dll\_wrapper.a" to "cefpython/cef3/mac/setup/lib\_32bit/"
-  * Copy "`cef_binary/Release/*.dylib|so`" to "cefpython/cef3/mac/binaries\_32bit/"
-  * Copy "cef\_binary/Resources/" to "cefpython/cef3/mac/binaries\_32bit/Resources/"
+  * Copy "cef\_binary/xcodebuild/Release/libcef\_dll\_wrapper.a" to "src/mac/setup/lib\_32bit/"
+  * Copy "`cef_binary/Release/*.dylib|so`" to "src/mac/binaries\_32bit/"
+  * Copy "cef\_binary/Resources/" to "src/mac/binaries\_32bit/Resources/"
 
 ## Build the CEF Python module ##
 
 ```
-cd cefpython/cef3/mac/
+cd src/mac/
 python compile.py
 ```
 
 ## Build packages for distribution ##
 
 ```
-cd cefpython/cef3/mac/installer/
+cd src/mac/installer/
 ./build_all.sh
 ```
 

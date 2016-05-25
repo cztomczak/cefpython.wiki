@@ -24,7 +24,7 @@ to find the corresponding doc.
 * [PyGTK](PyGTK)
 * [PyQt](PyQt)
 * [PySide](PySide)
-* [PyWin32](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pywin32.py)
+* [PyWin32](../blob/master/src/windows/binaries_32bit/pywin32.py)
 * [wxPython](wxPython)
 
 

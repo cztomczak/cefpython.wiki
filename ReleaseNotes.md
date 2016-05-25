@@ -76,7 +76,7 @@ Version 29.0 released on November 1, 2013.
 
 Version 27.6 released on September 24, 2013.
   * Implemented response reading features: [RequestHandler](RequestHandler).`GetResourceHandler()`, [ResourceHandler](ResourceHandler), [Response](Response),  [WebRequest](WebRequest), [WebRequestClient](WebRequestClient), [Callback](Callback).
-  * Added [wxpython-response.py](https://code.google.com/p/cefpython/source/browse/cefpython/cef3/linux/binaries_64bit/wxpython-response.py?r=c08fc026e625) script that emulates `OnResourceResponse` callback (not yet available in CEF 3) by utilizing [ResourceHandler](ResourceHandler) and [WebRequest](WebRequest).
+  * Added [wxpython-response.py](https://code.google.com/p/cefpython/source/browse/src/linux/binaries_64bit/wxpython-response.py?r=c08fc026e625) script that emulates `OnResourceResponse` callback (not yet available in CEF 3) by utilizing [ResourceHandler](ResourceHandler) and [WebRequest](WebRequest).
   * This release was sponsored by Thomas Wusatiuk
 
 Version 27.5 released on September 18, 2013.

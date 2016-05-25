@@ -1,6 +1,6 @@
 # DEPRECATED
 
-Instructions on this page may be out of date. If you come into issues then ask for help on the Forum. There is an ongoing effort to fully automate the process of building cef and cefpython with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See also [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) which may be of help when building Chrome 47 or later.
+Instructions on this page are out of date. If you come into issues then ask for help on the Forum. The process of building CEF is now automated with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) for CEF build instructions for Chrome 47 or later releases.
 
 # Build instructions for Windows #
 
@@ -11,7 +11,7 @@ Table of contents:
 
 ## Preliminary notes ##
 
-  * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
+  * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/src/BUILD_COMPATIBILITY.txt) file.
   * The path to the chromium directory should not contain any spaces
   * Compiling cefpython was tested with Python 2.7 / 3.2 (32bit). See [Issue 121](../issues/121) for Python 3.4 support.
   * To build Chromium you will need Windows 7 64-bit or later.
@@ -62,7 +62,7 @@ It should display "Python 2.6.2".
 
 For CEF 1: ../blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
 
-For CEF 3: ../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
+For CEF 3: ../blob/master/src/BUILD_COMPATIBILITY.txt
 
 Later we will need the "Chromium release url" and and the "CEF repository url" so keep it in sight.
 
@@ -194,20 +194,20 @@ make_distrib.bat --allow-partial
 
 6. Open the "cef\_binary/cefclient2010.sln" solution, change the configuration to Release mode and build it.
 
-7. Copy the "cef\_binary/README.txt" file to the "cefpython/cef3/windows/binaries\_32bit/" directory.
+7. Copy the "cef\_binary/README.txt" file to the "src/windows/binaries\_32bit/" directory.
 
-8. Go to the "cef\_binary/Release/" directory and copy the "libcef.lib" file to the "cefpython/cef3/windows/setup/" directory.
+8. Go to the "cef\_binary/Release/" directory and copy the "libcef.lib" file to the "src/windows/setup/" directory.
 
 9. Go to the "cef\_binary/out/Release/" directory, copy the following files:
 
   * locales/ directory
   * all the .exe, .dll and .pak files
 
-Copy them to the "cefpython/cef3/windows/binaries\_32bit/" directory.
+Copy them to the "src/windows/binaries\_32bit/" directory.
 
 If you already had any binaries in the "binaries\_32bit/" directory from the previous build process then delete them first, but do not delete the visual c runtime dlls (msvcm90.dll, msvcp90.dll, msvcr90.dll).
 
-It might be useful to copy also the debug symbols for the CEF library, so that you can debug the stack trace when there is an error in the CEF library. To copy the debug symbols go to the "chromium/src/cef/binary\_distrib/cef\_binary\_3.1650.1646\_windows32\_release\_symbols/" directory and copy the "libcef.dll.pdb" file to the "cefpython/cef3/windows/binaries\_32bit/" directory.
+It might be useful to copy also the debug symbols for the CEF library, so that you can debug the stack trace when there is an error in the CEF library. To copy the debug symbols go to the "chromium/src/cef/binary\_distrib/cef\_binary\_3.1650.1646\_windows32\_release\_symbols/" directory and copy the "libcef.dll.pdb" file to the "src/windows/binaries\_32bit/" directory.
 
 ## Install CEF Python build dependencies ##
 
@@ -233,17 +233,17 @@ GRMSDKX_EN_DVD.iso - for Windows 64bit<br>
 2a. Change the properties of the "libcef_dll_wrapper" project:<br>
 <ul><li>Set the "C/C++ > Output files > Program Database File Name" option an empty string. This will get rid of warnings during cython compilation</li></ul>
 
-Build it. Go to the cef_binary/out/Release/lib/ directory and rename "libcef_dll_wrapper.lib" to "libcef_dll_wrapper_mt.lib". Copy it to the cefpython/cef3/windows/setup/lib_32bit/ directory.<br>
+Build it. Go to the cef_binary/out/Release/lib/ directory and rename "libcef_dll_wrapper.lib" to "libcef_dll_wrapper_mt.lib". Copy it to the src/windows/setup/lib_32bit/ directory.<br>
 <br>
 2b. Change the properties of the "libcef_dll_wrapper" project:<br>
 <ul><li>Set the "C/C++ > Code Generation > Runtime Library" to "Multi-threaded DLL (/MD)".<br>
 </li><li>In "C/C++ > Command Line" add a flag: "-D_HAS_EXCEPTIONS=1" (or set "multi_threaded_dll" in your GYP configuration, see <a href='https://bitbucket.org/chromiumembedded/cef/issues/970/cef3-win-generate-libcef_dll_wrapper'>CEF Issue 970</a>).</li></ul>
 
-Build it. After it's built, go to the "cef_binary/out/Release/lib/" directory. Rename "libcef_dll_wrapper.lib" to "libcef_dll_wrapper_md.lib" and copy it to the "cefpython/cef3/windows/setup/lib_32bit/" directory.<br>
+Build it. After it's built, go to the "cef_binary/out/Release/lib/" directory. Rename "libcef_dll_wrapper.lib" to "libcef_dll_wrapper_md.lib" and copy it to the "src/windows/setup/lib_32bit/" directory.<br>
 <br>
 <h2>Build the CEF Python module</h2>
 
-Go to the "cefpython/cef3/windows/" directory.<br>
+Go to the "src/windows/" directory.<br>
 <br>
 There is one thing to do before building. An up-to-date "cefpython.h" file needs to be generated, signatures of the Cython public functions are there. To generate this file you need to run the compile.bat script and ignore any errors you see. When asked whether to continue press "y" (yes). The compile.bat script expects first argument to be release version number:<br>
 <pre><code>compile.bat 31.2<br>
@@ -251,7 +251,7 @@ There is one thing to do before building. An up-to-date "cefpython.h" file needs
 
 After cefpython.h was generated run the compile.bat script once again.<br>
 <br>
-If everything went fine then the "cefpython_py27.pyd" (or py34.pyd) module should be created in the "cefpython/cef3/windows/binaries_32bit/" directory and the "wxpython.py" example should be launched automatically.<br>
+If everything went fine then the "cefpython_py27.pyd" (or py34.pyd) module should be created in the "src/windows/binaries_32bit/" directory and the "wxpython.py" example should be launched automatically.<br>
 <br>
 The compile.bat script also accepts additional flags that can be passed after the version argument:<br>
 <ul><li>--rebuild - to rebuild vcproj builds<br>
@@ -269,7 +269,7 @@ pip install --upgrade wheel<br>
 </code></pre>
 
 To create multiple packages run the build_all.bat script. The first argument is a version number. There are also optional flags that you can pass after the version argument: --disable-inno-setup, --py27-32bit, --py27-64bit, --py34-32bit, --py34-64bit.<br>
-<pre><code>cd cefpython/cef3/windows/installer/<br>
+<pre><code>cd src/windows/installer/<br>
 build_all.bat win32 31.2<br>
 </code></pre>
 

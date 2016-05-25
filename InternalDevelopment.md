@@ -7,14 +7,9 @@ To track Git commits subscribe to [this RSS feed](../commits/master.atom) or jus
 Markdownd editor:
 * You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin. You can clone wiki locally using [this url](https://github.com/cztomczak/cefpython.wiki.git).
 
-Git clients:
-* GitHub Desktop - https://windows.github.com/ - easy "Sync" button, love it!
-* Tortoise Git for Windows - https://code.google.com/p/tortoisegit/ - nice explorer context menu tools
-* SourceTreeApp - http://www.sourcetreeapp.com/ - integrates good with bitbucket (upstream CEF)
-* GIT GUI, Git Bash - included in explorer context menu with with Git for Windows
-
-Python and Cython IDE:
-* LiClipse (PyDev) - http://www.liclipse.com/ - it's awesome!
+Python and Cython IDEs:
+* PyCharm
+* LiClipse (PyDev)
 * For [Submlime Text 3](https://www.sublimetext.com/3) editor use the [Cython syntax highlighting](https://github.com/NotSqrt/sublime-cython) and [CTags](https://github.com/SublimeText/CTags) plugins.
 
 ## Build instructions ##
@@ -97,4 +92,4 @@ http://docs.cython.org/src/userguide/debugging.html#using-the-debugger
 
 ## Updating to a newer CEF version ##
 
-To see changes in the CEF API compare "cefpython/cef3/include/" directory with the new CEF "include/" directory. When doing so compare the CEF header files downloaded directly from the CEF git repository, as the CEF "include/" directory obtained from binary build will not include platform specific header files.
+To see changes in the CEF API compare "src/include/" directory with the new CEF "include/" directory. When doing so compare the CEF header files downloaded directly from the CEF git repository, as the CEF "include/" directory obtained from binary build will not include platform specific header files.

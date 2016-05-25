@@ -11,7 +11,7 @@ At this time CEF Python is unable to accept donations that sponsor the developme
 * Thanks to the numerous individuals that made a Paypal donation: 
   Walter Purvis, Rokas Stupuras, Alex Rattray, Greg Kacy, Paul Korzhyk
 * Thanks to those that have donated their time through code contributions.
-  See the  [AUTHORS.txt](../blob/master/AUTHORS.txt) file
+  See the  [Authors](../blob/master/Authors) file
 * <a href="http://www.cyaninc.com/"><img align="right" width="200" height="42" src="https://raw.githubusercontent.com/wiki/cztomczak/cefpython/images/cyan_new_logo.png"></img></a>Many thanks to [Cyan Inc.](http://www.cyaninc.com/) for sponsoring this project, making CEF Python 3 more mature. Lots of new features were added, including javascript bindings and Linux support.
 * Thanks to [Rentouch GmbH](http://www.rentouch.ch/) for sponsoring the
   development of the off-screen rendering support in CEF Python 3

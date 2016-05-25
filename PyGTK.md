@@ -4,7 +4,7 @@ An example of embedding CEF browser in a PyGTK application.
 
 ## Source ##
 
-[pygtk_.py](../blob/master/cefpython/windows/binaries_32bit/pygtk_.py)
+[pygtk_.py](../blob/master/src/windows/binaries_32bit/pygtk_.py)
 
 ## Screenshot ##
 

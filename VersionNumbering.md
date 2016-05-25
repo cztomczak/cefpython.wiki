@@ -9,7 +9,8 @@ An example Chromium version is 29.0.1547.80, where 29 is the major version, 0 is
 Newer CEF versions consists of: CEF3+[branch](https://bitbucket.org/chromiumembedded/cef/branches/)+git-commit-count+git-revision/short-hash. An example would be: `3.2526.1366.g8617e7c`
 
 #### Old CEF version (GoogleCode) ####
-Old CEF versions consist of [CEF branch](https://code.google.com/p/chromiumembedded/source/browse/branches/) and [CEF SVN revision](https://code.google.com/p/chromiumembedded/source/list). The branch is the one from the Chromium version.
+Old CEF versions consist of CEF branch and CEF SVN revision. 
+The branch is the one from the Chromium version.
 
 ### Building from source ###
-When building CEF and CEF Python from sources, you should use the CEF and Chromium versions listed in the [BUILD\_COMPATIBILITY.txt](../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
+When building CEF and CEF Python from sources, you should use the CEF and Chromium versions listed in the [BUILD\_COMPATIBILITY.txt](../blob/master/src/BUILD_COMPATIBILITY.txt) file.

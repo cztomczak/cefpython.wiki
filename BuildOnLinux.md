@@ -1,6 +1,6 @@
 # DEPRECATED
 
-Instructions on this page may be out of date. If you come into issues then ask for help on the Forum. There is an ongoing effort to fully automate the process of building cef and cefpython with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See also [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) which may be of help when building Chrome 47 or later.
+Instructions on this page are out of date. If you come into issues then ask for help on the Forum. The process of building CEF is now automated with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) for CEF build instructions for Chrome 47 or later releases.
 
 # Build instructions for Linux #
 
@@ -22,7 +22,7 @@ You can use precompiled binaries from [cefbuilds.com](http://cefbuilds.com/), so
   * tcmalloc patch - when this patch is not applied, the cefpython library must be imported the very first in application before any other libraries ([Issue 73](../issues/73))
   * https caching certificate errors patch - https caching on sites with certificate errors won't be enabled
 
-CEF branch and revision from cefbuilds.com must match the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file. For example in a file named "CEF3.1650.1639", the 1650 number is a branch and the 1639 number is a revision. See also the VersionNumbering wiki page for more details.
+CEF branch and revision from cefbuilds.com must match the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/src/BUILD_COMPATIBILITY.txt) file. For example in a file named "CEF3.1650.1639", the 1650 number is a branch and the 1639 number is a revision. See also the VersionNumbering wiki page for more details.
 
 When using precompiled binaries you can ignore steps on this page that refer to building Chromium/CEF that do not apply.
 
@@ -67,7 +67,7 @@ g++ --version
 
 For CEF 1: ../blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
 
-For CEF 3: ../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
+For CEF 3: ../blob/master/src/BUILD_COMPATIBILITY.txt
 
 Later we will need the "Chromium release url" and and the "CEF repository url" so keep it in sight.
 
@@ -320,9 +320,9 @@ The libcef\_dll\_wrapper project builds a static library for the C++ API of CEF.
 5. Copy the libcef\_dll\_wrapper static library to the cefpython `"lib_64bit"` directory (or 32bit). If the directory doesn't exist create one. You have to copy both the `"libcef_dll_wrapper.a"` file and the `"libcef_dll_wrapper/"` directory containing the ".o" files.
 
 ```
-mkdir ~/cefpython/cefpython/cef3/linux/setup/lib_64bit/
+mkdir ~/cefpython/src/linux/setup/lib_64bit/
 cd ~/chromium/src/cef/binary_distrib/cef_binary_*/out/Release/obj.target/
-cp -r libcef_dll_wrapper libcef_dll_wrapper.a ~/cefpython/cefpython/cef3/linux/setup/lib_64bit/
+cp -r libcef_dll_wrapper libcef_dll_wrapper.a ~/cefpython/src/linux/setup/lib_64bit/
 ```
 
 If you've been building project previously, then remove the contents of the `"lib_64bit"` directory (or 32bit).
@@ -331,8 +331,8 @@ If you've been building project previously, then remove the contents of the `"li
 
 ```
 cd ~/chromium/src/cef/binary_distrib/cef_binary_*/out/Release/
-cp -r locales/ files/ cefclient *.pak *.so ~/cefpython/cefpython/cef3/linux/binaries_64bit/
-cp ~/chromium/src/cef/binary_distrib/cef_binary_*/README.txt ~/cefpython/cefpython/cef3/linux/binaries_64bit/
+cp -r locales/ files/ cefclient *.pak *.so ~/cefpython/src/linux/binaries_64bit/
+cp ~/chromium/src/cef/binary_distrib/cef_binary_*/README.txt ~/cefpython/src/linux/binaries_64bit/
 ```
 
 If you've been building project previously, then remove the contents of the `"binaries_64bit"` directory (or 32bit), but do not remove the python examples (**.py**.html) nor the LICENSE.txt file.
@@ -356,7 +356,7 @@ sudo python setup.py install
 Go to the cefpython "linux/" directory and run the "compile.py" script:
 
 ```
-cd ~/cefpython/cefpython/cef3/linux/
+cd ~/cefpython/src/linux/
 python compile.py
 ```
 
@@ -371,7 +371,7 @@ If you're building on OS other than Ubuntu then you may get errors about the mis
 compilation terminated.
 ```
 
-To fix it, find the "glibconfig.h" file somewhere in the "/usr/" directory and add that directory to the includes by editing the "~/cefpython/cefpython/cef3/linux/setup/setup.py" script. Append it to the "include\_dirs" list.
+To fix it, find the "glibconfig.h" file somewhere in the "/usr/" directory and add that directory to the includes by editing the "~/cefpython/src/linux/setup/setup.py" script. Append it to the "include\_dirs" list.
 
 ## Create a portable zip ##
 
@@ -382,7 +382,7 @@ To create a portable zip just compress the files in the `"binaries_64bit/"` dire
 To create a setup package run the "make-setup.py" script:
 
 ```
-cd ~/cefpython/cefpython/cef3/linux/installer/
+cd ~/cefpython/src/linux/installer/
 python make-setup.py -v 31.0
 ```
 
@@ -400,14 +400,14 @@ sudo pip install stdeb==0.6.0
 If you were updating CEF version then you may need to generate  package dependencies. It will save results to deps.txt file which later will be used by make-deb.py.
 
 ```
-cd ~/cefpython/cefpython/cef3/linux/installer/
+cd ~/cefpython/src/linux/installer/
 python find-deps.py
 ```
 
 After that run the "make-deb.py" script:
 
 ```
-cd ~/cefpython/cefpython/cef3/linux/installer/
+cd ~/cefpython/src/linux/installer/
 python make-deb.py -v 31.0
 ```
 
