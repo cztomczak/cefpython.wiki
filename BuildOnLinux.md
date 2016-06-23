@@ -1,6 +1,9 @@
 # DEPRECATED
 
-Instructions on this page are out of date. If you come into issues then ask for help on the Forum. The process of building CEF is now automated with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) for CEF build instructions for Chrome 47 or later releases.
+Instructions on this page are for the old cefpython31 branch.
+New instructions for newer branches / master are at
+[docs/Build-instructions.md](../blob/master/src/docs/Build-instructions.md).
+
 
 # Build instructions for Linux #
 
@@ -162,18 +165,18 @@ There are a few problems with the current CEF GTK implementation. There  is a bu
 Apply the patch in the `"~/chromium/src/cef/`" directory. Modifications are made to the `CefBrowserHostImpl::PlatformCreateWindow` function.
 
 ```
-Index: libcef/browser/browser_host_impl_gtk.cc 
+Index: libcef/browser/browser_host_impl_gtk.cc
 ===================================================================
 --- browser_host_impl_gtk.cc	(revision 1639)
 +++ browser_host_impl_gtk.cc	(working copy)
 @@ -273,8 +273,43 @@
- 
+
    // Parent the TabContents to the browser window.
    window_info_.widget = web_contents_->GetView()->GetNativeView();
 -  gtk_container_add(GTK_CONTAINER(window_info_.parent_widget),
 -                    window_info_.widget);
 +  if (GTK_IS_BOX(window_info_.parent_widget)) {
-+      gtk_box_pack_start(GTK_BOX(window_info_.parent_widget), 
++      gtk_box_pack_start(GTK_BOX(window_info_.parent_widget),
 +          window_info_.widget, TRUE, TRUE, 0);
 +  } else {
 +    // Parent view shouldn't contain any children, but in wxWidgets library
@@ -209,13 +212,13 @@ Index: libcef/browser/browser_host_impl_gtk.cc
 +    else
 +      gtk_container_add(GTK_CONTAINER(window_info_.parent_widget), vbox);
 +  }
- 
+
    g_signal_connect(G_OBJECT(window_info_.widget), "destroy",
                     G_CALLBACK(browser_destroy), this);
 @@ -293,6 +328,8 @@
    prefs->inactive_selection_bg_color = SkColorSetRGB(200, 200, 200);
    prefs->inactive_selection_fg_color = SkColorSetRGB(50, 50, 50);
- 
+
 +  gtk_widget_show_all(GTK_WIDGET(window_info_.widget));
 +
    return true;

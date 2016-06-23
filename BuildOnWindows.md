@@ -1,6 +1,9 @@
 # DEPRECATED
 
-Instructions on this page are out of date. If you come into issues then ask for help on the Forum. The process of building CEF is now automated with the [pycef/tools/automate.py](https://github.com/cztomczak/pycef/blob/master/tools/automate.py) tool. See [pycef/docs/Build-instructions.md](https://github.com/cztomczak/pycef/blob/master/docs/Build-instructions.md) for CEF build instructions for Chrome 47 or later releases.
+Instructions on this page are for the old cefpython31 branch.
+New instructions for newer branches / master are at
+[docs/Build-instructions.md](../blob/master/src/docs/Build-instructions.md).
+
 
 # Build instructions for Windows #
 
