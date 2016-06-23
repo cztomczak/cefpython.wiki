@@ -2,7 +2,7 @@
 
 Instructions on this page are for the old cefpython31 branch.
 New instructions for newer branches / master are at
-[docs/Build-instructions.md](../blob/master/src/docs/Build-instructions.md).
+[docs/Build-instructions.md](../blob/master/docs/Build-instructions.md).
 
 
 # Build instructions for Mac #
