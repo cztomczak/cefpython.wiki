@@ -8,7 +8,7 @@ At this time CEF Python is unable to accept donations that sponsor the developme
 
 ## Thanks
 
-* Thanks to the numerous individuals that made a Paypal donation:
+* Thanks to those who have made a Paypal donation:  Rentouch GmbH,
   Walter Purvis, Rokas Stupuras, Alex Rattray, Greg Kacy, Paul Korzhyk
 * Thanks to those that have donated their time through code contributions.
   See the  [Authors](../blob/master/Authors) file
