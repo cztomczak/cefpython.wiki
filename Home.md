@@ -1,4 +1,4 @@
-__Note:__ API docs were enhanced and moved to the [docs/api/](../tree/master/api) directory. In case of a broken link navigate to the api/ directory
+__Note:__ API docs were enhanced and moved to the [api/](../tree/master/api) directory. In case of a broken link navigate to the api/ directory
 to find the corresponding doc.
 
 ### [Help and search](Help-and-search)
