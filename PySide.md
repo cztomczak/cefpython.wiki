@@ -1,6 +1,6 @@
 # PySide examples
 
-Examamples of embedding CEF Python in a PySide application.
+Examples of embedding CEF Python in a PySide application.
 
 ## Sources
 
