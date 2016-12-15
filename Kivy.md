@@ -2,15 +2,13 @@
 
 Example of embedding an off-screen rendered browser using the [Kivy](http://kivy.org/) framework.
 
+The [kivy_.py](../blob/cefpython55/src/linux/binaries_64bit/kivy_.py) example is bundled with cefpython releases. There is also an externally maintained project "garden.cefpython" in Kivy Garden, see below.
+
 ## garden.cefpython
 
 This project is externally maintained:
 * (latest) https://github.com/allestuetsmerweh/garden.cefpython
-* (official but old) https://github.com/kivy-garden/garden.cefpython
-
-## Source ##
-
-[kivy_.py](../blob/master/src/linux/binaries_64bit/kivy_.py)
+* (official kivy-garden, but old) https://github.com/kivy-garden/garden.cefpython
 
 ## Screenshot ##
 
