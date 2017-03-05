@@ -8,12 +8,10 @@ __WARNING:__ Wiki pages are deprecated and for v31 only.
 * [Contributing](Help-and-search#contributing)
 
 
-### [API](../blob/master/api/API-categories.md)
+### API
 
-* [Settings](../blob/master/api/API-categories.md#settings)
-* [Objects](../blob/master/api/API-categories.md#objects)
-* [Handlers](../blob/master/api/API-categories.md#handlers)
-* [Modules](../blob/master/api/API-categories.md#modules)
+API reference is available in revision [169a1b2]
+(../tree/169a1b20d3cd09879070d41aab28cfa195d2a7d5/docs/api)
 
 
 ### Examples
