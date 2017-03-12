@@ -1,5 +1,3 @@
-# Download CEF Python 3 for Windows #
-
 ## Introduction ##
 
 The binaries were built by following the instructions on the [BuildOnWindows](BuildOnWindows) wiki page.<br>
