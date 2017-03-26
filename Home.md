@@ -10,8 +10,7 @@ __WARNING:__ Wiki pages are deprecated and for v31 only.
 
 ### API
 
-API reference for v31 is available in revision [169a1b2]
-(../tree/169a1b20d3cd09879070d41aab28cfa195d2a7d5/docs/api)
+API reference for v31 is available in revision [169a1b2](../tree/169a1b20d3cd09879070d41aab28cfa195d2a7d5/docs/api)
 
 
 ### Examples
