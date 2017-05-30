@@ -1,4 +1,5 @@
-__WARNING!__ Wiki pages are deprecated and for v31 only<br>
+__WARNING__: Wiki pages are deprecated and for v31 only<br>
+--------------------
 
 ### [Help and search](Help-and-search)
 
