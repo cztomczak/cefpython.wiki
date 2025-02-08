@@ -1,4 +1,4 @@
-__WARNING__: Wiki pages are deprecated!<br>
+Wiki pages are DEPRECATED<br>
 --------------------
 
 ### [Help and search](Help-and-search)
